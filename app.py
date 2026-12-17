@@ -16,11 +16,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import pandas as pd
 import streamlit as st
 
-from src.config import DIMENSIONES
+from src.config import BUSQUEDAS_LAB03, EMBEDDINGS_LAB03, ENSAMBLES_LAB03
 from src.interfaz.servicio import ServicioReconocimiento
 
-
-st.set_page_config(page_title="Embeddings faciales", layout="wide")
+st.set_page_config(page_title="LAB03 · Ensambles y validación", layout="wide")
 
 
 @st.cache_resource
@@ -30,71 +29,67 @@ def obtener_servicio() -> ServicioReconocimiento:
 
 def main() -> None:
     servicio = obtener_servicio()
-    st.title("Reconocimiento de rostros con embeddings lineales")
-    st.caption(
-        "Cada fotografía pertenece al conjunto de prueba de Olivetti "
-        f"({servicio.particion.images_test.shape[0]} imágenes). "
-        "No participó del ajuste de PCA, LDA ni del clasificador."
-    )
+    st.title("Reconocimiento facial · Ensambles y validación (LAB03)")
 
     with st.sidebar:
-        st.header("Modelo")
-        embedding = st.radio("Representación", options=["pca", "lda", "fisherfaces"], format_func=_etiqueta_embedding)
-        clasificador = st.radio(
-            "Clasificador",
-            options=["svm", "knn", "arbol"],
-            format_func=_etiqueta_clasificador,
+        st.header("Configuración")
+        dataset = st.radio(
+            "Dataset",
+            options=["olivetti", "lfw"],
+            format_func=lambda x: "Olivetti" if x == "olivetti" else "LFW",
         )
-        d = st.select_slider("Componentes (d)", options=list(DIMENSIONES))
-        st.info(
-            "Fisherfaces aplica PCA (d) seguido de LDA (hasta C - 1)"
-            "La interfaz usa solo PCA y LDA, que ya están ajustados en TRAIN."
+        embedding = st.radio("Representación", options=list(EMBEDDINGS_LAB03))
+        algoritmo = st.radio(
+            "Ensamble",
+            options=list(ENSAMBLES_LAB03),
+            format_func=lambda x: {
+                "RF": "Random Forest",
+                "ADA": "AdaBoost",
+                "GB": "Gradient Boosting",
+            }[x],
         )
-        etiquetas = servicio.etiquetas_prueba()
+        busqueda = st.radio("Búsqueda", options=list(BUSQUEDAS_LAB03))
+
+        etiquetas = servicio.etiquetas_prueba(dataset)
         indice = st.selectbox(
-            "Fotografía de prueba",
+            "Fotografía de prueba (TEST)",
             options=range(len(etiquetas)),
             format_func=lambda i: etiquetas[i],
         )
 
-    with st.spinner("Cargando el modelo ajustado en TRAIN..."):
-        prediccion = servicio.predecir(indice, embedding, clasificador, int(d))
+    particion = servicio.obtener_particion(dataset)
+    st.caption(
+        f"Conjunto de prueba de {dataset.upper()} ({particion.images_test.shape[0]} imágenes). "
+        "No participó en CV ni en el ajuste final."
+    )
 
-    columna_foto, columna_resultado = st.columns([1, 1.4], gap="large")
-    with columna_foto:
+    try:
+        prediccion = servicio.predecir(dataset, indice, embedding, algoritmo, busqueda)
+    except FileNotFoundError as exc:
+        st.error(str(exc))
+        return
+
+    col_foto, col_res = st.columns([1, 1.4], gap="large")
+    with col_foto:
         st.image(
-            servicio.imagen_prueba(indice),
+            servicio.imagen_prueba(dataset, indice),
             caption=prediccion.nombre_real,
             clamp=True,
             width=280,
         )
-    with columna_resultado:
+    with col_res:
         if prediccion.acierto:
-            st.success("El modelo identificó la cara.")
+            st.success("Acierto: la identidad predicha coincide con la real.")
         else:
-            st.error("El modelo no identificó la cara.")
-        real, predicha, probabilidad = st.columns(3)
-        real.markdown(f"**Identidad real**\n\n{prediccion.nombre_real}")
-        predicha.markdown(f"**Identidad predicha**\n\n{prediccion.nombre_predicho}")
-        probabilidad.markdown(f"**Probabilidad**\n\n{prediccion.probabilidad:.1%}")
+            st.error("Error: la identidad predicha no coincide con la real.")
+        c1, c2, c3 = st.columns(3)
+        c1.markdown(f"**Identidad real**\n\n{prediccion.nombre_real}")
+        c2.markdown(f"**Identidad predicha**\n\n{prediccion.nombre_predicho}")
+        c3.markdown(f"**Probabilidad**\n\n{prediccion.probabilidad:.1%}")
         st.caption(prediccion.nota_probabilidad)
         st.subheader("Cinco identidades más probables")
         tabla = pd.DataFrame(prediccion.top, columns=["identidad", "probabilidad"])
-        st.bar_chart(
-            tabla,
-            x="identidad",
-            y="probabilidad",
-            horizontal=True,
-            sort=False,
-        )
-
-
-def _etiqueta_embedding(nombre: str) -> str:
-    return {"pca": "PCA", "lda": "LDA", "fisherfaces":"Fisherfaces",}[nombre]
-
-
-def _etiqueta_clasificador(nombre: str) -> str:
-    return {"svm": "SVM", "knn": "k-NN", "arbol": "Árbol"}[nombre]
+        st.bar_chart(tabla, x="identidad", y="probabilidad", horizontal=True, sort=False)
 
 
 main()

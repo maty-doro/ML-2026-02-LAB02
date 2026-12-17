@@ -17,17 +17,21 @@ from pathlib import Path
 # Permite `python main.py` sin instalar el paquete.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from src.pipeline import PipelineExperimentos  # noqa: E402
+from src.experimentos_lab03 import (
+    ejecutar_lfw_lab03,
+    ejecutar_olivetti_lab03,
+    ejecutar_todo_lab03
+)
 
 
 def construir_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Experimentos de embeddings faciales lineales (LAB02).",
+        description="Experimentos de ensambles y validadción de LAB03.",
     )
     parser.add_argument(
         "etapa",
         choices=["olivetti", "lfw", "experimentos"],
-        help="Conjunto a evaluar. 'experimentos' corre Olivetti e intenta LFW.",
+        help="Conjunto a evaluar. 'experimentos' corre Olivetti y LFW.",
     )
     return parser
 
@@ -36,9 +40,9 @@ def main(argv: list[str] | None = None) -> int:
     args = construir_parser().parse_args(argv)
     pipeline = PipelineExperimentos()
     acciones = {
-        "olivetti": pipeline.ejecutar_olivetti,
-        "lfw": pipeline.ejecutar_lfw,
-        "experimentos": pipeline.ejecutar_experimentos,
+        "olivetti": ejecutar_olivetti_lab03,
+        "lfw": ejecutar_lfw_lab03,
+        "experimentos": ejecutar_todo_lab03,
     }
     acciones[args.etapa]()
     return 0

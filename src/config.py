@@ -27,7 +27,7 @@ RANDOM_STATE = int(os.getenv("RANDOM_STATE", "42"))
 TEST_SIZE = float(os.getenv("TEST_SIZE", "0.25"))
 
 # Dimensiones que se informan en la tabla. LDA queda acotada a C - 1.
-DIMENSIONES = (10, 20, 30)
+DIMENSIONES = (20, 30)
 DIMENSION_MAPAS = 20
 
 TSNE_PERPLEXITY = 30
@@ -36,6 +36,13 @@ UMAP_MIN_DIST = 0.1
 
 CLASIFICADORES = ("svm", "knn", "arbol")
 EMBEDDINGS = ("pca", "lda", "fisherfaces")
+
+EMBEDDIGNGS_LAB03 = ("PCA", "LDA", "Fisherfaces")
+ENSAMBLES_LAB03 = ("RF", "ADA", "GB")
+BUSQUEDAS_LAB03 = ("Grid", "Random")
+
+def ruta_modelo_lab03(dataset: str, embedding: str, algoritmo: str, busqueda: str) -> Path:
+    return DIR_MODELOS /"lab03" / dataset / f"{embedding}_{algoritmo}_{busqueda}.joblib"
 
 
 def ruta_modelo(dataset: str, embedding: str, modelo: str, d: int) -> Path:
