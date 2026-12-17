@@ -37,7 +37,7 @@ UMAP_MIN_DIST = 0.1
 CLASIFICADORES = ("svm", "knn", "arbol")
 EMBEDDINGS = ("pca", "lda", "fisherfaces")
 
-EMBEDDIGNGS_LAB03 = ("PCA", "LDA", "Fisherfaces")
+EMBEDDINGS_LAB03 = ("PCA", "LDA", "Fisherfaces")
 ENSAMBLES_LAB03 = ("RF", "ADA", "GB")
 BUSQUEDAS_LAB03 = ("Grid", "Random")
 

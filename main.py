@@ -38,7 +38,6 @@ def construir_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     args = construir_parser().parse_args(argv)
-    pipeline = PipelineExperimentos()
     acciones = {
         "olivetti": ejecutar_olivetti_lab03,
         "lfw": ejecutar_lfw_lab03,
