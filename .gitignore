@@ -20,8 +20,6 @@ __pycache__/
 .mypy_cache/
 
 # Salidas del pipeline (se regeneran)
-figuras/*
-!figuras/.gitkeep
 
 # Material docente local (no subir a GitHub)
 docs/
