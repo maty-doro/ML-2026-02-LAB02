@@ -25,7 +25,7 @@ TEST_SIZE = float(os.getenv("TEST_SIZE", "0.25"))
 # El apéndice C usa 1. Con 4 hilos (i5-7300HQ) los tiempos bajan ~3x; la semilla
 # garantiza los mismos resultados. Cambiar también en .env: N_JOBS=2
 # Indique el valor usado en la tabla de equipo y versiones del informe.
-N_JOBS = max(1, int(os.getenv("N_JOBS", "4")))
+N_JOBS = 3 #max(1, int(os.getenv("N_JOBS", "4")))
 
 # EDITABLE (informe): protocolo de validación. El enunciado fija 3 folds y 6 candidatos.
 N_FOLDS = 3
