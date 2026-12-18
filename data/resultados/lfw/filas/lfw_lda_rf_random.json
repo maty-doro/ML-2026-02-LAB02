@@ -1,0 +1,23 @@
+{
+  "clave": "lfw_lda_rf_random",
+  "firma": "7d87f5388662",
+  "dataset": "lfw",
+  "embedding": "lda",
+  "algoritmo": "rf",
+  "busqueda": "random",
+  "n_candidatos": 6,
+  "n_ajustes_cv": 18,
+  "mejores_parametros": "max_depth=None, min_samples_leaf=1, n_estimators=200",
+  "f1_cv": 0.1704251550995843,
+  "de_cv": 0.01766400625423111,
+  "accuracy_cv": 0.3136123136123136,
+  "f1_train_cv": 1.0,
+  "f1_test": 0.1195411758479829,
+  "accuracy_test": 0.23054755043227665,
+  "tiempo_busqueda_s": 79.62096286399992,
+  "tiempo_refit_s": 10.664001703262329,
+  "tiempo_prediccion_s": 0.08571460199982539,
+  "n_train": 2079,
+  "n_test": 694,
+  "n_clases": 50
+}

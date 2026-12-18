@@ -1,0 +1,23 @@
+{
+  "clave": "olivetti_pca_gb_grid",
+  "firma": "c26fb68df61f",
+  "dataset": "olivetti",
+  "embedding": "pca",
+  "algoritmo": "gb",
+  "busqueda": "grid",
+  "n_candidatos": 12,
+  "n_ajustes_cv": 36,
+  "mejores_parametros": "learning_rate=0.1, max_depth=2, n_estimators=100",
+  "f1_cv": 0.5162291412291412,
+  "de_cv": 0.06103780460930336,
+  "accuracy_cv": 0.5266666666666667,
+  "f1_train_cv": 1.0,
+  "f1_test": 0.6333134920634921,
+  "accuracy_test": 0.65,
+  "tiempo_busqueda_s": 151.92686085800005,
+  "tiempo_refit_s": 10.18737268447876,
+  "tiempo_prediccion_s": 0.011806434999925841,
+  "n_train": 300,
+  "n_test": 100,
+  "n_clases": 40
+}

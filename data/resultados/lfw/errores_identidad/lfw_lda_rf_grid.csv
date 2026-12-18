@@ -1,0 +1,51 @@
+identidad,nombre,n_test,n_errores,recall,confundida_con,dataset,embedding,algoritmo,busqueda
+0,Alejandro Toledo,10,10,0.0,Gerhard Schroeder,lfw,lda,rf,grid
+1,Alvaro Uribe,9,9,0.0,George W Bush,lfw,lda,rf,grid
+2,Andre Agassi,9,9,0.0,George W Bush,lfw,lda,rf,grid
+3,Ariel Sharon,19,17,0.10526315789473684,Jacques Chirac,lfw,lda,rf,grid
+4,Arnold Schwarzenegger,11,11,0.0,Colin Powell,lfw,lda,rf,grid
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,lda,rf,grid
+6,Bill Clinton,7,7,0.0,Tony Blair,lfw,lda,rf,grid
+7,Colin Powell,59,36,0.38983050847457623,George W Bush,lfw,lda,rf,grid
+8,David Beckham,8,8,0.0,Colin Powell,lfw,lda,rf,grid
+9,Donald Rumsfeld,30,22,0.2666666666666667,George W Bush,lfw,lda,rf,grid
+10,George Robertson,5,4,0.19999999999999996,Juan Carlos Ferrero,lfw,lda,rf,grid
+11,George W Bush,133,57,0.5714285714285714,Colin Powell,lfw,lda,rf,grid
+12,Gerhard Schroeder,27,23,0.14814814814814814,Arnold Schwarzenegger,lfw,lda,rf,grid
+13,Gloria Macapagal Arroyo,11,7,0.36363636363636365,Ariel Sharon,lfw,lda,rf,grid
+14,Gray Davis,7,7,0.0,John Ashcroft,lfw,lda,rf,grid
+15,Guillermo Coria,8,8,0.0,George W Bush,lfw,lda,rf,grid
+16,Hamid Karzai,5,5,0.0,Andre Agassi,lfw,lda,rf,grid
+17,Hans Blix,10,9,0.09999999999999998,George W Bush,lfw,lda,rf,grid
+18,Hugo Chavez,18,16,0.11111111111111116,George W Bush,lfw,lda,rf,grid
+19,Jack Straw,7,7,0.0,Ariel Sharon,lfw,lda,rf,grid
+20,Jacques Chirac,13,13,0.0,Donald Rumsfeld,lfw,lda,rf,grid
+21,Jean Chretien,14,13,0.0714285714285714,Colin Powell,lfw,lda,rf,grid
+22,Jennifer Capriati,11,11,0.0,George W Bush,lfw,lda,rf,grid
+23,Jeremy Greenstock,6,6,0.0,Andre Agassi,lfw,lda,rf,grid
+24,John Ashcroft,13,12,0.07692307692307687,Ariel Sharon,lfw,lda,rf,grid
+25,John Negroponte,8,8,0.0,Colin Powell,lfw,lda,rf,grid
+26,Jose Maria Aznar,6,6,0.0,Tony Blair,lfw,lda,rf,grid
+27,Juan Carlos Ferrero,7,7,0.0,Laura Bush,lfw,lda,rf,grid
+28,Junichiro Koizumi,15,9,0.4,Tony Blair,lfw,lda,rf,grid
+29,Kofi Annan,8,6,0.25,Ariel Sharon,lfw,lda,rf,grid
+30,Laura Bush,10,4,0.6,Tony Blair,lfw,lda,rf,grid
+31,Lleyton Hewitt,10,8,0.19999999999999996,Donald Rumsfeld,lfw,lda,rf,grid
+32,Luiz Inacio Lula da Silva,12,10,0.16666666666666663,Colin Powell,lfw,lda,rf,grid
+33,Mahmoud Abbas,7,7,0.0,Donald Rumsfeld,lfw,lda,rf,grid
+34,Megawati Sukarnoputri,8,7,0.125,Andre Agassi,lfw,lda,rf,grid
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,lda,rf,grid
+36,Recep Tayyip Erdogan,8,8,0.0,Alvaro Uribe,lfw,lda,rf,grid
+37,Ricardo Lagos,7,7,0.0,George W Bush,lfw,lda,rf,grid
+38,Roh Moo-hyun,8,5,0.375,Colin Powell,lfw,lda,rf,grid
+39,Rudolph Giuliani,6,6,0.0,Donald Rumsfeld,lfw,lda,rf,grid
+40,Saddam Hussein,6,5,0.16666666666666663,George Robertson,lfw,lda,rf,grid
+41,Serena Williams,13,9,0.3076923076923077,Colin Powell,lfw,lda,rf,grid
+42,Silvio Berlusconi,8,8,0.0,George W Bush,lfw,lda,rf,grid
+43,Tiger Woods,6,5,0.16666666666666663,Colin Powell,lfw,lda,rf,grid
+44,Tom Daschle,6,6,0.0,Donald Rumsfeld,lfw,lda,rf,grid
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,lda,rf,grid
+46,Tony Blair,36,29,0.19444444444444442,George W Bush,lfw,lda,rf,grid
+47,Vicente Fox,8,8,0.0,Ariel Sharon,lfw,lda,rf,grid
+48,Vladimir Putin,12,11,0.08333333333333337,Colin Powell,lfw,lda,rf,grid
+49,Winona Ryder,6,6,0.0,Jennifer Capriati,lfw,lda,rf,grid

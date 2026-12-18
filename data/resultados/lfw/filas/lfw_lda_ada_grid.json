@@ -1,0 +1,23 @@
+{
+  "clave": "lfw_lda_ada_grid",
+  "firma": "231d235b636d",
+  "dataset": "lfw",
+  "embedding": "lda",
+  "algoritmo": "ada",
+  "busqueda": "grid",
+  "n_candidatos": 12,
+  "n_ajustes_cv": 36,
+  "mejores_parametros": "estimator__max_depth=2, learning_rate=1.0, n_estimators=200",
+  "f1_cv": 0.062105678600284576,
+  "de_cv": 0.01346146762486605,
+  "accuracy_cv": 0.16113516113516113,
+  "f1_train_cv": 0.7758147517209418,
+  "f1_test": 0.03783847775401657,
+  "accuracy_test": 0.0936599423631124,
+  "tiempo_busqueda_s": 175.2271947220006,
+  "tiempo_refit_s": 14.99881911277771,
+  "tiempo_prediccion_s": 0.142682409000372,
+  "n_train": 2079,
+  "n_test": 694,
+  "n_clases": 50
+}

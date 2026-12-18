@@ -1,0 +1,1621 @@
+identidad,nombre,n_test,n_errores,recall,confundida_con,dataset,embedding,algoritmo,busqueda
+0,Identidad 0,2,2,0.0,Identidad 12,olivetti,fisherfaces,ada,grid
+1,Identidad 1,3,2,0.3333333333333333,Identidad 39,olivetti,fisherfaces,ada,grid
+2,Identidad 2,3,3,0.0,Identidad 12,olivetti,fisherfaces,ada,grid
+3,Identidad 3,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+4,Identidad 4,2,1,0.5,Identidad 39,olivetti,fisherfaces,ada,grid
+5,Identidad 5,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+6,Identidad 6,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+7,Identidad 7,3,3,0.0,Identidad 12,olivetti,fisherfaces,ada,grid
+8,Identidad 8,2,1,0.5,Identidad 39,olivetti,fisherfaces,ada,grid
+9,Identidad 9,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+10,Identidad 10,3,3,0.0,Identidad 4,olivetti,fisherfaces,ada,grid
+11,Identidad 11,3,2,0.3333333333333333,Identidad 12,olivetti,fisherfaces,ada,grid
+12,Identidad 12,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+13,Identidad 13,2,0,1.0,,olivetti,fisherfaces,ada,grid
+14,Identidad 14,3,2,0.3333333333333333,Identidad 39,olivetti,fisherfaces,ada,grid
+15,Identidad 15,2,2,0.0,Identidad 12,olivetti,fisherfaces,ada,grid
+16,Identidad 16,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+17,Identidad 17,2,2,0.0,Identidad 12,olivetti,fisherfaces,ada,grid
+18,Identidad 18,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+19,Identidad 19,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+20,Identidad 20,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+21,Identidad 21,3,3,0.0,Identidad 4,olivetti,fisherfaces,ada,grid
+22,Identidad 22,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+23,Identidad 23,3,2,0.3333333333333333,Identidad 12,olivetti,fisherfaces,ada,grid
+24,Identidad 24,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+25,Identidad 25,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+26,Identidad 26,2,2,0.0,Identidad 4,olivetti,fisherfaces,ada,grid
+27,Identidad 27,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+28,Identidad 28,3,3,0.0,Identidad 12,olivetti,fisherfaces,ada,grid
+29,Identidad 29,3,2,0.3333333333333333,Identidad 39,olivetti,fisherfaces,ada,grid
+30,Identidad 30,3,3,0.0,Identidad 12,olivetti,fisherfaces,ada,grid
+31,Identidad 31,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+32,Identidad 32,3,1,0.6666666666666667,Identidad 23,olivetti,fisherfaces,ada,grid
+33,Identidad 33,2,0,1.0,,olivetti,fisherfaces,ada,grid
+34,Identidad 34,2,2,0.0,Identidad 12,olivetti,fisherfaces,ada,grid
+35,Identidad 35,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,grid
+36,Identidad 36,3,2,0.3333333333333333,Identidad 12,olivetti,fisherfaces,ada,grid
+37,Identidad 37,2,0,1.0,,olivetti,fisherfaces,ada,grid
+38,Identidad 38,3,2,0.3333333333333333,Identidad 12,olivetti,fisherfaces,ada,grid
+39,Identidad 39,2,0,1.0,,olivetti,fisherfaces,ada,grid
+0,Identidad 0,2,2,0.0,Identidad 12,olivetti,fisherfaces,ada,random
+1,Identidad 1,3,2,0.3333333333333333,Identidad 39,olivetti,fisherfaces,ada,random
+2,Identidad 2,3,3,0.0,Identidad 12,olivetti,fisherfaces,ada,random
+3,Identidad 3,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+4,Identidad 4,2,1,0.5,Identidad 39,olivetti,fisherfaces,ada,random
+5,Identidad 5,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+6,Identidad 6,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+7,Identidad 7,3,3,0.0,Identidad 12,olivetti,fisherfaces,ada,random
+8,Identidad 8,2,1,0.5,Identidad 39,olivetti,fisherfaces,ada,random
+9,Identidad 9,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+10,Identidad 10,3,3,0.0,Identidad 4,olivetti,fisherfaces,ada,random
+11,Identidad 11,3,2,0.3333333333333333,Identidad 12,olivetti,fisherfaces,ada,random
+12,Identidad 12,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+13,Identidad 13,2,0,1.0,,olivetti,fisherfaces,ada,random
+14,Identidad 14,3,2,0.3333333333333333,Identidad 39,olivetti,fisherfaces,ada,random
+15,Identidad 15,2,2,0.0,Identidad 12,olivetti,fisherfaces,ada,random
+16,Identidad 16,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+17,Identidad 17,2,2,0.0,Identidad 12,olivetti,fisherfaces,ada,random
+18,Identidad 18,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+19,Identidad 19,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+20,Identidad 20,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+21,Identidad 21,3,3,0.0,Identidad 4,olivetti,fisherfaces,ada,random
+22,Identidad 22,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+23,Identidad 23,3,2,0.3333333333333333,Identidad 12,olivetti,fisherfaces,ada,random
+24,Identidad 24,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+25,Identidad 25,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+26,Identidad 26,2,2,0.0,Identidad 4,olivetti,fisherfaces,ada,random
+27,Identidad 27,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+28,Identidad 28,3,3,0.0,Identidad 12,olivetti,fisherfaces,ada,random
+29,Identidad 29,3,2,0.3333333333333333,Identidad 39,olivetti,fisherfaces,ada,random
+30,Identidad 30,3,3,0.0,Identidad 12,olivetti,fisherfaces,ada,random
+31,Identidad 31,2,2,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+32,Identidad 32,3,1,0.6666666666666667,Identidad 23,olivetti,fisherfaces,ada,random
+33,Identidad 33,2,0,1.0,,olivetti,fisherfaces,ada,random
+34,Identidad 34,2,2,0.0,Identidad 12,olivetti,fisherfaces,ada,random
+35,Identidad 35,3,3,0.0,Identidad 39,olivetti,fisherfaces,ada,random
+36,Identidad 36,3,2,0.3333333333333333,Identidad 12,olivetti,fisherfaces,ada,random
+37,Identidad 37,2,0,1.0,,olivetti,fisherfaces,ada,random
+38,Identidad 38,3,2,0.3333333333333333,Identidad 12,olivetti,fisherfaces,ada,random
+39,Identidad 39,2,0,1.0,,olivetti,fisherfaces,ada,random
+0,Identidad 0,2,1,0.5,Identidad 15,olivetti,fisherfaces,gb,grid
+1,Identidad 1,3,1,0.6666666666666667,Identidad 30,olivetti,fisherfaces,gb,grid
+2,Identidad 2,3,2,0.3333333333333333,Identidad 20,olivetti,fisherfaces,gb,grid
+3,Identidad 3,3,0,1.0,,olivetti,fisherfaces,gb,grid
+4,Identidad 4,2,0,1.0,,olivetti,fisherfaces,gb,grid
+5,Identidad 5,3,0,1.0,,olivetti,fisherfaces,gb,grid
+6,Identidad 6,2,1,0.5,Identidad 0,olivetti,fisherfaces,gb,grid
+7,Identidad 7,3,2,0.3333333333333333,Identidad 15,olivetti,fisherfaces,gb,grid
+8,Identidad 8,2,0,1.0,,olivetti,fisherfaces,gb,grid
+9,Identidad 9,2,2,0.0,Identidad 17,olivetti,fisherfaces,gb,grid
+10,Identidad 10,3,2,0.3333333333333333,Identidad 25,olivetti,fisherfaces,gb,grid
+11,Identidad 11,3,0,1.0,,olivetti,fisherfaces,gb,grid
+12,Identidad 12,2,0,1.0,,olivetti,fisherfaces,gb,grid
+13,Identidad 13,2,0,1.0,,olivetti,fisherfaces,gb,grid
+14,Identidad 14,3,2,0.3333333333333333,Identidad 8,olivetti,fisherfaces,gb,grid
+15,Identidad 15,2,1,0.5,Identidad 17,olivetti,fisherfaces,gb,grid
+16,Identidad 16,2,2,0.0,Identidad 2,olivetti,fisherfaces,gb,grid
+17,Identidad 17,2,1,0.5,Identidad 22,olivetti,fisherfaces,gb,grid
+18,Identidad 18,3,0,1.0,,olivetti,fisherfaces,gb,grid
+19,Identidad 19,2,0,1.0,,olivetti,fisherfaces,gb,grid
+20,Identidad 20,3,0,1.0,,olivetti,fisherfaces,gb,grid
+21,Identidad 21,3,3,0.0,Identidad 4,olivetti,fisherfaces,gb,grid
+22,Identidad 22,3,1,0.6666666666666667,Identidad 3,olivetti,fisherfaces,gb,grid
+23,Identidad 23,3,2,0.3333333333333333,Identidad 15,olivetti,fisherfaces,gb,grid
+24,Identidad 24,2,0,1.0,,olivetti,fisherfaces,gb,grid
+25,Identidad 25,2,1,0.5,Identidad 11,olivetti,fisherfaces,gb,grid
+26,Identidad 26,2,1,0.5,Identidad 12,olivetti,fisherfaces,gb,grid
+27,Identidad 27,2,2,0.0,Identidad 12,olivetti,fisherfaces,gb,grid
+28,Identidad 28,3,0,1.0,,olivetti,fisherfaces,gb,grid
+29,Identidad 29,3,1,0.6666666666666667,Identidad 4,olivetti,fisherfaces,gb,grid
+30,Identidad 30,3,0,1.0,,olivetti,fisherfaces,gb,grid
+31,Identidad 31,2,1,0.5,Identidad 2,olivetti,fisherfaces,gb,grid
+32,Identidad 32,3,0,1.0,,olivetti,fisherfaces,gb,grid
+33,Identidad 33,2,0,1.0,,olivetti,fisherfaces,gb,grid
+34,Identidad 34,2,2,0.0,Identidad 17,olivetti,fisherfaces,gb,grid
+35,Identidad 35,3,1,0.6666666666666667,Identidad 30,olivetti,fisherfaces,gb,grid
+36,Identidad 36,3,0,1.0,,olivetti,fisherfaces,gb,grid
+37,Identidad 37,2,0,1.0,,olivetti,fisherfaces,gb,grid
+38,Identidad 38,3,2,0.3333333333333333,Identidad 20,olivetti,fisherfaces,gb,grid
+39,Identidad 39,2,0,1.0,,olivetti,fisherfaces,gb,grid
+0,Identidad 0,2,1,0.5,Identidad 15,olivetti,fisherfaces,gb,random
+1,Identidad 1,3,0,1.0,,olivetti,fisherfaces,gb,random
+2,Identidad 2,3,2,0.3333333333333333,Identidad 20,olivetti,fisherfaces,gb,random
+3,Identidad 3,3,1,0.6666666666666667,Identidad 39,olivetti,fisherfaces,gb,random
+4,Identidad 4,2,0,1.0,,olivetti,fisherfaces,gb,random
+5,Identidad 5,3,1,0.6666666666666667,Identidad 18,olivetti,fisherfaces,gb,random
+6,Identidad 6,2,1,0.5,Identidad 18,olivetti,fisherfaces,gb,random
+7,Identidad 7,3,2,0.3333333333333333,Identidad 5,olivetti,fisherfaces,gb,random
+8,Identidad 8,2,1,0.5,Identidad 14,olivetti,fisherfaces,gb,random
+9,Identidad 9,2,2,0.0,Identidad 11,olivetti,fisherfaces,gb,random
+10,Identidad 10,3,2,0.3333333333333333,Identidad 11,olivetti,fisherfaces,gb,random
+11,Identidad 11,3,1,0.6666666666666667,Identidad 39,olivetti,fisherfaces,gb,random
+12,Identidad 12,2,0,1.0,,olivetti,fisherfaces,gb,random
+13,Identidad 13,2,0,1.0,,olivetti,fisherfaces,gb,random
+14,Identidad 14,3,2,0.3333333333333333,Identidad 8,olivetti,fisherfaces,gb,random
+15,Identidad 15,2,1,0.5,Identidad 0,olivetti,fisherfaces,gb,random
+16,Identidad 16,2,2,0.0,Identidad 2,olivetti,fisherfaces,gb,random
+17,Identidad 17,2,1,0.5,Identidad 22,olivetti,fisherfaces,gb,random
+18,Identidad 18,3,0,1.0,,olivetti,fisherfaces,gb,random
+19,Identidad 19,2,0,1.0,,olivetti,fisherfaces,gb,random
+20,Identidad 20,3,0,1.0,,olivetti,fisherfaces,gb,random
+21,Identidad 21,3,2,0.3333333333333333,Identidad 4,olivetti,fisherfaces,gb,random
+22,Identidad 22,3,1,0.6666666666666667,Identidad 3,olivetti,fisherfaces,gb,random
+23,Identidad 23,3,2,0.3333333333333333,Identidad 15,olivetti,fisherfaces,gb,random
+24,Identidad 24,2,0,1.0,,olivetti,fisherfaces,gb,random
+25,Identidad 25,2,1,0.5,Identidad 11,olivetti,fisherfaces,gb,random
+26,Identidad 26,2,1,0.5,Identidad 12,olivetti,fisherfaces,gb,random
+27,Identidad 27,2,2,0.0,Identidad 12,olivetti,fisherfaces,gb,random
+28,Identidad 28,3,1,0.6666666666666667,Identidad 12,olivetti,fisherfaces,gb,random
+29,Identidad 29,3,2,0.3333333333333333,Identidad 4,olivetti,fisherfaces,gb,random
+30,Identidad 30,3,0,1.0,,olivetti,fisherfaces,gb,random
+31,Identidad 31,2,1,0.5,Identidad 4,olivetti,fisherfaces,gb,random
+32,Identidad 32,3,0,1.0,,olivetti,fisherfaces,gb,random
+33,Identidad 33,2,0,1.0,,olivetti,fisherfaces,gb,random
+34,Identidad 34,2,2,0.0,Identidad 17,olivetti,fisherfaces,gb,random
+35,Identidad 35,3,1,0.6666666666666667,Identidad 4,olivetti,fisherfaces,gb,random
+36,Identidad 36,3,0,1.0,,olivetti,fisherfaces,gb,random
+37,Identidad 37,2,0,1.0,,olivetti,fisherfaces,gb,random
+38,Identidad 38,3,2,0.3333333333333333,Identidad 20,olivetti,fisherfaces,gb,random
+39,Identidad 39,2,0,1.0,,olivetti,fisherfaces,gb,random
+0,Identidad 0,2,1,0.5,Identidad 15,olivetti,fisherfaces,rf,grid
+1,Identidad 1,3,0,1.0,,olivetti,fisherfaces,rf,grid
+2,Identidad 2,3,2,0.3333333333333333,Identidad 37,olivetti,fisherfaces,rf,grid
+3,Identidad 3,3,0,1.0,,olivetti,fisherfaces,rf,grid
+4,Identidad 4,2,0,1.0,,olivetti,fisherfaces,rf,grid
+5,Identidad 5,3,0,1.0,,olivetti,fisherfaces,rf,grid
+6,Identidad 6,2,0,1.0,,olivetti,fisherfaces,rf,grid
+7,Identidad 7,3,0,1.0,,olivetti,fisherfaces,rf,grid
+8,Identidad 8,2,0,1.0,,olivetti,fisherfaces,rf,grid
+9,Identidad 9,2,0,1.0,,olivetti,fisherfaces,rf,grid
+10,Identidad 10,3,0,1.0,,olivetti,fisherfaces,rf,grid
+11,Identidad 11,3,0,1.0,,olivetti,fisherfaces,rf,grid
+12,Identidad 12,2,0,1.0,,olivetti,fisherfaces,rf,grid
+13,Identidad 13,2,0,1.0,,olivetti,fisherfaces,rf,grid
+14,Identidad 14,3,0,1.0,,olivetti,fisherfaces,rf,grid
+15,Identidad 15,2,0,1.0,,olivetti,fisherfaces,rf,grid
+16,Identidad 16,2,0,1.0,,olivetti,fisherfaces,rf,grid
+17,Identidad 17,2,0,1.0,,olivetti,fisherfaces,rf,grid
+18,Identidad 18,3,0,1.0,,olivetti,fisherfaces,rf,grid
+19,Identidad 19,2,0,1.0,,olivetti,fisherfaces,rf,grid
+20,Identidad 20,3,0,1.0,,olivetti,fisherfaces,rf,grid
+21,Identidad 21,3,1,0.6666666666666667,Identidad 28,olivetti,fisherfaces,rf,grid
+22,Identidad 22,3,1,0.6666666666666667,Identidad 3,olivetti,fisherfaces,rf,grid
+23,Identidad 23,3,1,0.6666666666666667,Identidad 15,olivetti,fisherfaces,rf,grid
+24,Identidad 24,2,0,1.0,,olivetti,fisherfaces,rf,grid
+25,Identidad 25,2,0,1.0,,olivetti,fisherfaces,rf,grid
+26,Identidad 26,2,0,1.0,,olivetti,fisherfaces,rf,grid
+27,Identidad 27,2,0,1.0,,olivetti,fisherfaces,rf,grid
+28,Identidad 28,3,0,1.0,,olivetti,fisherfaces,rf,grid
+29,Identidad 29,3,0,1.0,,olivetti,fisherfaces,rf,grid
+30,Identidad 30,3,0,1.0,,olivetti,fisherfaces,rf,grid
+31,Identidad 31,2,0,1.0,,olivetti,fisherfaces,rf,grid
+32,Identidad 32,3,0,1.0,,olivetti,fisherfaces,rf,grid
+33,Identidad 33,2,0,1.0,,olivetti,fisherfaces,rf,grid
+34,Identidad 34,2,1,0.5,Identidad 24,olivetti,fisherfaces,rf,grid
+35,Identidad 35,3,0,1.0,,olivetti,fisherfaces,rf,grid
+36,Identidad 36,3,0,1.0,,olivetti,fisherfaces,rf,grid
+37,Identidad 37,2,0,1.0,,olivetti,fisherfaces,rf,grid
+38,Identidad 38,3,0,1.0,,olivetti,fisherfaces,rf,grid
+39,Identidad 39,2,0,1.0,,olivetti,fisherfaces,rf,grid
+0,Identidad 0,2,1,0.5,Identidad 15,olivetti,fisherfaces,rf,random
+1,Identidad 1,3,0,1.0,,olivetti,fisherfaces,rf,random
+2,Identidad 2,3,2,0.3333333333333333,Identidad 37,olivetti,fisherfaces,rf,random
+3,Identidad 3,3,0,1.0,,olivetti,fisherfaces,rf,random
+4,Identidad 4,2,0,1.0,,olivetti,fisherfaces,rf,random
+5,Identidad 5,3,0,1.0,,olivetti,fisherfaces,rf,random
+6,Identidad 6,2,0,1.0,,olivetti,fisherfaces,rf,random
+7,Identidad 7,3,0,1.0,,olivetti,fisherfaces,rf,random
+8,Identidad 8,2,0,1.0,,olivetti,fisherfaces,rf,random
+9,Identidad 9,2,0,1.0,,olivetti,fisherfaces,rf,random
+10,Identidad 10,3,0,1.0,,olivetti,fisherfaces,rf,random
+11,Identidad 11,3,0,1.0,,olivetti,fisherfaces,rf,random
+12,Identidad 12,2,0,1.0,,olivetti,fisherfaces,rf,random
+13,Identidad 13,2,0,1.0,,olivetti,fisherfaces,rf,random
+14,Identidad 14,3,0,1.0,,olivetti,fisherfaces,rf,random
+15,Identidad 15,2,0,1.0,,olivetti,fisherfaces,rf,random
+16,Identidad 16,2,0,1.0,,olivetti,fisherfaces,rf,random
+17,Identidad 17,2,0,1.0,,olivetti,fisherfaces,rf,random
+18,Identidad 18,3,0,1.0,,olivetti,fisherfaces,rf,random
+19,Identidad 19,2,0,1.0,,olivetti,fisherfaces,rf,random
+20,Identidad 20,3,0,1.0,,olivetti,fisherfaces,rf,random
+21,Identidad 21,3,1,0.6666666666666667,Identidad 28,olivetti,fisherfaces,rf,random
+22,Identidad 22,3,1,0.6666666666666667,Identidad 3,olivetti,fisherfaces,rf,random
+23,Identidad 23,3,1,0.6666666666666667,Identidad 15,olivetti,fisherfaces,rf,random
+24,Identidad 24,2,0,1.0,,olivetti,fisherfaces,rf,random
+25,Identidad 25,2,0,1.0,,olivetti,fisherfaces,rf,random
+26,Identidad 26,2,0,1.0,,olivetti,fisherfaces,rf,random
+27,Identidad 27,2,0,1.0,,olivetti,fisherfaces,rf,random
+28,Identidad 28,3,0,1.0,,olivetti,fisherfaces,rf,random
+29,Identidad 29,3,0,1.0,,olivetti,fisherfaces,rf,random
+30,Identidad 30,3,0,1.0,,olivetti,fisherfaces,rf,random
+31,Identidad 31,2,0,1.0,,olivetti,fisherfaces,rf,random
+32,Identidad 32,3,0,1.0,,olivetti,fisherfaces,rf,random
+33,Identidad 33,2,0,1.0,,olivetti,fisherfaces,rf,random
+34,Identidad 34,2,1,0.5,Identidad 24,olivetti,fisherfaces,rf,random
+35,Identidad 35,3,0,1.0,,olivetti,fisherfaces,rf,random
+36,Identidad 36,3,0,1.0,,olivetti,fisherfaces,rf,random
+37,Identidad 37,2,0,1.0,,olivetti,fisherfaces,rf,random
+38,Identidad 38,3,0,1.0,,olivetti,fisherfaces,rf,random
+39,Identidad 39,2,0,1.0,,olivetti,fisherfaces,rf,random
+0,Identidad 0,2,1,0.5,Identidad 39,olivetti,lda,ada,grid
+1,Identidad 1,3,1,0.6666666666666667,Identidad 12,olivetti,lda,ada,grid
+2,Identidad 2,3,3,0.0,Identidad 22,olivetti,lda,ada,grid
+3,Identidad 3,3,3,0.0,Identidad 12,olivetti,lda,ada,grid
+4,Identidad 4,2,0,1.0,,olivetti,lda,ada,grid
+5,Identidad 5,3,2,0.3333333333333333,Identidad 4,olivetti,lda,ada,grid
+6,Identidad 6,2,1,0.5,Identidad 11,olivetti,lda,ada,grid
+7,Identidad 7,3,2,0.3333333333333333,Identidad 24,olivetti,lda,ada,grid
+8,Identidad 8,2,2,0.0,Identidad 22,olivetti,lda,ada,grid
+9,Identidad 9,2,1,0.5,Identidad 4,olivetti,lda,ada,grid
+10,Identidad 10,3,3,0.0,Identidad 22,olivetti,lda,ada,grid
+11,Identidad 11,3,1,0.6666666666666667,Identidad 22,olivetti,lda,ada,grid
+12,Identidad 12,2,1,0.5,Identidad 11,olivetti,lda,ada,grid
+13,Identidad 13,2,0,1.0,,olivetti,lda,ada,grid
+14,Identidad 14,3,3,0.0,Identidad 22,olivetti,lda,ada,grid
+15,Identidad 15,2,1,0.5,Identidad 34,olivetti,lda,ada,grid
+16,Identidad 16,2,2,0.0,Identidad 34,olivetti,lda,ada,grid
+17,Identidad 17,2,1,0.5,Identidad 39,olivetti,lda,ada,grid
+18,Identidad 18,3,1,0.6666666666666667,Identidad 24,olivetti,lda,ada,grid
+19,Identidad 19,2,1,0.5,Identidad 20,olivetti,lda,ada,grid
+20,Identidad 20,3,0,1.0,,olivetti,lda,ada,grid
+21,Identidad 21,3,1,0.6666666666666667,Identidad 22,olivetti,lda,ada,grid
+22,Identidad 22,3,0,1.0,,olivetti,lda,ada,grid
+23,Identidad 23,3,2,0.3333333333333333,Identidad 20,olivetti,lda,ada,grid
+24,Identidad 24,2,2,0.0,Identidad 22,olivetti,lda,ada,grid
+25,Identidad 25,2,1,0.5,Identidad 22,olivetti,lda,ada,grid
+26,Identidad 26,2,0,1.0,,olivetti,lda,ada,grid
+27,Identidad 27,2,2,0.0,Identidad 34,olivetti,lda,ada,grid
+28,Identidad 28,3,2,0.3333333333333333,Identidad 34,olivetti,lda,ada,grid
+29,Identidad 29,3,2,0.3333333333333333,Identidad 20,olivetti,lda,ada,grid
+30,Identidad 30,3,2,0.3333333333333333,Identidad 4,olivetti,lda,ada,grid
+31,Identidad 31,2,1,0.5,Identidad 39,olivetti,lda,ada,grid
+32,Identidad 32,3,0,1.0,,olivetti,lda,ada,grid
+33,Identidad 33,2,0,1.0,,olivetti,lda,ada,grid
+34,Identidad 34,2,0,1.0,,olivetti,lda,ada,grid
+35,Identidad 35,3,2,0.3333333333333333,Identidad 20,olivetti,lda,ada,grid
+36,Identidad 36,3,1,0.6666666666666667,Identidad 39,olivetti,lda,ada,grid
+37,Identidad 37,2,0,1.0,,olivetti,lda,ada,grid
+38,Identidad 38,3,2,0.3333333333333333,Identidad 20,olivetti,lda,ada,grid
+39,Identidad 39,2,0,1.0,,olivetti,lda,ada,grid
+0,Identidad 0,2,1,0.5,Identidad 39,olivetti,lda,ada,random
+1,Identidad 1,3,3,0.0,Identidad 39,olivetti,lda,ada,random
+2,Identidad 2,3,3,0.0,Identidad 39,olivetti,lda,ada,random
+3,Identidad 3,3,3,0.0,Identidad 14,olivetti,lda,ada,random
+4,Identidad 4,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+5,Identidad 5,3,2,0.3333333333333333,Identidad 4,olivetti,lda,ada,random
+6,Identidad 6,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+7,Identidad 7,3,2,0.3333333333333333,Identidad 11,olivetti,lda,ada,random
+8,Identidad 8,2,1,0.5,Identidad 11,olivetti,lda,ada,random
+9,Identidad 9,2,2,0.0,Identidad 4,olivetti,lda,ada,random
+10,Identidad 10,3,2,0.3333333333333333,Identidad 8,olivetti,lda,ada,random
+11,Identidad 11,3,1,0.6666666666666667,Identidad 39,olivetti,lda,ada,random
+12,Identidad 12,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+13,Identidad 13,2,0,1.0,,olivetti,lda,ada,random
+14,Identidad 14,3,3,0.0,Identidad 11,olivetti,lda,ada,random
+15,Identidad 15,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+16,Identidad 16,2,2,0.0,Identidad 8,olivetti,lda,ada,random
+17,Identidad 17,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+18,Identidad 18,3,1,0.6666666666666667,Identidad 11,olivetti,lda,ada,random
+19,Identidad 19,2,2,0.0,Identidad 4,olivetti,lda,ada,random
+20,Identidad 20,3,3,0.0,Identidad 4,olivetti,lda,ada,random
+21,Identidad 21,3,1,0.6666666666666667,Identidad 39,olivetti,lda,ada,random
+22,Identidad 22,3,3,0.0,Identidad 8,olivetti,lda,ada,random
+23,Identidad 23,3,2,0.3333333333333333,Identidad 4,olivetti,lda,ada,random
+24,Identidad 24,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+25,Identidad 25,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+26,Identidad 26,2,1,0.5,Identidad 24,olivetti,lda,ada,random
+27,Identidad 27,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+28,Identidad 28,3,3,0.0,Identidad 4,olivetti,lda,ada,random
+29,Identidad 29,3,3,0.0,Identidad 4,olivetti,lda,ada,random
+30,Identidad 30,3,2,0.3333333333333333,Identidad 11,olivetti,lda,ada,random
+31,Identidad 31,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+32,Identidad 32,3,1,0.6666666666666667,Identidad 20,olivetti,lda,ada,random
+33,Identidad 33,2,0,1.0,,olivetti,lda,ada,random
+34,Identidad 34,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+35,Identidad 35,3,1,0.6666666666666667,Identidad 11,olivetti,lda,ada,random
+36,Identidad 36,3,1,0.6666666666666667,Identidad 11,olivetti,lda,ada,random
+37,Identidad 37,2,0,1.0,,olivetti,lda,ada,random
+38,Identidad 38,3,2,0.3333333333333333,Identidad 4,olivetti,lda,ada,random
+39,Identidad 39,2,2,0.0,Identidad 11,olivetti,lda,ada,random
+0,Identidad 0,2,0,1.0,,olivetti,lda,gb,grid
+1,Identidad 1,3,0,1.0,,olivetti,lda,gb,grid
+2,Identidad 2,3,3,0.0,Identidad 39,olivetti,lda,gb,grid
+3,Identidad 3,3,2,0.3333333333333333,Identidad 14,olivetti,lda,gb,grid
+4,Identidad 4,2,0,1.0,,olivetti,lda,gb,grid
+5,Identidad 5,3,1,0.6666666666666667,Identidad 4,olivetti,lda,gb,grid
+6,Identidad 6,2,1,0.5,Identidad 31,olivetti,lda,gb,grid
+7,Identidad 7,3,2,0.3333333333333333,Identidad 37,olivetti,lda,gb,grid
+8,Identidad 8,2,0,1.0,,olivetti,lda,gb,grid
+9,Identidad 9,2,1,0.5,Identidad 39,olivetti,lda,gb,grid
+10,Identidad 10,3,2,0.3333333333333333,Identidad 14,olivetti,lda,gb,grid
+11,Identidad 11,3,1,0.6666666666666667,Identidad 8,olivetti,lda,gb,grid
+12,Identidad 12,2,0,1.0,,olivetti,lda,gb,grid
+13,Identidad 13,2,0,1.0,,olivetti,lda,gb,grid
+14,Identidad 14,3,0,1.0,,olivetti,lda,gb,grid
+15,Identidad 15,2,0,1.0,,olivetti,lda,gb,grid
+16,Identidad 16,2,0,1.0,,olivetti,lda,gb,grid
+17,Identidad 17,2,1,0.5,Identidad 2,olivetti,lda,gb,grid
+18,Identidad 18,3,1,0.6666666666666667,Identidad 38,olivetti,lda,gb,grid
+19,Identidad 19,2,1,0.5,Identidad 14,olivetti,lda,gb,grid
+20,Identidad 20,3,0,1.0,,olivetti,lda,gb,grid
+21,Identidad 21,3,1,0.6666666666666667,Identidad 20,olivetti,lda,gb,grid
+22,Identidad 22,3,1,0.6666666666666667,Identidad 14,olivetti,lda,gb,grid
+23,Identidad 23,3,1,0.6666666666666667,Identidad 20,olivetti,lda,gb,grid
+24,Identidad 24,2,0,1.0,,olivetti,lda,gb,grid
+25,Identidad 25,2,1,0.5,Identidad 3,olivetti,lda,gb,grid
+26,Identidad 26,2,0,1.0,,olivetti,lda,gb,grid
+27,Identidad 27,2,2,0.0,Identidad 28,olivetti,lda,gb,grid
+28,Identidad 28,3,1,0.6666666666666667,Identidad 0,olivetti,lda,gb,grid
+29,Identidad 29,3,1,0.6666666666666667,Identidad 23,olivetti,lda,gb,grid
+30,Identidad 30,3,1,0.6666666666666667,Identidad 39,olivetti,lda,gb,grid
+31,Identidad 31,2,1,0.5,Identidad 30,olivetti,lda,gb,grid
+32,Identidad 32,3,0,1.0,,olivetti,lda,gb,grid
+33,Identidad 33,2,0,1.0,,olivetti,lda,gb,grid
+34,Identidad 34,2,2,0.0,Identidad 12,olivetti,lda,gb,grid
+35,Identidad 35,3,1,0.6666666666666667,Identidad 20,olivetti,lda,gb,grid
+36,Identidad 36,3,1,0.6666666666666667,Identidad 37,olivetti,lda,gb,grid
+37,Identidad 37,2,0,1.0,,olivetti,lda,gb,grid
+38,Identidad 38,3,2,0.3333333333333333,Identidad 29,olivetti,lda,gb,grid
+39,Identidad 39,2,0,1.0,,olivetti,lda,gb,grid
+0,Identidad 0,2,1,0.5,Identidad 30,olivetti,lda,gb,random
+1,Identidad 1,3,0,1.0,,olivetti,lda,gb,random
+2,Identidad 2,3,3,0.0,Identidad 3,olivetti,lda,gb,random
+3,Identidad 3,3,2,0.3333333333333333,Identidad 14,olivetti,lda,gb,random
+4,Identidad 4,2,0,1.0,,olivetti,lda,gb,random
+5,Identidad 5,3,1,0.6666666666666667,Identidad 4,olivetti,lda,gb,random
+6,Identidad 6,2,1,0.5,Identidad 8,olivetti,lda,gb,random
+7,Identidad 7,3,2,0.3333333333333333,Identidad 0,olivetti,lda,gb,random
+8,Identidad 8,2,0,1.0,,olivetti,lda,gb,random
+9,Identidad 9,2,1,0.5,Identidad 39,olivetti,lda,gb,random
+10,Identidad 10,3,2,0.3333333333333333,Identidad 14,olivetti,lda,gb,random
+11,Identidad 11,3,0,1.0,,olivetti,lda,gb,random
+12,Identidad 12,2,0,1.0,,olivetti,lda,gb,random
+13,Identidad 13,2,0,1.0,,olivetti,lda,gb,random
+14,Identidad 14,3,2,0.3333333333333333,Identidad 22,olivetti,lda,gb,random
+15,Identidad 15,2,0,1.0,,olivetti,lda,gb,random
+16,Identidad 16,2,0,1.0,,olivetti,lda,gb,random
+17,Identidad 17,2,1,0.5,Identidad 39,olivetti,lda,gb,random
+18,Identidad 18,3,1,0.6666666666666667,Identidad 38,olivetti,lda,gb,random
+19,Identidad 19,2,1,0.5,Identidad 20,olivetti,lda,gb,random
+20,Identidad 20,3,0,1.0,,olivetti,lda,gb,random
+21,Identidad 21,3,1,0.6666666666666667,Identidad 20,olivetti,lda,gb,random
+22,Identidad 22,3,0,1.0,,olivetti,lda,gb,random
+23,Identidad 23,3,1,0.6666666666666667,Identidad 20,olivetti,lda,gb,random
+24,Identidad 24,2,0,1.0,,olivetti,lda,gb,random
+25,Identidad 25,2,1,0.5,Identidad 3,olivetti,lda,gb,random
+26,Identidad 26,2,0,1.0,,olivetti,lda,gb,random
+27,Identidad 27,2,2,0.0,Identidad 28,olivetti,lda,gb,random
+28,Identidad 28,3,1,0.6666666666666667,Identidad 0,olivetti,lda,gb,random
+29,Identidad 29,3,0,1.0,,olivetti,lda,gb,random
+30,Identidad 30,3,1,0.6666666666666667,Identidad 4,olivetti,lda,gb,random
+31,Identidad 31,2,1,0.5,Identidad 30,olivetti,lda,gb,random
+32,Identidad 32,3,0,1.0,,olivetti,lda,gb,random
+33,Identidad 33,2,0,1.0,,olivetti,lda,gb,random
+34,Identidad 34,2,1,0.5,Identidad 12,olivetti,lda,gb,random
+35,Identidad 35,3,0,1.0,,olivetti,lda,gb,random
+36,Identidad 36,3,1,0.6666666666666667,Identidad 39,olivetti,lda,gb,random
+37,Identidad 37,2,0,1.0,,olivetti,lda,gb,random
+38,Identidad 38,3,2,0.3333333333333333,Identidad 29,olivetti,lda,gb,random
+39,Identidad 39,2,0,1.0,,olivetti,lda,gb,random
+0,Identidad 0,2,0,1.0,,olivetti,lda,rf,grid
+1,Identidad 1,3,0,1.0,,olivetti,lda,rf,grid
+2,Identidad 2,3,1,0.6666666666666667,Identidad 37,olivetti,lda,rf,grid
+3,Identidad 3,3,0,1.0,,olivetti,lda,rf,grid
+4,Identidad 4,2,0,1.0,,olivetti,lda,rf,grid
+5,Identidad 5,3,0,1.0,,olivetti,lda,rf,grid
+6,Identidad 6,2,0,1.0,,olivetti,lda,rf,grid
+7,Identidad 7,3,0,1.0,,olivetti,lda,rf,grid
+8,Identidad 8,2,0,1.0,,olivetti,lda,rf,grid
+9,Identidad 9,2,1,0.5,Identidad 39,olivetti,lda,rf,grid
+10,Identidad 10,3,1,0.6666666666666667,Identidad 22,olivetti,lda,rf,grid
+11,Identidad 11,3,0,1.0,,olivetti,lda,rf,grid
+12,Identidad 12,2,0,1.0,,olivetti,lda,rf,grid
+13,Identidad 13,2,0,1.0,,olivetti,lda,rf,grid
+14,Identidad 14,3,0,1.0,,olivetti,lda,rf,grid
+15,Identidad 15,2,0,1.0,,olivetti,lda,rf,grid
+16,Identidad 16,2,0,1.0,,olivetti,lda,rf,grid
+17,Identidad 17,2,0,1.0,,olivetti,lda,rf,grid
+18,Identidad 18,3,0,1.0,,olivetti,lda,rf,grid
+19,Identidad 19,2,0,1.0,,olivetti,lda,rf,grid
+20,Identidad 20,3,0,1.0,,olivetti,lda,rf,grid
+21,Identidad 21,3,1,0.6666666666666667,Identidad 38,olivetti,lda,rf,grid
+22,Identidad 22,3,0,1.0,,olivetti,lda,rf,grid
+23,Identidad 23,3,1,0.6666666666666667,Identidad 20,olivetti,lda,rf,grid
+24,Identidad 24,2,0,1.0,,olivetti,lda,rf,grid
+25,Identidad 25,2,1,0.5,Identidad 3,olivetti,lda,rf,grid
+26,Identidad 26,2,0,1.0,,olivetti,lda,rf,grid
+27,Identidad 27,2,0,1.0,,olivetti,lda,rf,grid
+28,Identidad 28,3,0,1.0,,olivetti,lda,rf,grid
+29,Identidad 29,3,0,1.0,,olivetti,lda,rf,grid
+30,Identidad 30,3,0,1.0,,olivetti,lda,rf,grid
+31,Identidad 31,2,0,1.0,,olivetti,lda,rf,grid
+32,Identidad 32,3,0,1.0,,olivetti,lda,rf,grid
+33,Identidad 33,2,0,1.0,,olivetti,lda,rf,grid
+34,Identidad 34,2,0,1.0,,olivetti,lda,rf,grid
+35,Identidad 35,3,0,1.0,,olivetti,lda,rf,grid
+36,Identidad 36,3,0,1.0,,olivetti,lda,rf,grid
+37,Identidad 37,2,0,1.0,,olivetti,lda,rf,grid
+38,Identidad 38,3,0,1.0,,olivetti,lda,rf,grid
+39,Identidad 39,2,0,1.0,,olivetti,lda,rf,grid
+0,Identidad 0,2,0,1.0,,olivetti,lda,rf,random
+1,Identidad 1,3,0,1.0,,olivetti,lda,rf,random
+2,Identidad 2,3,1,0.6666666666666667,Identidad 37,olivetti,lda,rf,random
+3,Identidad 3,3,0,1.0,,olivetti,lda,rf,random
+4,Identidad 4,2,0,1.0,,olivetti,lda,rf,random
+5,Identidad 5,3,0,1.0,,olivetti,lda,rf,random
+6,Identidad 6,2,0,1.0,,olivetti,lda,rf,random
+7,Identidad 7,3,0,1.0,,olivetti,lda,rf,random
+8,Identidad 8,2,0,1.0,,olivetti,lda,rf,random
+9,Identidad 9,2,1,0.5,Identidad 7,olivetti,lda,rf,random
+10,Identidad 10,3,1,0.6666666666666667,Identidad 14,olivetti,lda,rf,random
+11,Identidad 11,3,0,1.0,,olivetti,lda,rf,random
+12,Identidad 12,2,0,1.0,,olivetti,lda,rf,random
+13,Identidad 13,2,0,1.0,,olivetti,lda,rf,random
+14,Identidad 14,3,0,1.0,,olivetti,lda,rf,random
+15,Identidad 15,2,0,1.0,,olivetti,lda,rf,random
+16,Identidad 16,2,0,1.0,,olivetti,lda,rf,random
+17,Identidad 17,2,0,1.0,,olivetti,lda,rf,random
+18,Identidad 18,3,0,1.0,,olivetti,lda,rf,random
+19,Identidad 19,2,0,1.0,,olivetti,lda,rf,random
+20,Identidad 20,3,0,1.0,,olivetti,lda,rf,random
+21,Identidad 21,3,1,0.6666666666666667,Identidad 38,olivetti,lda,rf,random
+22,Identidad 22,3,0,1.0,,olivetti,lda,rf,random
+23,Identidad 23,3,1,0.6666666666666667,Identidad 20,olivetti,lda,rf,random
+24,Identidad 24,2,0,1.0,,olivetti,lda,rf,random
+25,Identidad 25,2,0,1.0,,olivetti,lda,rf,random
+26,Identidad 26,2,0,1.0,,olivetti,lda,rf,random
+27,Identidad 27,2,0,1.0,,olivetti,lda,rf,random
+28,Identidad 28,3,0,1.0,,olivetti,lda,rf,random
+29,Identidad 29,3,0,1.0,,olivetti,lda,rf,random
+30,Identidad 30,3,0,1.0,,olivetti,lda,rf,random
+31,Identidad 31,2,0,1.0,,olivetti,lda,rf,random
+32,Identidad 32,3,0,1.0,,olivetti,lda,rf,random
+33,Identidad 33,2,0,1.0,,olivetti,lda,rf,random
+34,Identidad 34,2,0,1.0,,olivetti,lda,rf,random
+35,Identidad 35,3,0,1.0,,olivetti,lda,rf,random
+36,Identidad 36,3,0,1.0,,olivetti,lda,rf,random
+37,Identidad 37,2,0,1.0,,olivetti,lda,rf,random
+38,Identidad 38,3,0,1.0,,olivetti,lda,rf,random
+39,Identidad 39,2,0,1.0,,olivetti,lda,rf,random
+0,Identidad 0,2,0,1.0,,olivetti,pca,ada,grid
+1,Identidad 1,3,1,0.6666666666666667,Identidad 12,olivetti,pca,ada,grid
+2,Identidad 2,3,3,0.0,Identidad 12,olivetti,pca,ada,grid
+3,Identidad 3,3,3,0.0,Identidad 12,olivetti,pca,ada,grid
+4,Identidad 4,2,0,1.0,,olivetti,pca,ada,grid
+5,Identidad 5,3,2,0.3333333333333333,Identidad 3,olivetti,pca,ada,grid
+6,Identidad 6,2,2,0.0,Identidad 20,olivetti,pca,ada,grid
+7,Identidad 7,3,1,0.6666666666666667,Identidad 24,olivetti,pca,ada,grid
+8,Identidad 8,2,2,0.0,Identidad 4,olivetti,pca,ada,grid
+9,Identidad 9,2,2,0.0,Identidad 0,olivetti,pca,ada,grid
+10,Identidad 10,3,2,0.3333333333333333,Identidad 14,olivetti,pca,ada,grid
+11,Identidad 11,3,3,0.0,Identidad 0,olivetti,pca,ada,grid
+12,Identidad 12,2,0,1.0,,olivetti,pca,ada,grid
+13,Identidad 13,2,0,1.0,,olivetti,pca,ada,grid
+14,Identidad 14,3,2,0.3333333333333333,Identidad 12,olivetti,pca,ada,grid
+15,Identidad 15,2,0,1.0,,olivetti,pca,ada,grid
+16,Identidad 16,2,2,0.0,Identidad 2,olivetti,pca,ada,grid
+17,Identidad 17,2,1,0.5,Identidad 22,olivetti,pca,ada,grid
+18,Identidad 18,3,0,1.0,,olivetti,pca,ada,grid
+19,Identidad 19,2,0,1.0,,olivetti,pca,ada,grid
+20,Identidad 20,3,2,0.3333333333333333,Identidad 3,olivetti,pca,ada,grid
+21,Identidad 21,3,0,1.0,,olivetti,pca,ada,grid
+22,Identidad 22,3,2,0.3333333333333333,Identidad 12,olivetti,pca,ada,grid
+23,Identidad 23,3,1,0.6666666666666667,Identidad 2,olivetti,pca,ada,grid
+24,Identidad 24,2,1,0.5,Identidad 12,olivetti,pca,ada,grid
+25,Identidad 25,2,1,0.5,Identidad 12,olivetti,pca,ada,grid
+26,Identidad 26,2,0,1.0,,olivetti,pca,ada,grid
+27,Identidad 27,2,2,0.0,Identidad 12,olivetti,pca,ada,grid
+28,Identidad 28,3,0,1.0,,olivetti,pca,ada,grid
+29,Identidad 29,3,1,0.6666666666666667,Identidad 24,olivetti,pca,ada,grid
+30,Identidad 30,3,3,0.0,Identidad 12,olivetti,pca,ada,grid
+31,Identidad 31,2,1,0.5,Identidad 20,olivetti,pca,ada,grid
+32,Identidad 32,3,0,1.0,,olivetti,pca,ada,grid
+33,Identidad 33,2,1,0.5,Identidad 38,olivetti,pca,ada,grid
+34,Identidad 34,2,2,0.0,Identidad 24,olivetti,pca,ada,grid
+35,Identidad 35,3,3,0.0,Identidad 39,olivetti,pca,ada,grid
+36,Identidad 36,3,1,0.6666666666666667,Identidad 25,olivetti,pca,ada,grid
+37,Identidad 37,2,0,1.0,,olivetti,pca,ada,grid
+38,Identidad 38,3,0,1.0,,olivetti,pca,ada,grid
+39,Identidad 39,2,1,0.5,Identidad 12,olivetti,pca,ada,grid
+0,Identidad 0,2,1,0.5,Identidad 12,olivetti,pca,ada,random
+1,Identidad 1,3,2,0.3333333333333333,Identidad 12,olivetti,pca,ada,random
+2,Identidad 2,3,3,0.0,Identidad 12,olivetti,pca,ada,random
+3,Identidad 3,3,3,0.0,Identidad 12,olivetti,pca,ada,random
+4,Identidad 4,2,1,0.5,Identidad 39,olivetti,pca,ada,random
+5,Identidad 5,3,1,0.6666666666666667,Identidad 4,olivetti,pca,ada,random
+6,Identidad 6,2,2,0.0,Identidad 12,olivetti,pca,ada,random
+7,Identidad 7,3,2,0.3333333333333333,Identidad 2,olivetti,pca,ada,random
+8,Identidad 8,2,2,0.0,Identidad 12,olivetti,pca,ada,random
+9,Identidad 9,2,2,0.0,Identidad 12,olivetti,pca,ada,random
+10,Identidad 10,3,2,0.3333333333333333,Identidad 14,olivetti,pca,ada,random
+11,Identidad 11,3,3,0.0,Identidad 12,olivetti,pca,ada,random
+12,Identidad 12,2,1,0.5,Identidad 39,olivetti,pca,ada,random
+13,Identidad 13,2,0,1.0,,olivetti,pca,ada,random
+14,Identidad 14,3,3,0.0,Identidad 12,olivetti,pca,ada,random
+15,Identidad 15,2,0,1.0,,olivetti,pca,ada,random
+16,Identidad 16,2,2,0.0,Identidad 2,olivetti,pca,ada,random
+17,Identidad 17,2,1,0.5,Identidad 0,olivetti,pca,ada,random
+18,Identidad 18,3,0,1.0,,olivetti,pca,ada,random
+19,Identidad 19,2,2,0.0,Identidad 12,olivetti,pca,ada,random
+20,Identidad 20,3,3,0.0,Identidad 12,olivetti,pca,ada,random
+21,Identidad 21,3,1,0.6666666666666667,Identidad 39,olivetti,pca,ada,random
+22,Identidad 22,3,2,0.3333333333333333,Identidad 12,olivetti,pca,ada,random
+23,Identidad 23,3,3,0.0,Identidad 12,olivetti,pca,ada,random
+24,Identidad 24,2,1,0.5,Identidad 22,olivetti,pca,ada,random
+25,Identidad 25,2,1,0.5,Identidad 24,olivetti,pca,ada,random
+26,Identidad 26,2,1,0.5,Identidad 3,olivetti,pca,ada,random
+27,Identidad 27,2,2,0.0,Identidad 12,olivetti,pca,ada,random
+28,Identidad 28,3,2,0.3333333333333333,Identidad 12,olivetti,pca,ada,random
+29,Identidad 29,3,2,0.3333333333333333,Identidad 39,olivetti,pca,ada,random
+30,Identidad 30,3,3,0.0,Identidad 12,olivetti,pca,ada,random
+31,Identidad 31,2,2,0.0,Identidad 12,olivetti,pca,ada,random
+32,Identidad 32,3,0,1.0,,olivetti,pca,ada,random
+33,Identidad 33,2,2,0.0,Identidad 35,olivetti,pca,ada,random
+34,Identidad 34,2,2,0.0,Identidad 12,olivetti,pca,ada,random
+35,Identidad 35,3,3,0.0,Identidad 39,olivetti,pca,ada,random
+36,Identidad 36,3,1,0.6666666666666667,Identidad 12,olivetti,pca,ada,random
+37,Identidad 37,2,1,0.5,Identidad 39,olivetti,pca,ada,random
+38,Identidad 38,3,0,1.0,,olivetti,pca,ada,random
+39,Identidad 39,2,1,0.5,Identidad 12,olivetti,pca,ada,random
+0,Identidad 0,2,1,0.5,Identidad 32,olivetti,pca,gb,grid
+1,Identidad 1,3,1,0.6666666666666667,Identidad 12,olivetti,pca,gb,grid
+2,Identidad 2,3,3,0.0,Identidad 39,olivetti,pca,gb,grid
+3,Identidad 3,3,1,0.6666666666666667,Identidad 12,olivetti,pca,gb,grid
+4,Identidad 4,2,0,1.0,,olivetti,pca,gb,grid
+5,Identidad 5,3,1,0.6666666666666667,Identidad 4,olivetti,pca,gb,grid
+6,Identidad 6,2,0,1.0,,olivetti,pca,gb,grid
+7,Identidad 7,3,0,1.0,,olivetti,pca,gb,grid
+8,Identidad 8,2,1,0.5,Identidad 25,olivetti,pca,gb,grid
+9,Identidad 9,2,2,0.0,Identidad 4,olivetti,pca,gb,grid
+10,Identidad 10,3,2,0.3333333333333333,Identidad 13,olivetti,pca,gb,grid
+11,Identidad 11,3,2,0.3333333333333333,Identidad 12,olivetti,pca,gb,grid
+12,Identidad 12,2,1,0.5,Identidad 8,olivetti,pca,gb,grid
+13,Identidad 13,2,0,1.0,,olivetti,pca,gb,grid
+14,Identidad 14,3,2,0.3333333333333333,Identidad 3,olivetti,pca,gb,grid
+15,Identidad 15,2,1,0.5,Identidad 16,olivetti,pca,gb,grid
+16,Identidad 16,2,1,0.5,Identidad 25,olivetti,pca,gb,grid
+17,Identidad 17,2,0,1.0,,olivetti,pca,gb,grid
+18,Identidad 18,3,0,1.0,,olivetti,pca,gb,grid
+19,Identidad 19,2,0,1.0,,olivetti,pca,gb,grid
+20,Identidad 20,3,1,0.6666666666666667,Identidad 3,olivetti,pca,gb,grid
+21,Identidad 21,3,0,1.0,,olivetti,pca,gb,grid
+22,Identidad 22,3,2,0.3333333333333333,Identidad 3,olivetti,pca,gb,grid
+23,Identidad 23,3,1,0.6666666666666667,Identidad 9,olivetti,pca,gb,grid
+24,Identidad 24,2,0,1.0,,olivetti,pca,gb,grid
+25,Identidad 25,2,1,0.5,Identidad 14,olivetti,pca,gb,grid
+26,Identidad 26,2,1,0.5,Identidad 14,olivetti,pca,gb,grid
+27,Identidad 27,2,2,0.0,Identidad 12,olivetti,pca,gb,grid
+28,Identidad 28,3,0,1.0,,olivetti,pca,gb,grid
+29,Identidad 29,3,2,0.3333333333333333,Identidad 20,olivetti,pca,gb,grid
+30,Identidad 30,3,2,0.3333333333333333,Identidad 1,olivetti,pca,gb,grid
+31,Identidad 31,2,1,0.5,Identidad 3,olivetti,pca,gb,grid
+32,Identidad 32,3,0,1.0,,olivetti,pca,gb,grid
+33,Identidad 33,2,0,1.0,,olivetti,pca,gb,grid
+34,Identidad 34,2,1,0.5,Identidad 24,olivetti,pca,gb,grid
+35,Identidad 35,3,1,0.6666666666666667,Identidad 9,olivetti,pca,gb,grid
+36,Identidad 36,3,1,0.6666666666666667,Identidad 0,olivetti,pca,gb,grid
+37,Identidad 37,2,0,1.0,,olivetti,pca,gb,grid
+38,Identidad 38,3,0,1.0,,olivetti,pca,gb,grid
+39,Identidad 39,2,0,1.0,,olivetti,pca,gb,grid
+0,Identidad 0,2,1,0.5,Identidad 32,olivetti,pca,gb,random
+1,Identidad 1,3,1,0.6666666666666667,Identidad 12,olivetti,pca,gb,random
+2,Identidad 2,3,3,0.0,Identidad 39,olivetti,pca,gb,random
+3,Identidad 3,3,1,0.6666666666666667,Identidad 12,olivetti,pca,gb,random
+4,Identidad 4,2,0,1.0,,olivetti,pca,gb,random
+5,Identidad 5,3,1,0.6666666666666667,Identidad 4,olivetti,pca,gb,random
+6,Identidad 6,2,0,1.0,,olivetti,pca,gb,random
+7,Identidad 7,3,0,1.0,,olivetti,pca,gb,random
+8,Identidad 8,2,1,0.5,Identidad 25,olivetti,pca,gb,random
+9,Identidad 9,2,2,0.0,Identidad 4,olivetti,pca,gb,random
+10,Identidad 10,3,2,0.3333333333333333,Identidad 13,olivetti,pca,gb,random
+11,Identidad 11,3,2,0.3333333333333333,Identidad 12,olivetti,pca,gb,random
+12,Identidad 12,2,1,0.5,Identidad 8,olivetti,pca,gb,random
+13,Identidad 13,2,0,1.0,,olivetti,pca,gb,random
+14,Identidad 14,3,2,0.3333333333333333,Identidad 3,olivetti,pca,gb,random
+15,Identidad 15,2,1,0.5,Identidad 16,olivetti,pca,gb,random
+16,Identidad 16,2,1,0.5,Identidad 25,olivetti,pca,gb,random
+17,Identidad 17,2,0,1.0,,olivetti,pca,gb,random
+18,Identidad 18,3,0,1.0,,olivetti,pca,gb,random
+19,Identidad 19,2,0,1.0,,olivetti,pca,gb,random
+20,Identidad 20,3,1,0.6666666666666667,Identidad 3,olivetti,pca,gb,random
+21,Identidad 21,3,0,1.0,,olivetti,pca,gb,random
+22,Identidad 22,3,2,0.3333333333333333,Identidad 3,olivetti,pca,gb,random
+23,Identidad 23,3,1,0.6666666666666667,Identidad 9,olivetti,pca,gb,random
+24,Identidad 24,2,0,1.0,,olivetti,pca,gb,random
+25,Identidad 25,2,1,0.5,Identidad 14,olivetti,pca,gb,random
+26,Identidad 26,2,1,0.5,Identidad 14,olivetti,pca,gb,random
+27,Identidad 27,2,2,0.0,Identidad 12,olivetti,pca,gb,random
+28,Identidad 28,3,0,1.0,,olivetti,pca,gb,random
+29,Identidad 29,3,2,0.3333333333333333,Identidad 20,olivetti,pca,gb,random
+30,Identidad 30,3,2,0.3333333333333333,Identidad 1,olivetti,pca,gb,random
+31,Identidad 31,2,1,0.5,Identidad 3,olivetti,pca,gb,random
+32,Identidad 32,3,0,1.0,,olivetti,pca,gb,random
+33,Identidad 33,2,0,1.0,,olivetti,pca,gb,random
+34,Identidad 34,2,1,0.5,Identidad 24,olivetti,pca,gb,random
+35,Identidad 35,3,1,0.6666666666666667,Identidad 9,olivetti,pca,gb,random
+36,Identidad 36,3,1,0.6666666666666667,Identidad 0,olivetti,pca,gb,random
+37,Identidad 37,2,0,1.0,,olivetti,pca,gb,random
+38,Identidad 38,3,0,1.0,,olivetti,pca,gb,random
+39,Identidad 39,2,0,1.0,,olivetti,pca,gb,random
+0,Identidad 0,2,0,1.0,,olivetti,pca,rf,grid
+1,Identidad 1,3,0,1.0,,olivetti,pca,rf,grid
+2,Identidad 2,3,1,0.6666666666666667,Identidad 36,olivetti,pca,rf,grid
+3,Identidad 3,3,0,1.0,,olivetti,pca,rf,grid
+4,Identidad 4,2,0,1.0,,olivetti,pca,rf,grid
+5,Identidad 5,3,0,1.0,,olivetti,pca,rf,grid
+6,Identidad 6,2,0,1.0,,olivetti,pca,rf,grid
+7,Identidad 7,3,0,1.0,,olivetti,pca,rf,grid
+8,Identidad 8,2,0,1.0,,olivetti,pca,rf,grid
+9,Identidad 9,2,1,0.5,Identidad 39,olivetti,pca,rf,grid
+10,Identidad 10,3,0,1.0,,olivetti,pca,rf,grid
+11,Identidad 11,3,0,1.0,,olivetti,pca,rf,grid
+12,Identidad 12,2,0,1.0,,olivetti,pca,rf,grid
+13,Identidad 13,2,0,1.0,,olivetti,pca,rf,grid
+14,Identidad 14,3,0,1.0,,olivetti,pca,rf,grid
+15,Identidad 15,2,0,1.0,,olivetti,pca,rf,grid
+16,Identidad 16,2,0,1.0,,olivetti,pca,rf,grid
+17,Identidad 17,2,0,1.0,,olivetti,pca,rf,grid
+18,Identidad 18,3,0,1.0,,olivetti,pca,rf,grid
+19,Identidad 19,2,0,1.0,,olivetti,pca,rf,grid
+20,Identidad 20,3,0,1.0,,olivetti,pca,rf,grid
+21,Identidad 21,3,0,1.0,,olivetti,pca,rf,grid
+22,Identidad 22,3,1,0.6666666666666667,Identidad 17,olivetti,pca,rf,grid
+23,Identidad 23,3,1,0.6666666666666667,Identidad 28,olivetti,pca,rf,grid
+24,Identidad 24,2,0,1.0,,olivetti,pca,rf,grid
+25,Identidad 25,2,1,0.5,Identidad 22,olivetti,pca,rf,grid
+26,Identidad 26,2,0,1.0,,olivetti,pca,rf,grid
+27,Identidad 27,2,0,1.0,,olivetti,pca,rf,grid
+28,Identidad 28,3,1,0.6666666666666667,Identidad 38,olivetti,pca,rf,grid
+29,Identidad 29,3,0,1.0,,olivetti,pca,rf,grid
+30,Identidad 30,3,0,1.0,,olivetti,pca,rf,grid
+31,Identidad 31,2,0,1.0,,olivetti,pca,rf,grid
+32,Identidad 32,3,0,1.0,,olivetti,pca,rf,grid
+33,Identidad 33,2,0,1.0,,olivetti,pca,rf,grid
+34,Identidad 34,2,1,0.5,Identidad 24,olivetti,pca,rf,grid
+35,Identidad 35,3,0,1.0,,olivetti,pca,rf,grid
+36,Identidad 36,3,0,1.0,,olivetti,pca,rf,grid
+37,Identidad 37,2,0,1.0,,olivetti,pca,rf,grid
+38,Identidad 38,3,0,1.0,,olivetti,pca,rf,grid
+39,Identidad 39,2,0,1.0,,olivetti,pca,rf,grid
+0,Identidad 0,2,0,1.0,,olivetti,pca,rf,random
+1,Identidad 1,3,0,1.0,,olivetti,pca,rf,random
+2,Identidad 2,3,1,0.6666666666666667,Identidad 36,olivetti,pca,rf,random
+3,Identidad 3,3,0,1.0,,olivetti,pca,rf,random
+4,Identidad 4,2,0,1.0,,olivetti,pca,rf,random
+5,Identidad 5,3,0,1.0,,olivetti,pca,rf,random
+6,Identidad 6,2,0,1.0,,olivetti,pca,rf,random
+7,Identidad 7,3,0,1.0,,olivetti,pca,rf,random
+8,Identidad 8,2,0,1.0,,olivetti,pca,rf,random
+9,Identidad 9,2,1,0.5,Identidad 39,olivetti,pca,rf,random
+10,Identidad 10,3,0,1.0,,olivetti,pca,rf,random
+11,Identidad 11,3,0,1.0,,olivetti,pca,rf,random
+12,Identidad 12,2,0,1.0,,olivetti,pca,rf,random
+13,Identidad 13,2,0,1.0,,olivetti,pca,rf,random
+14,Identidad 14,3,0,1.0,,olivetti,pca,rf,random
+15,Identidad 15,2,0,1.0,,olivetti,pca,rf,random
+16,Identidad 16,2,0,1.0,,olivetti,pca,rf,random
+17,Identidad 17,2,0,1.0,,olivetti,pca,rf,random
+18,Identidad 18,3,0,1.0,,olivetti,pca,rf,random
+19,Identidad 19,2,0,1.0,,olivetti,pca,rf,random
+20,Identidad 20,3,0,1.0,,olivetti,pca,rf,random
+21,Identidad 21,3,0,1.0,,olivetti,pca,rf,random
+22,Identidad 22,3,1,0.6666666666666667,Identidad 17,olivetti,pca,rf,random
+23,Identidad 23,3,1,0.6666666666666667,Identidad 28,olivetti,pca,rf,random
+24,Identidad 24,2,0,1.0,,olivetti,pca,rf,random
+25,Identidad 25,2,1,0.5,Identidad 22,olivetti,pca,rf,random
+26,Identidad 26,2,0,1.0,,olivetti,pca,rf,random
+27,Identidad 27,2,0,1.0,,olivetti,pca,rf,random
+28,Identidad 28,3,1,0.6666666666666667,Identidad 38,olivetti,pca,rf,random
+29,Identidad 29,3,0,1.0,,olivetti,pca,rf,random
+30,Identidad 30,3,0,1.0,,olivetti,pca,rf,random
+31,Identidad 31,2,0,1.0,,olivetti,pca,rf,random
+32,Identidad 32,3,0,1.0,,olivetti,pca,rf,random
+33,Identidad 33,2,0,1.0,,olivetti,pca,rf,random
+34,Identidad 34,2,1,0.5,Identidad 24,olivetti,pca,rf,random
+35,Identidad 35,3,0,1.0,,olivetti,pca,rf,random
+36,Identidad 36,3,0,1.0,,olivetti,pca,rf,random
+37,Identidad 37,2,0,1.0,,olivetti,pca,rf,random
+38,Identidad 38,3,0,1.0,,olivetti,pca,rf,random
+39,Identidad 39,2,0,1.0,,olivetti,pca,rf,random
+0,Alejandro Toledo,10,7,0.3,George W Bush,lfw,fisherfaces,ada,grid
+1,Alvaro Uribe,9,8,0.1111111111111111,Gerhard Schroeder,lfw,fisherfaces,ada,grid
+2,Andre Agassi,9,7,0.2222222222222222,Rudolph Giuliani,lfw,fisherfaces,ada,grid
+3,Ariel Sharon,19,13,0.3157894736842105,Vladimir Putin,lfw,fisherfaces,ada,grid
+4,Arnold Schwarzenegger,11,9,0.1818181818181817,Gerhard Schroeder,lfw,fisherfaces,ada,grid
+5,Atal Bihari Vajpayee,6,5,0.1666666666666666,George W Bush,lfw,fisherfaces,ada,grid
+6,Bill Clinton,7,7,0.0,Donald Rumsfeld,lfw,fisherfaces,ada,grid
+7,Colin Powell,59,30,0.4915254237288136,Donald Rumsfeld,lfw,fisherfaces,ada,grid
+8,David Beckham,8,7,0.125,George W Bush,lfw,fisherfaces,ada,grid
+9,Donald Rumsfeld,30,15,0.5,George W Bush,lfw,fisherfaces,ada,grid
+10,George Robertson,5,5,0.0,George W Bush,lfw,fisherfaces,ada,grid
+11,George W Bush,133,34,0.7443609022556391,Donald Rumsfeld,lfw,fisherfaces,ada,grid
+12,Gerhard Schroeder,27,11,0.5925925925925926,George W Bush,lfw,fisherfaces,ada,grid
+13,Gloria Macapagal Arroyo,11,6,0.4545454545454546,Megawati Sukarnoputri,lfw,fisherfaces,ada,grid
+14,Gray Davis,7,7,0.0,John Ashcroft,lfw,fisherfaces,ada,grid
+15,Guillermo Coria,8,5,0.375,George W Bush,lfw,fisherfaces,ada,grid
+16,Hamid Karzai,5,5,0.0,Gloria Macapagal Arroyo,lfw,fisherfaces,ada,grid
+17,Hans Blix,10,6,0.4,Ariel Sharon,lfw,fisherfaces,ada,grid
+18,Hugo Chavez,18,8,0.5555555555555556,Arnold Schwarzenegger,lfw,fisherfaces,ada,grid
+19,Jack Straw,7,7,0.0,John Ashcroft,lfw,fisherfaces,ada,grid
+20,Jacques Chirac,13,7,0.4615384615384615,George W Bush,lfw,fisherfaces,ada,grid
+21,Jean Chretien,14,13,0.0714285714285714,Vladimir Putin,lfw,fisherfaces,ada,grid
+22,Jennifer Capriati,11,11,0.0,George W Bush,lfw,fisherfaces,ada,grid
+23,Jeremy Greenstock,6,6,0.0,Jacques Chirac,lfw,fisherfaces,ada,grid
+24,John Ashcroft,13,7,0.4615384615384615,Tony Blair,lfw,fisherfaces,ada,grid
+25,John Negroponte,8,7,0.125,Ariel Sharon,lfw,fisherfaces,ada,grid
+26,Jose Maria Aznar,6,5,0.1666666666666666,Arnold Schwarzenegger,lfw,fisherfaces,ada,grid
+27,Juan Carlos Ferrero,7,5,0.2857142857142857,Bill Clinton,lfw,fisherfaces,ada,grid
+28,Junichiro Koizumi,15,6,0.6,Arnold Schwarzenegger,lfw,fisherfaces,ada,grid
+29,Kofi Annan,8,8,0.0,Colin Powell,lfw,fisherfaces,ada,grid
+30,Laura Bush,10,7,0.3,Junichiro Koizumi,lfw,fisherfaces,ada,grid
+31,Lleyton Hewitt,10,8,0.1999999999999999,George W Bush,lfw,fisherfaces,ada,grid
+32,Luiz Inacio Lula da Silva,12,11,0.0833333333333333,George W Bush,lfw,fisherfaces,ada,grid
+33,Mahmoud Abbas,7,6,0.1428571428571429,Ariel Sharon,lfw,fisherfaces,ada,grid
+34,Megawati Sukarnoputri,8,2,0.75,Alejandro Toledo,lfw,fisherfaces,ada,grid
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,fisherfaces,ada,grid
+36,Recep Tayyip Erdogan,8,6,0.25,Ariel Sharon,lfw,fisherfaces,ada,grid
+37,Ricardo Lagos,7,7,0.0,Donald Rumsfeld,lfw,fisherfaces,ada,grid
+38,Roh Moo-hyun,8,7,0.125,Junichiro Koizumi,lfw,fisherfaces,ada,grid
+39,Rudolph Giuliani,6,5,0.1666666666666666,George W Bush,lfw,fisherfaces,ada,grid
+40,Saddam Hussein,6,3,0.5,Junichiro Koizumi,lfw,fisherfaces,ada,grid
+41,Serena Williams,13,9,0.3076923076923077,Colin Powell,lfw,fisherfaces,ada,grid
+42,Silvio Berlusconi,8,8,0.0,Tony Blair,lfw,fisherfaces,ada,grid
+43,Tiger Woods,6,6,0.0,George W Bush,lfw,fisherfaces,ada,grid
+44,Tom Daschle,6,6,0.0,Tony Blair,lfw,fisherfaces,ada,grid
+45,Tom Ridge,8,8,0.0,Gerhard Schroeder,lfw,fisherfaces,ada,grid
+46,Tony Blair,36,17,0.5277777777777778,George W Bush,lfw,fisherfaces,ada,grid
+47,Vicente Fox,8,8,0.0,Gerhard Schroeder,lfw,fisherfaces,ada,grid
+48,Vladimir Putin,12,9,0.25,George W Bush,lfw,fisherfaces,ada,grid
+49,Winona Ryder,6,4,0.3333333333333333,Alejandro Toledo,lfw,fisherfaces,ada,grid
+0,Alejandro Toledo,10,8,0.1999999999999999,George W Bush,lfw,fisherfaces,ada,random
+1,Alvaro Uribe,9,7,0.2222222222222222,Tony Blair,lfw,fisherfaces,ada,random
+2,Andre Agassi,9,7,0.2222222222222222,Ariel Sharon,lfw,fisherfaces,ada,random
+3,Ariel Sharon,19,15,0.2105263157894736,Vladimir Putin,lfw,fisherfaces,ada,random
+4,Arnold Schwarzenegger,11,6,0.4545454545454546,Andre Agassi,lfw,fisherfaces,ada,random
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,fisherfaces,ada,random
+6,Bill Clinton,7,7,0.0,Colin Powell,lfw,fisherfaces,ada,random
+7,Colin Powell,59,40,0.3220338983050848,George W Bush,lfw,fisherfaces,ada,random
+8,David Beckham,8,6,0.25,George W Bush,lfw,fisherfaces,ada,random
+9,Donald Rumsfeld,30,18,0.4,George W Bush,lfw,fisherfaces,ada,random
+10,George Robertson,5,5,0.0,Arnold Schwarzenegger,lfw,fisherfaces,ada,random
+11,George W Bush,133,28,0.7894736842105263,Donald Rumsfeld,lfw,fisherfaces,ada,random
+12,Gerhard Schroeder,27,22,0.1851851851851852,Arnold Schwarzenegger,lfw,fisherfaces,ada,random
+13,Gloria Macapagal Arroyo,11,7,0.3636363636363636,Winona Ryder,lfw,fisherfaces,ada,random
+14,Gray Davis,7,7,0.0,Tony Blair,lfw,fisherfaces,ada,random
+15,Guillermo Coria,8,7,0.125,Jennifer Capriati,lfw,fisherfaces,ada,random
+16,Hamid Karzai,5,5,0.0,Arnold Schwarzenegger,lfw,fisherfaces,ada,random
+17,Hans Blix,10,7,0.3,Ariel Sharon,lfw,fisherfaces,ada,random
+18,Hugo Chavez,18,12,0.3333333333333333,Arnold Schwarzenegger,lfw,fisherfaces,ada,random
+19,Jack Straw,7,7,0.0,Ariel Sharon,lfw,fisherfaces,ada,random
+20,Jacques Chirac,13,10,0.2307692307692307,George W Bush,lfw,fisherfaces,ada,random
+21,Jean Chretien,14,12,0.1428571428571429,Donald Rumsfeld,lfw,fisherfaces,ada,random
+22,Jennifer Capriati,11,11,0.0,George W Bush,lfw,fisherfaces,ada,random
+23,Jeremy Greenstock,6,6,0.0,George W Bush,lfw,fisherfaces,ada,random
+24,John Ashcroft,13,10,0.2307692307692307,George W Bush,lfw,fisherfaces,ada,random
+25,John Negroponte,8,8,0.0,Ariel Sharon,lfw,fisherfaces,ada,random
+26,Jose Maria Aznar,6,5,0.1666666666666666,George W Bush,lfw,fisherfaces,ada,random
+27,Juan Carlos Ferrero,7,7,0.0,Luiz Inacio Lula da Silva,lfw,fisherfaces,ada,random
+28,Junichiro Koizumi,15,11,0.2666666666666667,George W Bush,lfw,fisherfaces,ada,random
+29,Kofi Annan,8,8,0.0,George W Bush,lfw,fisherfaces,ada,random
+30,Laura Bush,10,9,0.0999999999999999,Tom Ridge,lfw,fisherfaces,ada,random
+31,Lleyton Hewitt,10,8,0.1999999999999999,George W Bush,lfw,fisherfaces,ada,random
+32,Luiz Inacio Lula da Silva,12,9,0.25,George W Bush,lfw,fisherfaces,ada,random
+33,Mahmoud Abbas,7,6,0.1428571428571429,Ariel Sharon,lfw,fisherfaces,ada,random
+34,Megawati Sukarnoputri,8,3,0.625,Alejandro Toledo,lfw,fisherfaces,ada,random
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,fisherfaces,ada,random
+36,Recep Tayyip Erdogan,8,6,0.25,Ariel Sharon,lfw,fisherfaces,ada,random
+37,Ricardo Lagos,7,7,0.0,Donald Rumsfeld,lfw,fisherfaces,ada,random
+38,Roh Moo-hyun,8,5,0.375,Junichiro Koizumi,lfw,fisherfaces,ada,random
+39,Rudolph Giuliani,6,6,0.0,Ariel Sharon,lfw,fisherfaces,ada,random
+40,Saddam Hussein,6,5,0.1666666666666666,Junichiro Koizumi,lfw,fisherfaces,ada,random
+41,Serena Williams,13,9,0.3076923076923077,George W Bush,lfw,fisherfaces,ada,random
+42,Silvio Berlusconi,8,8,0.0,Arnold Schwarzenegger,lfw,fisherfaces,ada,random
+43,Tiger Woods,6,6,0.0,Alejandro Toledo,lfw,fisherfaces,ada,random
+44,Tom Daschle,6,6,0.0,Tony Blair,lfw,fisherfaces,ada,random
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,fisherfaces,ada,random
+46,Tony Blair,36,22,0.3888888888888888,Arnold Schwarzenegger,lfw,fisherfaces,ada,random
+47,Vicente Fox,8,8,0.0,Tony Blair,lfw,fisherfaces,ada,random
+48,Vladimir Putin,12,12,0.0,George W Bush,lfw,fisherfaces,ada,random
+49,Winona Ryder,6,4,0.3333333333333333,George W Bush,lfw,fisherfaces,ada,random
+0,Alejandro Toledo,10,6,0.4,George W Bush,lfw,fisherfaces,gb,grid
+1,Alvaro Uribe,9,3,0.6666666666666667,Arnold Schwarzenegger,lfw,fisherfaces,gb,grid
+2,Andre Agassi,9,7,0.2222222222222222,George W Bush,lfw,fisherfaces,gb,grid
+3,Ariel Sharon,19,10,0.4736842105263158,Donald Rumsfeld,lfw,fisherfaces,gb,grid
+4,Arnold Schwarzenegger,11,10,0.0909090909090909,Gerhard Schroeder,lfw,fisherfaces,gb,grid
+5,Atal Bihari Vajpayee,6,5,0.1666666666666666,George W Bush,lfw,fisherfaces,gb,grid
+6,Bill Clinton,7,6,0.1428571428571429,George W Bush,lfw,fisherfaces,gb,grid
+7,Colin Powell,59,19,0.6779661016949152,Tony Blair,lfw,fisherfaces,gb,grid
+8,David Beckham,8,8,0.0,George W Bush,lfw,fisherfaces,gb,grid
+9,Donald Rumsfeld,30,12,0.6,George W Bush,lfw,fisherfaces,gb,grid
+10,George Robertson,5,4,0.1999999999999999,George W Bush,lfw,fisherfaces,gb,grid
+11,George W Bush,133,16,0.8796992481203008,Donald Rumsfeld,lfw,fisherfaces,gb,grid
+12,Gerhard Schroeder,27,12,0.5555555555555556,Hugo Chavez,lfw,fisherfaces,gb,grid
+13,Gloria Macapagal Arroyo,11,1,0.9090909090909092,Gerhard Schroeder,lfw,fisherfaces,gb,grid
+14,Gray Davis,7,6,0.1428571428571429,John Ashcroft,lfw,fisherfaces,gb,grid
+15,Guillermo Coria,8,5,0.375,Donald Rumsfeld,lfw,fisherfaces,gb,grid
+16,Hamid Karzai,5,4,0.1999999999999999,Gloria Macapagal Arroyo,lfw,fisherfaces,gb,grid
+17,Hans Blix,10,4,0.6,Colin Powell,lfw,fisherfaces,gb,grid
+18,Hugo Chavez,18,7,0.6111111111111112,George W Bush,lfw,fisherfaces,gb,grid
+19,Jack Straw,7,5,0.2857142857142857,John Ashcroft,lfw,fisherfaces,gb,grid
+20,Jacques Chirac,13,7,0.4615384615384615,Tony Blair,lfw,fisherfaces,gb,grid
+21,Jean Chretien,14,7,0.5,Donald Rumsfeld,lfw,fisherfaces,gb,grid
+22,Jennifer Capriati,11,9,0.1818181818181817,George W Bush,lfw,fisherfaces,gb,grid
+23,Jeremy Greenstock,6,5,0.1666666666666666,Colin Powell,lfw,fisherfaces,gb,grid
+24,John Ashcroft,13,9,0.3076923076923077,Colin Powell,lfw,fisherfaces,gb,grid
+25,John Negroponte,8,6,0.25,Andre Agassi,lfw,fisherfaces,gb,grid
+26,Jose Maria Aznar,6,3,0.5,Tony Blair,lfw,fisherfaces,gb,grid
+27,Juan Carlos Ferrero,7,5,0.2857142857142857,George W Bush,lfw,fisherfaces,gb,grid
+28,Junichiro Koizumi,15,6,0.6,Colin Powell,lfw,fisherfaces,gb,grid
+29,Kofi Annan,8,4,0.5,Colin Powell,lfw,fisherfaces,gb,grid
+30,Laura Bush,10,5,0.5,Saddam Hussein,lfw,fisherfaces,gb,grid
+31,Lleyton Hewitt,10,7,0.3,George W Bush,lfw,fisherfaces,gb,grid
+32,Luiz Inacio Lula da Silva,12,9,0.25,George W Bush,lfw,fisherfaces,gb,grid
+33,Mahmoud Abbas,7,6,0.1428571428571429,Ariel Sharon,lfw,fisherfaces,gb,grid
+34,Megawati Sukarnoputri,8,2,0.75,George W Bush,lfw,fisherfaces,gb,grid
+35,Nestor Kirchner,9,7,0.2222222222222222,Colin Powell,lfw,fisherfaces,gb,grid
+36,Recep Tayyip Erdogan,8,5,0.375,Gerhard Schroeder,lfw,fisherfaces,gb,grid
+37,Ricardo Lagos,7,4,0.4285714285714286,Jacques Chirac,lfw,fisherfaces,gb,grid
+38,Roh Moo-hyun,8,2,0.75,Colin Powell,lfw,fisherfaces,gb,grid
+39,Rudolph Giuliani,6,5,0.1666666666666666,George W Bush,lfw,fisherfaces,gb,grid
+40,Saddam Hussein,6,4,0.3333333333333333,George Robertson,lfw,fisherfaces,gb,grid
+41,Serena Williams,13,9,0.3076923076923077,George W Bush,lfw,fisherfaces,gb,grid
+42,Silvio Berlusconi,8,8,0.0,Colin Powell,lfw,fisherfaces,gb,grid
+43,Tiger Woods,6,6,0.0,Serena Williams,lfw,fisherfaces,gb,grid
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,fisherfaces,gb,grid
+45,Tom Ridge,8,7,0.125,Gerhard Schroeder,lfw,fisherfaces,gb,grid
+46,Tony Blair,36,13,0.6388888888888888,George W Bush,lfw,fisherfaces,gb,grid
+47,Vicente Fox,8,6,0.25,Tony Blair,lfw,fisherfaces,gb,grid
+48,Vladimir Putin,12,10,0.1666666666666666,Colin Powell,lfw,fisherfaces,gb,grid
+49,Winona Ryder,6,4,0.3333333333333333,George W Bush,lfw,fisherfaces,gb,grid
+0,Alejandro Toledo,10,7,0.3,George W Bush,lfw,fisherfaces,gb,random
+1,Alvaro Uribe,9,5,0.4444444444444444,Gerhard Schroeder,lfw,fisherfaces,gb,random
+2,Andre Agassi,9,6,0.3333333333333333,Ariel Sharon,lfw,fisherfaces,gb,random
+3,Ariel Sharon,19,8,0.5789473684210527,George W Bush,lfw,fisherfaces,gb,random
+4,Arnold Schwarzenegger,11,9,0.1818181818181817,Gerhard Schroeder,lfw,fisherfaces,gb,random
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,fisherfaces,gb,random
+6,Bill Clinton,7,7,0.0,Ariel Sharon,lfw,fisherfaces,gb,random
+7,Colin Powell,59,21,0.6440677966101696,George W Bush,lfw,fisherfaces,gb,random
+8,David Beckham,8,7,0.125,George W Bush,lfw,fisherfaces,gb,random
+9,Donald Rumsfeld,30,11,0.6333333333333333,George W Bush,lfw,fisherfaces,gb,random
+10,George Robertson,5,5,0.0,George W Bush,lfw,fisherfaces,gb,random
+11,George W Bush,133,17,0.8721804511278195,Tony Blair,lfw,fisherfaces,gb,random
+12,Gerhard Schroeder,27,10,0.6296296296296297,George W Bush,lfw,fisherfaces,gb,random
+13,Gloria Macapagal Arroyo,11,2,0.8181818181818181,Alejandro Toledo,lfw,fisherfaces,gb,random
+14,Gray Davis,7,7,0.0,George W Bush,lfw,fisherfaces,gb,random
+15,Guillermo Coria,8,6,0.25,Alejandro Toledo,lfw,fisherfaces,gb,random
+16,Hamid Karzai,5,4,0.1999999999999999,Gloria Macapagal Arroyo,lfw,fisherfaces,gb,random
+17,Hans Blix,10,3,0.7,Donald Rumsfeld,lfw,fisherfaces,gb,random
+18,Hugo Chavez,18,9,0.5,George W Bush,lfw,fisherfaces,gb,random
+19,Jack Straw,7,6,0.1428571428571429,John Ashcroft,lfw,fisherfaces,gb,random
+20,Jacques Chirac,13,7,0.4615384615384615,George W Bush,lfw,fisherfaces,gb,random
+21,Jean Chretien,14,7,0.5,Donald Rumsfeld,lfw,fisherfaces,gb,random
+22,Jennifer Capriati,11,8,0.2727272727272727,George W Bush,lfw,fisherfaces,gb,random
+23,Jeremy Greenstock,6,5,0.1666666666666666,Colin Powell,lfw,fisherfaces,gb,random
+24,John Ashcroft,13,9,0.3076923076923077,Colin Powell,lfw,fisherfaces,gb,random
+25,John Negroponte,8,8,0.0,Colin Powell,lfw,fisherfaces,gb,random
+26,Jose Maria Aznar,6,4,0.3333333333333333,Tony Blair,lfw,fisherfaces,gb,random
+27,Juan Carlos Ferrero,7,4,0.4285714285714286,George W Bush,lfw,fisherfaces,gb,random
+28,Junichiro Koizumi,15,7,0.5333333333333333,Gerhard Schroeder,lfw,fisherfaces,gb,random
+29,Kofi Annan,8,8,0.0,Colin Powell,lfw,fisherfaces,gb,random
+30,Laura Bush,10,4,0.6,George W Bush,lfw,fisherfaces,gb,random
+31,Lleyton Hewitt,10,6,0.4,George W Bush,lfw,fisherfaces,gb,random
+32,Luiz Inacio Lula da Silva,12,8,0.3333333333333333,George W Bush,lfw,fisherfaces,gb,random
+33,Mahmoud Abbas,7,7,0.0,Ariel Sharon,lfw,fisherfaces,gb,random
+34,Megawati Sukarnoputri,8,2,0.75,Andre Agassi,lfw,fisherfaces,gb,random
+35,Nestor Kirchner,9,8,0.1111111111111111,George W Bush,lfw,fisherfaces,gb,random
+36,Recep Tayyip Erdogan,8,5,0.375,Tony Blair,lfw,fisherfaces,gb,random
+37,Ricardo Lagos,7,6,0.1428571428571429,Colin Powell,lfw,fisherfaces,gb,random
+38,Roh Moo-hyun,8,3,0.625,Arnold Schwarzenegger,lfw,fisherfaces,gb,random
+39,Rudolph Giuliani,6,6,0.0,George W Bush,lfw,fisherfaces,gb,random
+40,Saddam Hussein,6,4,0.3333333333333333,George Robertson,lfw,fisherfaces,gb,random
+41,Serena Williams,13,9,0.3076923076923077,George W Bush,lfw,fisherfaces,gb,random
+42,Silvio Berlusconi,8,8,0.0,Colin Powell,lfw,fisherfaces,gb,random
+43,Tiger Woods,6,6,0.0,Roh Moo-hyun,lfw,fisherfaces,gb,random
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,fisherfaces,gb,random
+45,Tom Ridge,8,7,0.125,Gerhard Schroeder,lfw,fisherfaces,gb,random
+46,Tony Blair,36,12,0.6666666666666667,George W Bush,lfw,fisherfaces,gb,random
+47,Vicente Fox,8,7,0.125,Tony Blair,lfw,fisherfaces,gb,random
+48,Vladimir Putin,12,11,0.0833333333333333,George W Bush,lfw,fisherfaces,gb,random
+49,Winona Ryder,6,4,0.3333333333333333,Alejandro Toledo,lfw,fisherfaces,gb,random
+0,Alejandro Toledo,10,5,0.5,George W Bush,lfw,fisherfaces,rf,grid
+1,Alvaro Uribe,9,4,0.5555555555555556,Atal Bihari Vajpayee,lfw,fisherfaces,rf,grid
+2,Andre Agassi,9,5,0.4444444444444444,Ariel Sharon,lfw,fisherfaces,rf,grid
+3,Ariel Sharon,19,5,0.736842105263158,Colin Powell,lfw,fisherfaces,rf,grid
+4,Arnold Schwarzenegger,11,10,0.0909090909090909,Gerhard Schroeder,lfw,fisherfaces,rf,grid
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,fisherfaces,rf,grid
+6,Bill Clinton,7,5,0.2857142857142857,George W Bush,lfw,fisherfaces,rf,grid
+7,Colin Powell,59,16,0.728813559322034,George W Bush,lfw,fisherfaces,rf,grid
+8,David Beckham,8,7,0.125,George W Bush,lfw,fisherfaces,rf,grid
+9,Donald Rumsfeld,30,8,0.7333333333333334,George W Bush,lfw,fisherfaces,rf,grid
+10,George Robertson,5,2,0.6,George W Bush,lfw,fisherfaces,rf,grid
+11,George W Bush,133,15,0.887218045112782,Colin Powell,lfw,fisherfaces,rf,grid
+12,Gerhard Schroeder,27,8,0.7037037037037037,George W Bush,lfw,fisherfaces,rf,grid
+13,Gloria Macapagal Arroyo,11,1,0.9090909090909092,George W Bush,lfw,fisherfaces,rf,grid
+14,Gray Davis,7,7,0.0,John Ashcroft,lfw,fisherfaces,rf,grid
+15,Guillermo Coria,8,3,0.625,Lleyton Hewitt,lfw,fisherfaces,rf,grid
+16,Hamid Karzai,5,5,0.0,Arnold Schwarzenegger,lfw,fisherfaces,rf,grid
+17,Hans Blix,10,3,0.7,Ariel Sharon,lfw,fisherfaces,rf,grid
+18,Hugo Chavez,18,7,0.6111111111111112,George W Bush,lfw,fisherfaces,rf,grid
+19,Jack Straw,7,5,0.2857142857142857,John Ashcroft,lfw,fisherfaces,rf,grid
+20,Jacques Chirac,13,9,0.3076923076923077,Donald Rumsfeld,lfw,fisherfaces,rf,grid
+21,Jean Chretien,14,2,0.8571428571428572,Jack Straw,lfw,fisherfaces,rf,grid
+22,Jennifer Capriati,11,9,0.1818181818181817,George W Bush,lfw,fisherfaces,rf,grid
+23,Jeremy Greenstock,6,5,0.1666666666666666,Tony Blair,lfw,fisherfaces,rf,grid
+24,John Ashcroft,13,6,0.5384615384615384,Colin Powell,lfw,fisherfaces,rf,grid
+25,John Negroponte,8,7,0.125,Colin Powell,lfw,fisherfaces,rf,grid
+26,Jose Maria Aznar,6,3,0.5,Tony Blair,lfw,fisherfaces,rf,grid
+27,Juan Carlos Ferrero,7,5,0.2857142857142857,Donald Rumsfeld,lfw,fisherfaces,rf,grid
+28,Junichiro Koizumi,15,3,0.8,Colin Powell,lfw,fisherfaces,rf,grid
+29,Kofi Annan,8,2,0.75,Colin Powell,lfw,fisherfaces,rf,grid
+30,Laura Bush,10,2,0.8,George W Bush,lfw,fisherfaces,rf,grid
+31,Lleyton Hewitt,10,5,0.5,George W Bush,lfw,fisherfaces,rf,grid
+32,Luiz Inacio Lula da Silva,12,5,0.5833333333333333,Gerhard Schroeder,lfw,fisherfaces,rf,grid
+33,Mahmoud Abbas,7,6,0.1428571428571429,Ariel Sharon,lfw,fisherfaces,rf,grid
+34,Megawati Sukarnoputri,8,2,0.75,George W Bush,lfw,fisherfaces,rf,grid
+35,Nestor Kirchner,9,7,0.2222222222222222,George W Bush,lfw,fisherfaces,rf,grid
+36,Recep Tayyip Erdogan,8,4,0.5,Gerhard Schroeder,lfw,fisherfaces,rf,grid
+37,Ricardo Lagos,7,6,0.1428571428571429,Colin Powell,lfw,fisherfaces,rf,grid
+38,Roh Moo-hyun,8,2,0.75,Alejandro Toledo,lfw,fisherfaces,rf,grid
+39,Rudolph Giuliani,6,5,0.1666666666666666,Ariel Sharon,lfw,fisherfaces,rf,grid
+40,Saddam Hussein,6,2,0.6666666666666667,George W Bush,lfw,fisherfaces,rf,grid
+41,Serena Williams,13,4,0.6923076923076923,Colin Powell,lfw,fisherfaces,rf,grid
+42,Silvio Berlusconi,8,8,0.0,Gerhard Schroeder,lfw,fisherfaces,rf,grid
+43,Tiger Woods,6,4,0.3333333333333333,Alejandro Toledo,lfw,fisherfaces,rf,grid
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,fisherfaces,rf,grid
+45,Tom Ridge,8,6,0.25,George W Bush,lfw,fisherfaces,rf,grid
+46,Tony Blair,36,9,0.75,George W Bush,lfw,fisherfaces,rf,grid
+47,Vicente Fox,8,5,0.375,Tony Blair,lfw,fisherfaces,rf,grid
+48,Vladimir Putin,12,9,0.25,George W Bush,lfw,fisherfaces,rf,grid
+49,Winona Ryder,6,2,0.6666666666666667,George W Bush,lfw,fisherfaces,rf,grid
+0,Alejandro Toledo,10,5,0.5,George W Bush,lfw,fisherfaces,rf,random
+1,Alvaro Uribe,9,4,0.5555555555555556,Atal Bihari Vajpayee,lfw,fisherfaces,rf,random
+2,Andre Agassi,9,5,0.4444444444444444,Ariel Sharon,lfw,fisherfaces,rf,random
+3,Ariel Sharon,19,5,0.736842105263158,Colin Powell,lfw,fisherfaces,rf,random
+4,Arnold Schwarzenegger,11,10,0.0909090909090909,Gerhard Schroeder,lfw,fisherfaces,rf,random
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,fisherfaces,rf,random
+6,Bill Clinton,7,5,0.2857142857142857,George W Bush,lfw,fisherfaces,rf,random
+7,Colin Powell,59,16,0.728813559322034,George W Bush,lfw,fisherfaces,rf,random
+8,David Beckham,8,7,0.125,George W Bush,lfw,fisherfaces,rf,random
+9,Donald Rumsfeld,30,8,0.7333333333333334,George W Bush,lfw,fisherfaces,rf,random
+10,George Robertson,5,2,0.6,George W Bush,lfw,fisherfaces,rf,random
+11,George W Bush,133,15,0.887218045112782,Colin Powell,lfw,fisherfaces,rf,random
+12,Gerhard Schroeder,27,8,0.7037037037037037,George W Bush,lfw,fisherfaces,rf,random
+13,Gloria Macapagal Arroyo,11,1,0.9090909090909092,George W Bush,lfw,fisherfaces,rf,random
+14,Gray Davis,7,7,0.0,John Ashcroft,lfw,fisherfaces,rf,random
+15,Guillermo Coria,8,3,0.625,Lleyton Hewitt,lfw,fisherfaces,rf,random
+16,Hamid Karzai,5,5,0.0,Arnold Schwarzenegger,lfw,fisherfaces,rf,random
+17,Hans Blix,10,3,0.7,Ariel Sharon,lfw,fisherfaces,rf,random
+18,Hugo Chavez,18,7,0.6111111111111112,George W Bush,lfw,fisherfaces,rf,random
+19,Jack Straw,7,5,0.2857142857142857,John Ashcroft,lfw,fisherfaces,rf,random
+20,Jacques Chirac,13,9,0.3076923076923077,Donald Rumsfeld,lfw,fisherfaces,rf,random
+21,Jean Chretien,14,2,0.8571428571428572,Jack Straw,lfw,fisherfaces,rf,random
+22,Jennifer Capriati,11,9,0.1818181818181817,George W Bush,lfw,fisherfaces,rf,random
+23,Jeremy Greenstock,6,5,0.1666666666666666,Tony Blair,lfw,fisherfaces,rf,random
+24,John Ashcroft,13,6,0.5384615384615384,Colin Powell,lfw,fisherfaces,rf,random
+25,John Negroponte,8,7,0.125,Colin Powell,lfw,fisherfaces,rf,random
+26,Jose Maria Aznar,6,3,0.5,Tony Blair,lfw,fisherfaces,rf,random
+27,Juan Carlos Ferrero,7,5,0.2857142857142857,Donald Rumsfeld,lfw,fisherfaces,rf,random
+28,Junichiro Koizumi,15,3,0.8,Colin Powell,lfw,fisherfaces,rf,random
+29,Kofi Annan,8,2,0.75,Colin Powell,lfw,fisherfaces,rf,random
+30,Laura Bush,10,2,0.8,George W Bush,lfw,fisherfaces,rf,random
+31,Lleyton Hewitt,10,5,0.5,George W Bush,lfw,fisherfaces,rf,random
+32,Luiz Inacio Lula da Silva,12,5,0.5833333333333333,Gerhard Schroeder,lfw,fisherfaces,rf,random
+33,Mahmoud Abbas,7,6,0.1428571428571429,Ariel Sharon,lfw,fisherfaces,rf,random
+34,Megawati Sukarnoputri,8,2,0.75,George W Bush,lfw,fisherfaces,rf,random
+35,Nestor Kirchner,9,7,0.2222222222222222,George W Bush,lfw,fisherfaces,rf,random
+36,Recep Tayyip Erdogan,8,4,0.5,Gerhard Schroeder,lfw,fisherfaces,rf,random
+37,Ricardo Lagos,7,6,0.1428571428571429,Colin Powell,lfw,fisherfaces,rf,random
+38,Roh Moo-hyun,8,2,0.75,Alejandro Toledo,lfw,fisherfaces,rf,random
+39,Rudolph Giuliani,6,5,0.1666666666666666,Ariel Sharon,lfw,fisherfaces,rf,random
+40,Saddam Hussein,6,2,0.6666666666666667,George W Bush,lfw,fisherfaces,rf,random
+41,Serena Williams,13,4,0.6923076923076923,Colin Powell,lfw,fisherfaces,rf,random
+42,Silvio Berlusconi,8,8,0.0,Gerhard Schroeder,lfw,fisherfaces,rf,random
+43,Tiger Woods,6,4,0.3333333333333333,Alejandro Toledo,lfw,fisherfaces,rf,random
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,fisherfaces,rf,random
+45,Tom Ridge,8,6,0.25,George W Bush,lfw,fisherfaces,rf,random
+46,Tony Blair,36,9,0.75,George W Bush,lfw,fisherfaces,rf,random
+47,Vicente Fox,8,5,0.375,Tony Blair,lfw,fisherfaces,rf,random
+48,Vladimir Putin,12,9,0.25,George W Bush,lfw,fisherfaces,rf,random
+49,Winona Ryder,6,2,0.6666666666666667,George W Bush,lfw,fisherfaces,rf,random
+0,Alejandro Toledo,10,10,0.0,David Beckham,lfw,lda,ada,grid
+1,Alvaro Uribe,9,9,0.0,Colin Powell,lfw,lda,ada,grid
+2,Andre Agassi,9,9,0.0,Colin Powell,lfw,lda,ada,grid
+3,Ariel Sharon,19,19,0.0,Tony Blair,lfw,lda,ada,grid
+4,Arnold Schwarzenegger,11,10,0.0909090909090909,Colin Powell,lfw,lda,ada,grid
+5,Atal Bihari Vajpayee,6,6,0.0,Colin Powell,lfw,lda,ada,grid
+6,Bill Clinton,7,7,0.0,Alejandro Toledo,lfw,lda,ada,grid
+7,Colin Powell,59,43,0.2711864406779661,Alejandro Toledo,lfw,lda,ada,grid
+8,David Beckham,8,7,0.125,Colin Powell,lfw,lda,ada,grid
+9,Donald Rumsfeld,30,28,0.0666666666666666,Junichiro Koizumi,lfw,lda,ada,grid
+10,George Robertson,5,5,0.0,Tony Blair,lfw,lda,ada,grid
+11,George W Bush,133,104,0.2180451127819549,Colin Powell,lfw,lda,ada,grid
+12,Gerhard Schroeder,27,27,0.0,Tony Blair,lfw,lda,ada,grid
+13,Gloria Macapagal Arroyo,11,11,0.0,Alejandro Toledo,lfw,lda,ada,grid
+14,Gray Davis,7,7,0.0,Colin Powell,lfw,lda,ada,grid
+15,Guillermo Coria,8,8,0.0,Ariel Sharon,lfw,lda,ada,grid
+16,Hamid Karzai,5,5,0.0,Rudolph Giuliani,lfw,lda,ada,grid
+17,Hans Blix,10,10,0.0,Ariel Sharon,lfw,lda,ada,grid
+18,Hugo Chavez,18,16,0.1111111111111111,Colin Powell,lfw,lda,ada,grid
+19,Jack Straw,7,7,0.0,Alejandro Toledo,lfw,lda,ada,grid
+20,Jacques Chirac,13,13,0.0,Alejandro Toledo,lfw,lda,ada,grid
+21,Jean Chretien,14,14,0.0,Colin Powell,lfw,lda,ada,grid
+22,Jennifer Capriati,11,11,0.0,Tony Blair,lfw,lda,ada,grid
+23,Jeremy Greenstock,6,6,0.0,Tony Blair,lfw,lda,ada,grid
+24,John Ashcroft,13,12,0.0769230769230768,Junichiro Koizumi,lfw,lda,ada,grid
+25,John Negroponte,8,8,0.0,Donald Rumsfeld,lfw,lda,ada,grid
+26,Jose Maria Aznar,6,6,0.0,Tony Blair,lfw,lda,ada,grid
+27,Juan Carlos Ferrero,7,7,0.0,Ariel Sharon,lfw,lda,ada,grid
+28,Junichiro Koizumi,15,13,0.1333333333333333,Tony Blair,lfw,lda,ada,grid
+29,Kofi Annan,8,8,0.0,Alejandro Toledo,lfw,lda,ada,grid
+30,Laura Bush,10,8,0.1999999999999999,Colin Powell,lfw,lda,ada,grid
+31,Lleyton Hewitt,10,10,0.0,Rudolph Giuliani,lfw,lda,ada,grid
+32,Luiz Inacio Lula da Silva,12,12,0.0,David Beckham,lfw,lda,ada,grid
+33,Mahmoud Abbas,7,7,0.0,Colin Powell,lfw,lda,ada,grid
+34,Megawati Sukarnoputri,8,6,0.25,Alejandro Toledo,lfw,lda,ada,grid
+35,Nestor Kirchner,9,9,0.0,Alejandro Toledo,lfw,lda,ada,grid
+36,Recep Tayyip Erdogan,8,8,0.0,Alejandro Toledo,lfw,lda,ada,grid
+37,Ricardo Lagos,7,7,0.0,Alejandro Toledo,lfw,lda,ada,grid
+38,Roh Moo-hyun,8,7,0.125,Ariel Sharon,lfw,lda,ada,grid
+39,Rudolph Giuliani,6,5,0.1666666666666666,Colin Powell,lfw,lda,ada,grid
+40,Saddam Hussein,6,6,0.0,Colin Powell,lfw,lda,ada,grid
+41,Serena Williams,13,13,0.0,Colin Powell,lfw,lda,ada,grid
+42,Silvio Berlusconi,8,8,0.0,Alejandro Toledo,lfw,lda,ada,grid
+43,Tiger Woods,6,6,0.0,Alejandro Toledo,lfw,lda,ada,grid
+44,Tom Daschle,6,6,0.0,Tony Blair,lfw,lda,ada,grid
+45,Tom Ridge,8,7,0.125,Tony Blair,lfw,lda,ada,grid
+46,Tony Blair,36,33,0.0833333333333333,Alejandro Toledo,lfw,lda,ada,grid
+47,Vicente Fox,8,8,0.0,Tony Blair,lfw,lda,ada,grid
+48,Vladimir Putin,12,11,0.0833333333333333,Jack Straw,lfw,lda,ada,grid
+49,Winona Ryder,6,6,0.0,Colin Powell,lfw,lda,ada,grid
+0,Alejandro Toledo,10,9,0.0999999999999999,Bill Clinton,lfw,lda,ada,random
+1,Alvaro Uribe,9,9,0.0,Bill Clinton,lfw,lda,ada,random
+2,Andre Agassi,9,9,0.0,Colin Powell,lfw,lda,ada,random
+3,Ariel Sharon,19,19,0.0,Colin Powell,lfw,lda,ada,random
+4,Arnold Schwarzenegger,11,11,0.0,Bill Clinton,lfw,lda,ada,random
+5,Atal Bihari Vajpayee,6,6,0.0,Colin Powell,lfw,lda,ada,random
+6,Bill Clinton,7,7,0.0,Tony Blair,lfw,lda,ada,random
+7,Colin Powell,59,37,0.3728813559322034,Bill Clinton,lfw,lda,ada,random
+8,David Beckham,8,8,0.0,Bill Clinton,lfw,lda,ada,random
+9,Donald Rumsfeld,30,29,0.0333333333333333,Bill Clinton,lfw,lda,ada,random
+10,George Robertson,5,5,0.0,Bill Clinton,lfw,lda,ada,random
+11,George W Bush,133,102,0.2330827067669173,Bill Clinton,lfw,lda,ada,random
+12,Gerhard Schroeder,27,26,0.037037037037037,Colin Powell,lfw,lda,ada,random
+13,Gloria Macapagal Arroyo,11,10,0.0909090909090909,Colin Powell,lfw,lda,ada,random
+14,Gray Davis,7,7,0.0,Colin Powell,lfw,lda,ada,random
+15,Guillermo Coria,8,8,0.0,Bill Clinton,lfw,lda,ada,random
+16,Hamid Karzai,5,5,0.0,Jeremy Greenstock,lfw,lda,ada,random
+17,Hans Blix,10,10,0.0,Silvio Berlusconi,lfw,lda,ada,random
+18,Hugo Chavez,18,16,0.1111111111111111,Bill Clinton,lfw,lda,ada,random
+19,Jack Straw,7,7,0.0,Colin Powell,lfw,lda,ada,random
+20,Jacques Chirac,13,13,0.0,Bill Clinton,lfw,lda,ada,random
+21,Jean Chretien,14,14,0.0,Colin Powell,lfw,lda,ada,random
+22,Jennifer Capriati,11,11,0.0,Colin Powell,lfw,lda,ada,random
+23,Jeremy Greenstock,6,6,0.0,Bill Clinton,lfw,lda,ada,random
+24,John Ashcroft,13,13,0.0,Bill Clinton,lfw,lda,ada,random
+25,John Negroponte,8,7,0.125,Tony Blair,lfw,lda,ada,random
+26,Jose Maria Aznar,6,6,0.0,Tony Blair,lfw,lda,ada,random
+27,Juan Carlos Ferrero,7,7,0.0,Bill Clinton,lfw,lda,ada,random
+28,Junichiro Koizumi,15,13,0.1333333333333333,Bill Clinton,lfw,lda,ada,random
+29,Kofi Annan,8,8,0.0,Tony Blair,lfw,lda,ada,random
+30,Laura Bush,10,9,0.0999999999999999,Silvio Berlusconi,lfw,lda,ada,random
+31,Lleyton Hewitt,10,10,0.0,Rudolph Giuliani,lfw,lda,ada,random
+32,Luiz Inacio Lula da Silva,12,12,0.0,Alejandro Toledo,lfw,lda,ada,random
+33,Mahmoud Abbas,7,7,0.0,Donald Rumsfeld,lfw,lda,ada,random
+34,Megawati Sukarnoputri,8,8,0.0,Bill Clinton,lfw,lda,ada,random
+35,Nestor Kirchner,9,9,0.0,Bill Clinton,lfw,lda,ada,random
+36,Recep Tayyip Erdogan,8,8,0.0,Colin Powell,lfw,lda,ada,random
+37,Ricardo Lagos,7,7,0.0,Bill Clinton,lfw,lda,ada,random
+38,Roh Moo-hyun,8,7,0.125,Bill Clinton,lfw,lda,ada,random
+39,Rudolph Giuliani,6,6,0.0,Bill Clinton,lfw,lda,ada,random
+40,Saddam Hussein,6,6,0.0,Colin Powell,lfw,lda,ada,random
+41,Serena Williams,13,13,0.0,Colin Powell,lfw,lda,ada,random
+42,Silvio Berlusconi,8,8,0.0,Bill Clinton,lfw,lda,ada,random
+43,Tiger Woods,6,6,0.0,Tony Blair,lfw,lda,ada,random
+44,Tom Daschle,6,6,0.0,Tony Blair,lfw,lda,ada,random
+45,Tom Ridge,8,7,0.125,Bill Clinton,lfw,lda,ada,random
+46,Tony Blair,36,34,0.0555555555555555,Colin Powell,lfw,lda,ada,random
+47,Vicente Fox,8,8,0.0,Colin Powell,lfw,lda,ada,random
+48,Vladimir Putin,12,11,0.0833333333333333,Tony Blair,lfw,lda,ada,random
+49,Winona Ryder,6,6,0.0,Colin Powell,lfw,lda,ada,random
+0,Alejandro Toledo,10,10,0.0,Laura Bush,lfw,lda,gb,grid
+1,Alvaro Uribe,9,7,0.2222222222222222,Winona Ryder,lfw,lda,gb,grid
+2,Andre Agassi,9,9,0.0,Jeremy Greenstock,lfw,lda,gb,grid
+3,Ariel Sharon,19,19,0.0,Atal Bihari Vajpayee,lfw,lda,gb,grid
+4,Arnold Schwarzenegger,11,10,0.0909090909090909,Jeremy Greenstock,lfw,lda,gb,grid
+5,Atal Bihari Vajpayee,6,5,0.1666666666666666,Ariel Sharon,lfw,lda,gb,grid
+6,Bill Clinton,7,7,0.0,Colin Powell,lfw,lda,gb,grid
+7,Colin Powell,59,51,0.135593220338983,Jose Maria Aznar,lfw,lda,gb,grid
+8,David Beckham,8,8,0.0,Donald Rumsfeld,lfw,lda,gb,grid
+9,Donald Rumsfeld,30,29,0.0333333333333333,Jack Straw,lfw,lda,gb,grid
+10,George Robertson,5,5,0.0,George W Bush,lfw,lda,gb,grid
+11,George W Bush,133,106,0.2030075187969925,Jack Straw,lfw,lda,gb,grid
+12,Gerhard Schroeder,27,25,0.074074074074074,John Ashcroft,lfw,lda,gb,grid
+13,Gloria Macapagal Arroyo,11,11,0.0,Jose Maria Aznar,lfw,lda,gb,grid
+14,Gray Davis,7,7,0.0,Jeremy Greenstock,lfw,lda,gb,grid
+15,Guillermo Coria,8,8,0.0,Winona Ryder,lfw,lda,gb,grid
+16,Hamid Karzai,5,5,0.0,Atal Bihari Vajpayee,lfw,lda,gb,grid
+17,Hans Blix,10,10,0.0,Donald Rumsfeld,lfw,lda,gb,grid
+18,Hugo Chavez,18,16,0.1111111111111111,Jeremy Greenstock,lfw,lda,gb,grid
+19,Jack Straw,7,7,0.0,Jose Maria Aznar,lfw,lda,gb,grid
+20,Jacques Chirac,13,13,0.0,Winona Ryder,lfw,lda,gb,grid
+21,Jean Chretien,14,14,0.0,Silvio Berlusconi,lfw,lda,gb,grid
+22,Jennifer Capriati,11,11,0.0,Winona Ryder,lfw,lda,gb,grid
+23,Jeremy Greenstock,6,4,0.3333333333333333,Jack Straw,lfw,lda,gb,grid
+24,John Ashcroft,13,11,0.1538461538461538,Gray Davis,lfw,lda,gb,grid
+25,John Negroponte,8,8,0.0,Arnold Schwarzenegger,lfw,lda,gb,grid
+26,Jose Maria Aznar,6,5,0.1666666666666666,David Beckham,lfw,lda,gb,grid
+27,Juan Carlos Ferrero,7,7,0.0,Laura Bush,lfw,lda,gb,grid
+28,Junichiro Koizumi,15,13,0.1333333333333333,Hamid Karzai,lfw,lda,gb,grid
+29,Kofi Annan,8,8,0.0,Donald Rumsfeld,lfw,lda,gb,grid
+30,Laura Bush,10,9,0.0999999999999999,Alvaro Uribe,lfw,lda,gb,grid
+31,Lleyton Hewitt,10,8,0.1999999999999999,Jennifer Capriati,lfw,lda,gb,grid
+32,Luiz Inacio Lula da Silva,12,12,0.0,Gray Davis,lfw,lda,gb,grid
+33,Mahmoud Abbas,7,7,0.0,Alvaro Uribe,lfw,lda,gb,grid
+34,Megawati Sukarnoputri,8,5,0.375,Nestor Kirchner,lfw,lda,gb,grid
+35,Nestor Kirchner,9,8,0.1111111111111111,Alvaro Uribe,lfw,lda,gb,grid
+36,Recep Tayyip Erdogan,8,7,0.125,Ariel Sharon,lfw,lda,gb,grid
+37,Ricardo Lagos,7,7,0.0,Alvaro Uribe,lfw,lda,gb,grid
+38,Roh Moo-hyun,8,7,0.125,Alejandro Toledo,lfw,lda,gb,grid
+39,Rudolph Giuliani,6,6,0.0,Donald Rumsfeld,lfw,lda,gb,grid
+40,Saddam Hussein,6,5,0.1666666666666666,Megawati Sukarnoputri,lfw,lda,gb,grid
+41,Serena Williams,13,11,0.1538461538461538,Jennifer Capriati,lfw,lda,gb,grid
+42,Silvio Berlusconi,8,7,0.125,Ricardo Lagos,lfw,lda,gb,grid
+43,Tiger Woods,6,6,0.0,Nestor Kirchner,lfw,lda,gb,grid
+44,Tom Daschle,6,6,0.0,Alvaro Uribe,lfw,lda,gb,grid
+45,Tom Ridge,8,8,0.0,Alvaro Uribe,lfw,lda,gb,grid
+46,Tony Blair,36,34,0.0555555555555555,Jeremy Greenstock,lfw,lda,gb,grid
+47,Vicente Fox,8,8,0.0,Jack Straw,lfw,lda,gb,grid
+48,Vladimir Putin,12,11,0.0833333333333333,Jack Straw,lfw,lda,gb,grid
+49,Winona Ryder,6,5,0.1666666666666666,Jennifer Capriati,lfw,lda,gb,grid
+0,Alejandro Toledo,10,10,0.0,Laura Bush,lfw,lda,gb,random
+1,Alvaro Uribe,9,8,0.1111111111111111,Arnold Schwarzenegger,lfw,lda,gb,random
+2,Andre Agassi,9,9,0.0,George W Bush,lfw,lda,gb,random
+3,Ariel Sharon,19,19,0.0,Gray Davis,lfw,lda,gb,random
+4,Arnold Schwarzenegger,11,10,0.0909090909090909,Lleyton Hewitt,lfw,lda,gb,random
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,lda,gb,random
+6,Bill Clinton,7,7,0.0,Alvaro Uribe,lfw,lda,gb,random
+7,Colin Powell,59,54,0.0847457627118644,Junichiro Koizumi,lfw,lda,gb,random
+8,David Beckham,8,8,0.0,Alejandro Toledo,lfw,lda,gb,random
+9,Donald Rumsfeld,30,27,0.0999999999999999,Alejandro Toledo,lfw,lda,gb,random
+10,George Robertson,5,5,0.0,Saddam Hussein,lfw,lda,gb,random
+11,George W Bush,133,104,0.2180451127819549,Lleyton Hewitt,lfw,lda,gb,random
+12,Gerhard Schroeder,27,24,0.1111111111111111,George W Bush,lfw,lda,gb,random
+13,Gloria Macapagal Arroyo,11,11,0.0,Jose Maria Aznar,lfw,lda,gb,random
+14,Gray Davis,7,7,0.0,John Ashcroft,lfw,lda,gb,random
+15,Guillermo Coria,8,8,0.0,John Negroponte,lfw,lda,gb,random
+16,Hamid Karzai,5,5,0.0,Alvaro Uribe,lfw,lda,gb,random
+17,Hans Blix,10,10,0.0,Jose Maria Aznar,lfw,lda,gb,random
+18,Hugo Chavez,18,16,0.1111111111111111,Jose Maria Aznar,lfw,lda,gb,random
+19,Jack Straw,7,7,0.0,Jose Maria Aznar,lfw,lda,gb,random
+20,Jacques Chirac,13,13,0.0,Hamid Karzai,lfw,lda,gb,random
+21,Jean Chretien,14,14,0.0,Hamid Karzai,lfw,lda,gb,random
+22,Jennifer Capriati,11,11,0.0,Jose Maria Aznar,lfw,lda,gb,random
+23,Jeremy Greenstock,6,5,0.1666666666666666,Jack Straw,lfw,lda,gb,random
+24,John Ashcroft,13,11,0.1538461538461538,Junichiro Koizumi,lfw,lda,gb,random
+25,John Negroponte,8,8,0.0,Arnold Schwarzenegger,lfw,lda,gb,random
+26,Jose Maria Aznar,6,5,0.1666666666666666,David Beckham,lfw,lda,gb,random
+27,Juan Carlos Ferrero,7,7,0.0,Atal Bihari Vajpayee,lfw,lda,gb,random
+28,Junichiro Koizumi,15,11,0.2666666666666667,Hamid Karzai,lfw,lda,gb,random
+29,Kofi Annan,8,7,0.125,Tiger Woods,lfw,lda,gb,random
+30,Laura Bush,10,10,0.0,Atal Bihari Vajpayee,lfw,lda,gb,random
+31,Lleyton Hewitt,10,9,0.0999999999999999,Hamid Karzai,lfw,lda,gb,random
+32,Luiz Inacio Lula da Silva,12,11,0.0833333333333333,Rudolph Giuliani,lfw,lda,gb,random
+33,Mahmoud Abbas,7,7,0.0,George Robertson,lfw,lda,gb,random
+34,Megawati Sukarnoputri,8,7,0.125,Arnold Schwarzenegger,lfw,lda,gb,random
+35,Nestor Kirchner,9,8,0.1111111111111111,Alejandro Toledo,lfw,lda,gb,random
+36,Recep Tayyip Erdogan,8,8,0.0,George Robertson,lfw,lda,gb,random
+37,Ricardo Lagos,7,7,0.0,Rudolph Giuliani,lfw,lda,gb,random
+38,Roh Moo-hyun,8,7,0.125,Hamid Karzai,lfw,lda,gb,random
+39,Rudolph Giuliani,6,6,0.0,Alvaro Uribe,lfw,lda,gb,random
+40,Saddam Hussein,6,5,0.1666666666666666,Alejandro Toledo,lfw,lda,gb,random
+41,Serena Williams,13,11,0.1538461538461538,Nestor Kirchner,lfw,lda,gb,random
+42,Silvio Berlusconi,8,8,0.0,Donald Rumsfeld,lfw,lda,gb,random
+43,Tiger Woods,6,6,0.0,Nestor Kirchner,lfw,lda,gb,random
+44,Tom Daschle,6,6,0.0,Jose Maria Aznar,lfw,lda,gb,random
+45,Tom Ridge,8,8,0.0,Alvaro Uribe,lfw,lda,gb,random
+46,Tony Blair,36,33,0.0833333333333333,Jeremy Greenstock,lfw,lda,gb,random
+47,Vicente Fox,8,7,0.125,Jack Straw,lfw,lda,gb,random
+48,Vladimir Putin,12,12,0.0,Winona Ryder,lfw,lda,gb,random
+49,Winona Ryder,6,5,0.1666666666666666,Andre Agassi,lfw,lda,gb,random
+0,Alejandro Toledo,10,10,0.0,Gerhard Schroeder,lfw,lda,rf,grid
+1,Alvaro Uribe,9,9,0.0,George W Bush,lfw,lda,rf,grid
+2,Andre Agassi,9,9,0.0,George W Bush,lfw,lda,rf,grid
+3,Ariel Sharon,19,17,0.1052631578947368,Jacques Chirac,lfw,lda,rf,grid
+4,Arnold Schwarzenegger,11,11,0.0,Colin Powell,lfw,lda,rf,grid
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,lda,rf,grid
+6,Bill Clinton,7,7,0.0,Tony Blair,lfw,lda,rf,grid
+7,Colin Powell,59,36,0.3898305084745762,George W Bush,lfw,lda,rf,grid
+8,David Beckham,8,8,0.0,Colin Powell,lfw,lda,rf,grid
+9,Donald Rumsfeld,30,22,0.2666666666666667,George W Bush,lfw,lda,rf,grid
+10,George Robertson,5,4,0.1999999999999999,Juan Carlos Ferrero,lfw,lda,rf,grid
+11,George W Bush,133,57,0.5714285714285714,Colin Powell,lfw,lda,rf,grid
+12,Gerhard Schroeder,27,23,0.1481481481481481,Arnold Schwarzenegger,lfw,lda,rf,grid
+13,Gloria Macapagal Arroyo,11,7,0.3636363636363636,Ariel Sharon,lfw,lda,rf,grid
+14,Gray Davis,7,7,0.0,John Ashcroft,lfw,lda,rf,grid
+15,Guillermo Coria,8,8,0.0,George W Bush,lfw,lda,rf,grid
+16,Hamid Karzai,5,5,0.0,Andre Agassi,lfw,lda,rf,grid
+17,Hans Blix,10,9,0.0999999999999999,George W Bush,lfw,lda,rf,grid
+18,Hugo Chavez,18,16,0.1111111111111111,George W Bush,lfw,lda,rf,grid
+19,Jack Straw,7,7,0.0,Ariel Sharon,lfw,lda,rf,grid
+20,Jacques Chirac,13,13,0.0,Donald Rumsfeld,lfw,lda,rf,grid
+21,Jean Chretien,14,13,0.0714285714285714,Colin Powell,lfw,lda,rf,grid
+22,Jennifer Capriati,11,11,0.0,George W Bush,lfw,lda,rf,grid
+23,Jeremy Greenstock,6,6,0.0,Andre Agassi,lfw,lda,rf,grid
+24,John Ashcroft,13,12,0.0769230769230768,Ariel Sharon,lfw,lda,rf,grid
+25,John Negroponte,8,8,0.0,Colin Powell,lfw,lda,rf,grid
+26,Jose Maria Aznar,6,6,0.0,Tony Blair,lfw,lda,rf,grid
+27,Juan Carlos Ferrero,7,7,0.0,Laura Bush,lfw,lda,rf,grid
+28,Junichiro Koizumi,15,9,0.4,Tony Blair,lfw,lda,rf,grid
+29,Kofi Annan,8,6,0.25,Ariel Sharon,lfw,lda,rf,grid
+30,Laura Bush,10,4,0.6,Tony Blair,lfw,lda,rf,grid
+31,Lleyton Hewitt,10,8,0.1999999999999999,Donald Rumsfeld,lfw,lda,rf,grid
+32,Luiz Inacio Lula da Silva,12,10,0.1666666666666666,Colin Powell,lfw,lda,rf,grid
+33,Mahmoud Abbas,7,7,0.0,Donald Rumsfeld,lfw,lda,rf,grid
+34,Megawati Sukarnoputri,8,7,0.125,Andre Agassi,lfw,lda,rf,grid
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,lda,rf,grid
+36,Recep Tayyip Erdogan,8,8,0.0,Alvaro Uribe,lfw,lda,rf,grid
+37,Ricardo Lagos,7,7,0.0,George W Bush,lfw,lda,rf,grid
+38,Roh Moo-hyun,8,5,0.375,Colin Powell,lfw,lda,rf,grid
+39,Rudolph Giuliani,6,6,0.0,Donald Rumsfeld,lfw,lda,rf,grid
+40,Saddam Hussein,6,5,0.1666666666666666,George Robertson,lfw,lda,rf,grid
+41,Serena Williams,13,9,0.3076923076923077,Colin Powell,lfw,lda,rf,grid
+42,Silvio Berlusconi,8,8,0.0,George W Bush,lfw,lda,rf,grid
+43,Tiger Woods,6,5,0.1666666666666666,Colin Powell,lfw,lda,rf,grid
+44,Tom Daschle,6,6,0.0,Donald Rumsfeld,lfw,lda,rf,grid
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,lda,rf,grid
+46,Tony Blair,36,29,0.1944444444444444,George W Bush,lfw,lda,rf,grid
+47,Vicente Fox,8,8,0.0,Ariel Sharon,lfw,lda,rf,grid
+48,Vladimir Putin,12,11,0.0833333333333333,Colin Powell,lfw,lda,rf,grid
+49,Winona Ryder,6,6,0.0,Jennifer Capriati,lfw,lda,rf,grid
+0,Alejandro Toledo,10,10,0.0,Colin Powell,lfw,lda,rf,random
+1,Alvaro Uribe,9,8,0.1111111111111111,George W Bush,lfw,lda,rf,random
+2,Andre Agassi,9,9,0.0,George W Bush,lfw,lda,rf,random
+3,Ariel Sharon,19,14,0.2631578947368421,Colin Powell,lfw,lda,rf,random
+4,Arnold Schwarzenegger,11,11,0.0,Colin Powell,lfw,lda,rf,random
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,lda,rf,random
+6,Bill Clinton,7,7,0.0,Ariel Sharon,lfw,lda,rf,random
+7,Colin Powell,59,35,0.4067796610169492,George W Bush,lfw,lda,rf,random
+8,David Beckham,8,8,0.0,George W Bush,lfw,lda,rf,random
+9,Donald Rumsfeld,30,22,0.2666666666666667,George W Bush,lfw,lda,rf,random
+10,George Robertson,5,4,0.1999999999999999,George W Bush,lfw,lda,rf,random
+11,George W Bush,133,64,0.518796992481203,Colin Powell,lfw,lda,rf,random
+12,Gerhard Schroeder,27,22,0.1851851851851852,Tony Blair,lfw,lda,rf,random
+13,Gloria Macapagal Arroyo,11,7,0.3636363636363636,Ariel Sharon,lfw,lda,rf,random
+14,Gray Davis,7,7,0.0,John Ashcroft,lfw,lda,rf,random
+15,Guillermo Coria,8,8,0.0,Hugo Chavez,lfw,lda,rf,random
+16,Hamid Karzai,5,5,0.0,Andre Agassi,lfw,lda,rf,random
+17,Hans Blix,10,10,0.0,George W Bush,lfw,lda,rf,random
+18,Hugo Chavez,18,15,0.1666666666666666,Colin Powell,lfw,lda,rf,random
+19,Jack Straw,7,6,0.1428571428571429,Ariel Sharon,lfw,lda,rf,random
+20,Jacques Chirac,13,13,0.0,Donald Rumsfeld,lfw,lda,rf,random
+21,Jean Chretien,14,14,0.0,Colin Powell,lfw,lda,rf,random
+22,Jennifer Capriati,11,11,0.0,George W Bush,lfw,lda,rf,random
+23,Jeremy Greenstock,6,6,0.0,Andre Agassi,lfw,lda,rf,random
+24,John Ashcroft,13,12,0.0769230769230768,Junichiro Koizumi,lfw,lda,rf,random
+25,John Negroponte,8,7,0.125,Donald Rumsfeld,lfw,lda,rf,random
+26,Jose Maria Aznar,6,6,0.0,Tony Blair,lfw,lda,rf,random
+27,Juan Carlos Ferrero,7,5,0.2857142857142857,Laura Bush,lfw,lda,rf,random
+28,Junichiro Koizumi,15,11,0.2666666666666667,Hugo Chavez,lfw,lda,rf,random
+29,Kofi Annan,8,6,0.25,Ariel Sharon,lfw,lda,rf,random
+30,Laura Bush,10,5,0.5,George W Bush,lfw,lda,rf,random
+31,Lleyton Hewitt,10,8,0.1999999999999999,Donald Rumsfeld,lfw,lda,rf,random
+32,Luiz Inacio Lula da Silva,12,11,0.0833333333333333,George W Bush,lfw,lda,rf,random
+33,Mahmoud Abbas,7,7,0.0,Donald Rumsfeld,lfw,lda,rf,random
+34,Megawati Sukarnoputri,8,6,0.25,Arnold Schwarzenegger,lfw,lda,rf,random
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,lda,rf,random
+36,Recep Tayyip Erdogan,8,8,0.0,Alvaro Uribe,lfw,lda,rf,random
+37,Ricardo Lagos,7,7,0.0,George W Bush,lfw,lda,rf,random
+38,Roh Moo-hyun,8,5,0.375,Alejandro Toledo,lfw,lda,rf,random
+39,Rudolph Giuliani,6,6,0.0,George W Bush,lfw,lda,rf,random
+40,Saddam Hussein,6,5,0.1666666666666666,Alejandro Toledo,lfw,lda,rf,random
+41,Serena Williams,13,8,0.3846153846153846,Colin Powell,lfw,lda,rf,random
+42,Silvio Berlusconi,8,8,0.0,George W Bush,lfw,lda,rf,random
+43,Tiger Woods,6,5,0.1666666666666666,Colin Powell,lfw,lda,rf,random
+44,Tom Daschle,6,6,0.0,Ariel Sharon,lfw,lda,rf,random
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,lda,rf,random
+46,Tony Blair,36,29,0.1944444444444444,George W Bush,lfw,lda,rf,random
+47,Vicente Fox,8,8,0.0,Ariel Sharon,lfw,lda,rf,random
+48,Vladimir Putin,12,10,0.1666666666666666,Colin Powell,lfw,lda,rf,random
+49,Winona Ryder,6,6,0.0,Jennifer Capriati,lfw,lda,rf,random
+0,Alejandro Toledo,10,10,0.0,Hugo Chavez,lfw,pca,ada,grid
+1,Alvaro Uribe,9,9,0.0,Donald Rumsfeld,lfw,pca,ada,grid
+2,Andre Agassi,9,7,0.2222222222222222,George W Bush,lfw,pca,ada,grid
+3,Ariel Sharon,19,16,0.1578947368421053,George W Bush,lfw,pca,ada,grid
+4,Arnold Schwarzenegger,11,10,0.0909090909090909,George W Bush,lfw,pca,ada,grid
+5,Atal Bihari Vajpayee,6,6,0.0,Silvio Berlusconi,lfw,pca,ada,grid
+6,Bill Clinton,7,7,0.0,George W Bush,lfw,pca,ada,grid
+7,Colin Powell,59,44,0.2542372881355932,George W Bush,lfw,pca,ada,grid
+8,David Beckham,8,7,0.125,George W Bush,lfw,pca,ada,grid
+9,Donald Rumsfeld,30,21,0.3,George W Bush,lfw,pca,ada,grid
+10,George Robertson,5,5,0.0,Gerhard Schroeder,lfw,pca,ada,grid
+11,George W Bush,133,62,0.5338345864661654,Tony Blair,lfw,pca,ada,grid
+12,Gerhard Schroeder,27,24,0.1111111111111111,Tony Blair,lfw,pca,ada,grid
+13,Gloria Macapagal Arroyo,11,9,0.1818181818181817,Gerhard Schroeder,lfw,pca,ada,grid
+14,Gray Davis,7,7,0.0,George W Bush,lfw,pca,ada,grid
+15,Guillermo Coria,8,6,0.25,George W Bush,lfw,pca,ada,grid
+16,Hamid Karzai,5,5,0.0,Ariel Sharon,lfw,pca,ada,grid
+17,Hans Blix,10,10,0.0,George W Bush,lfw,pca,ada,grid
+18,Hugo Chavez,18,17,0.0555555555555555,George W Bush,lfw,pca,ada,grid
+19,Jack Straw,7,7,0.0,Colin Powell,lfw,pca,ada,grid
+20,Jacques Chirac,13,12,0.0769230769230768,George W Bush,lfw,pca,ada,grid
+21,Jean Chretien,14,14,0.0,Tony Blair,lfw,pca,ada,grid
+22,Jennifer Capriati,11,10,0.0909090909090909,George W Bush,lfw,pca,ada,grid
+23,Jeremy Greenstock,6,6,0.0,Tony Blair,lfw,pca,ada,grid
+24,John Ashcroft,13,13,0.0,George W Bush,lfw,pca,ada,grid
+25,John Negroponte,8,8,0.0,Silvio Berlusconi,lfw,pca,ada,grid
+26,Jose Maria Aznar,6,6,0.0,Gerhard Schroeder,lfw,pca,ada,grid
+27,Juan Carlos Ferrero,7,7,0.0,George W Bush,lfw,pca,ada,grid
+28,Junichiro Koizumi,15,10,0.3333333333333333,Jacques Chirac,lfw,pca,ada,grid
+29,Kofi Annan,8,8,0.0,Colin Powell,lfw,pca,ada,grid
+30,Laura Bush,10,9,0.0999999999999999,George W Bush,lfw,pca,ada,grid
+31,Lleyton Hewitt,10,9,0.0999999999999999,George W Bush,lfw,pca,ada,grid
+32,Luiz Inacio Lula da Silva,12,11,0.0833333333333333,Gerhard Schroeder,lfw,pca,ada,grid
+33,Mahmoud Abbas,7,7,0.0,Colin Powell,lfw,pca,ada,grid
+34,Megawati Sukarnoputri,8,8,0.0,Gerhard Schroeder,lfw,pca,ada,grid
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,pca,ada,grid
+36,Recep Tayyip Erdogan,8,8,0.0,Gerhard Schroeder,lfw,pca,ada,grid
+37,Ricardo Lagos,7,7,0.0,George W Bush,lfw,pca,ada,grid
+38,Roh Moo-hyun,8,8,0.0,Hugo Chavez,lfw,pca,ada,grid
+39,Rudolph Giuliani,6,6,0.0,George W Bush,lfw,pca,ada,grid
+40,Saddam Hussein,6,6,0.0,Hugo Chavez,lfw,pca,ada,grid
+41,Serena Williams,13,12,0.0769230769230768,Ariel Sharon,lfw,pca,ada,grid
+42,Silvio Berlusconi,8,7,0.125,George W Bush,lfw,pca,ada,grid
+43,Tiger Woods,6,6,0.0,Colin Powell,lfw,pca,ada,grid
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,pca,ada,grid
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,pca,ada,grid
+46,Tony Blair,36,28,0.2222222222222222,George W Bush,lfw,pca,ada,grid
+47,Vicente Fox,8,8,0.0,Tony Blair,lfw,pca,ada,grid
+48,Vladimir Putin,12,12,0.0,George W Bush,lfw,pca,ada,grid
+49,Winona Ryder,6,6,0.0,Gerhard Schroeder,lfw,pca,ada,grid
+0,Alejandro Toledo,10,10,0.0,George W Bush,lfw,pca,ada,random
+1,Alvaro Uribe,9,9,0.0,Donald Rumsfeld,lfw,pca,ada,random
+2,Andre Agassi,9,9,0.0,George W Bush,lfw,pca,ada,random
+3,Ariel Sharon,19,16,0.1578947368421053,George W Bush,lfw,pca,ada,random
+4,Arnold Schwarzenegger,11,10,0.0909090909090909,George W Bush,lfw,pca,ada,random
+5,Atal Bihari Vajpayee,6,6,0.0,Donald Rumsfeld,lfw,pca,ada,random
+6,Bill Clinton,7,7,0.0,George W Bush,lfw,pca,ada,random
+7,Colin Powell,59,47,0.2033898305084746,George W Bush,lfw,pca,ada,random
+8,David Beckham,8,8,0.0,George W Bush,lfw,pca,ada,random
+9,Donald Rumsfeld,30,20,0.3333333333333333,George W Bush,lfw,pca,ada,random
+10,George Robertson,5,5,0.0,George W Bush,lfw,pca,ada,random
+11,George W Bush,133,51,0.6165413533834587,Tony Blair,lfw,pca,ada,random
+12,Gerhard Schroeder,27,18,0.3333333333333333,George W Bush,lfw,pca,ada,random
+13,Gloria Macapagal Arroyo,11,10,0.0909090909090909,Hugo Chavez,lfw,pca,ada,random
+14,Gray Davis,7,7,0.0,George W Bush,lfw,pca,ada,random
+15,Guillermo Coria,8,6,0.25,George W Bush,lfw,pca,ada,random
+16,Hamid Karzai,5,5,0.0,Andre Agassi,lfw,pca,ada,random
+17,Hans Blix,10,10,0.0,Jacques Chirac,lfw,pca,ada,random
+18,Hugo Chavez,18,18,0.0,George W Bush,lfw,pca,ada,random
+19,Jack Straw,7,7,0.0,Ariel Sharon,lfw,pca,ada,random
+20,Jacques Chirac,13,12,0.0769230769230768,George W Bush,lfw,pca,ada,random
+21,Jean Chretien,14,14,0.0,Donald Rumsfeld,lfw,pca,ada,random
+22,Jennifer Capriati,11,10,0.0909090909090909,George W Bush,lfw,pca,ada,random
+23,Jeremy Greenstock,6,6,0.0,Gerhard Schroeder,lfw,pca,ada,random
+24,John Ashcroft,13,13,0.0,George W Bush,lfw,pca,ada,random
+25,John Negroponte,8,8,0.0,Colin Powell,lfw,pca,ada,random
+26,Jose Maria Aznar,6,6,0.0,George W Bush,lfw,pca,ada,random
+27,Juan Carlos Ferrero,7,7,0.0,George W Bush,lfw,pca,ada,random
+28,Junichiro Koizumi,15,13,0.1333333333333333,George W Bush,lfw,pca,ada,random
+29,Kofi Annan,8,8,0.0,John Ashcroft,lfw,pca,ada,random
+30,Laura Bush,10,10,0.0,George W Bush,lfw,pca,ada,random
+31,Lleyton Hewitt,10,9,0.0999999999999999,George W Bush,lfw,pca,ada,random
+32,Luiz Inacio Lula da Silva,12,12,0.0,George W Bush,lfw,pca,ada,random
+33,Mahmoud Abbas,7,7,0.0,Colin Powell,lfw,pca,ada,random
+34,Megawati Sukarnoputri,8,8,0.0,Hugo Chavez,lfw,pca,ada,random
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,pca,ada,random
+36,Recep Tayyip Erdogan,8,8,0.0,Tony Blair,lfw,pca,ada,random
+37,Ricardo Lagos,7,7,0.0,George W Bush,lfw,pca,ada,random
+38,Roh Moo-hyun,8,8,0.0,George W Bush,lfw,pca,ada,random
+39,Rudolph Giuliani,6,6,0.0,George W Bush,lfw,pca,ada,random
+40,Saddam Hussein,6,6,0.0,Hugo Chavez,lfw,pca,ada,random
+41,Serena Williams,13,12,0.0769230769230768,George W Bush,lfw,pca,ada,random
+42,Silvio Berlusconi,8,7,0.125,George W Bush,lfw,pca,ada,random
+43,Tiger Woods,6,6,0.0,George W Bush,lfw,pca,ada,random
+44,Tom Daschle,6,6,0.0,Gerhard Schroeder,lfw,pca,ada,random
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,pca,ada,random
+46,Tony Blair,36,27,0.25,George W Bush,lfw,pca,ada,random
+47,Vicente Fox,8,8,0.0,Gerhard Schroeder,lfw,pca,ada,random
+48,Vladimir Putin,12,12,0.0,Tony Blair,lfw,pca,ada,random
+49,Winona Ryder,6,6,0.0,Hugo Chavez,lfw,pca,ada,random
+0,Alejandro Toledo,10,7,0.3,George W Bush,lfw,pca,gb,grid
+1,Alvaro Uribe,9,8,0.1111111111111111,George W Bush,lfw,pca,gb,grid
+2,Andre Agassi,9,9,0.0,Colin Powell,lfw,pca,gb,grid
+3,Ariel Sharon,19,19,0.0,George W Bush,lfw,pca,gb,grid
+4,Arnold Schwarzenegger,11,11,0.0,George W Bush,lfw,pca,gb,grid
+5,Atal Bihari Vajpayee,6,5,0.1666666666666666,George W Bush,lfw,pca,gb,grid
+6,Bill Clinton,7,7,0.0,George W Bush,lfw,pca,gb,grid
+7,Colin Powell,59,30,0.4915254237288136,George W Bush,lfw,pca,gb,grid
+8,David Beckham,8,8,0.0,George W Bush,lfw,pca,gb,grid
+9,Donald Rumsfeld,30,26,0.1333333333333333,George W Bush,lfw,pca,gb,grid
+10,George Robertson,5,5,0.0,George W Bush,lfw,pca,gb,grid
+11,George W Bush,133,19,0.8571428571428572,Colin Powell,lfw,pca,gb,grid
+12,Gerhard Schroeder,27,26,0.037037037037037,George W Bush,lfw,pca,gb,grid
+13,Gloria Macapagal Arroyo,11,2,0.8181818181818181,Alejandro Toledo,lfw,pca,gb,grid
+14,Gray Davis,7,7,0.0,Donald Rumsfeld,lfw,pca,gb,grid
+15,Guillermo Coria,8,5,0.375,George W Bush,lfw,pca,gb,grid
+16,Hamid Karzai,5,5,0.0,Tony Blair,lfw,pca,gb,grid
+17,Hans Blix,10,7,0.3,Colin Powell,lfw,pca,gb,grid
+18,Hugo Chavez,18,16,0.1111111111111111,George W Bush,lfw,pca,gb,grid
+19,Jack Straw,7,7,0.0,Colin Powell,lfw,pca,gb,grid
+20,Jacques Chirac,13,11,0.1538461538461538,George W Bush,lfw,pca,gb,grid
+21,Jean Chretien,14,10,0.2857142857142857,Donald Rumsfeld,lfw,pca,gb,grid
+22,Jennifer Capriati,11,10,0.0909090909090909,George W Bush,lfw,pca,gb,grid
+23,Jeremy Greenstock,6,6,0.0,George W Bush,lfw,pca,gb,grid
+24,John Ashcroft,13,13,0.0,George W Bush,lfw,pca,gb,grid
+25,John Negroponte,8,8,0.0,Colin Powell,lfw,pca,gb,grid
+26,Jose Maria Aznar,6,5,0.1666666666666666,George W Bush,lfw,pca,gb,grid
+27,Juan Carlos Ferrero,7,7,0.0,George W Bush,lfw,pca,gb,grid
+28,Junichiro Koizumi,15,9,0.4,George W Bush,lfw,pca,gb,grid
+29,Kofi Annan,8,8,0.0,Serena Williams,lfw,pca,gb,grid
+30,Laura Bush,10,6,0.4,George W Bush,lfw,pca,gb,grid
+31,Lleyton Hewitt,10,9,0.0999999999999999,George W Bush,lfw,pca,gb,grid
+32,Luiz Inacio Lula da Silva,12,6,0.5,George W Bush,lfw,pca,gb,grid
+33,Mahmoud Abbas,7,5,0.2857142857142857,Colin Powell,lfw,pca,gb,grid
+34,Megawati Sukarnoputri,8,4,0.5,Alejandro Toledo,lfw,pca,gb,grid
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,pca,gb,grid
+36,Recep Tayyip Erdogan,8,8,0.0,George W Bush,lfw,pca,gb,grid
+37,Ricardo Lagos,7,7,0.0,Colin Powell,lfw,pca,gb,grid
+38,Roh Moo-hyun,8,5,0.375,Ariel Sharon,lfw,pca,gb,grid
+39,Rudolph Giuliani,6,6,0.0,George W Bush,lfw,pca,gb,grid
+40,Saddam Hussein,6,6,0.0,George W Bush,lfw,pca,gb,grid
+41,Serena Williams,13,5,0.6153846153846154,George W Bush,lfw,pca,gb,grid
+42,Silvio Berlusconi,8,8,0.0,George W Bush,lfw,pca,gb,grid
+43,Tiger Woods,6,6,0.0,Guillermo Coria,lfw,pca,gb,grid
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,pca,gb,grid
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,pca,gb,grid
+46,Tony Blair,36,26,0.2777777777777778,George W Bush,lfw,pca,gb,grid
+47,Vicente Fox,8,8,0.0,George W Bush,lfw,pca,gb,grid
+48,Vladimir Putin,12,12,0.0,George W Bush,lfw,pca,gb,grid
+49,Winona Ryder,6,6,0.0,George W Bush,lfw,pca,gb,grid
+0,Alejandro Toledo,10,10,0.0,George W Bush,lfw,pca,gb,random
+1,Alvaro Uribe,9,8,0.1111111111111111,John Negroponte,lfw,pca,gb,random
+2,Andre Agassi,9,9,0.0,Colin Powell,lfw,pca,gb,random
+3,Ariel Sharon,19,19,0.0,Colin Powell,lfw,pca,gb,random
+4,Arnold Schwarzenegger,11,10,0.0909090909090909,George W Bush,lfw,pca,gb,random
+5,Atal Bihari Vajpayee,6,6,0.0,Colin Powell,lfw,pca,gb,random
+6,Bill Clinton,7,7,0.0,George W Bush,lfw,pca,gb,random
+7,Colin Powell,59,25,0.576271186440678,George W Bush,lfw,pca,gb,random
+8,David Beckham,8,8,0.0,George W Bush,lfw,pca,gb,random
+9,Donald Rumsfeld,30,19,0.3666666666666667,George W Bush,lfw,pca,gb,random
+10,George Robertson,5,5,0.0,George W Bush,lfw,pca,gb,random
+11,George W Bush,133,35,0.736842105263158,Donald Rumsfeld,lfw,pca,gb,random
+12,Gerhard Schroeder,27,25,0.074074074074074,George W Bush,lfw,pca,gb,random
+13,Gloria Macapagal Arroyo,11,8,0.2727272727272727,Hugo Chavez,lfw,pca,gb,random
+14,Gray Davis,7,7,0.0,George W Bush,lfw,pca,gb,random
+15,Guillermo Coria,8,6,0.25,George W Bush,lfw,pca,gb,random
+16,Hamid Karzai,5,5,0.0,George W Bush,lfw,pca,gb,random
+17,Hans Blix,10,7,0.3,Colin Powell,lfw,pca,gb,random
+18,Hugo Chavez,18,17,0.0555555555555555,George W Bush,lfw,pca,gb,random
+19,Jack Straw,7,7,0.0,Colin Powell,lfw,pca,gb,random
+20,Jacques Chirac,13,13,0.0,George W Bush,lfw,pca,gb,random
+21,Jean Chretien,14,12,0.1428571428571429,Donald Rumsfeld,lfw,pca,gb,random
+22,Jennifer Capriati,11,11,0.0,George W Bush,lfw,pca,gb,random
+23,Jeremy Greenstock,6,6,0.0,George W Bush,lfw,pca,gb,random
+24,John Ashcroft,13,12,0.0769230769230768,George W Bush,lfw,pca,gb,random
+25,John Negroponte,8,8,0.0,Colin Powell,lfw,pca,gb,random
+26,Jose Maria Aznar,6,5,0.1666666666666666,Colin Powell,lfw,pca,gb,random
+27,Juan Carlos Ferrero,7,7,0.0,George W Bush,lfw,pca,gb,random
+28,Junichiro Koizumi,15,9,0.4,George W Bush,lfw,pca,gb,random
+29,Kofi Annan,8,6,0.25,George W Bush,lfw,pca,gb,random
+30,Laura Bush,10,7,0.3,George W Bush,lfw,pca,gb,random
+31,Lleyton Hewitt,10,9,0.0999999999999999,George W Bush,lfw,pca,gb,random
+32,Luiz Inacio Lula da Silva,12,7,0.4166666666666666,George W Bush,lfw,pca,gb,random
+33,Mahmoud Abbas,7,5,0.2857142857142857,Colin Powell,lfw,pca,gb,random
+34,Megawati Sukarnoputri,8,6,0.25,Gerhard Schroeder,lfw,pca,gb,random
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,pca,gb,random
+36,Recep Tayyip Erdogan,8,8,0.0,George W Bush,lfw,pca,gb,random
+37,Ricardo Lagos,7,7,0.0,Colin Powell,lfw,pca,gb,random
+38,Roh Moo-hyun,8,6,0.25,Hugo Chavez,lfw,pca,gb,random
+39,Rudolph Giuliani,6,6,0.0,George W Bush,lfw,pca,gb,random
+40,Saddam Hussein,6,5,0.1666666666666666,George W Bush,lfw,pca,gb,random
+41,Serena Williams,13,8,0.3846153846153846,George W Bush,lfw,pca,gb,random
+42,Silvio Berlusconi,8,8,0.0,George W Bush,lfw,pca,gb,random
+43,Tiger Woods,6,6,0.0,Guillermo Coria,lfw,pca,gb,random
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,pca,gb,random
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,pca,gb,random
+46,Tony Blair,36,25,0.3055555555555556,George W Bush,lfw,pca,gb,random
+47,Vicente Fox,8,8,0.0,George W Bush,lfw,pca,gb,random
+48,Vladimir Putin,12,12,0.0,George W Bush,lfw,pca,gb,random
+49,Winona Ryder,6,5,0.1666666666666666,George W Bush,lfw,pca,gb,random
+0,Alejandro Toledo,10,8,0.1999999999999999,Hugo Chavez,lfw,pca,rf,grid
+1,Alvaro Uribe,9,9,0.0,George W Bush,lfw,pca,rf,grid
+2,Andre Agassi,9,9,0.0,George W Bush,lfw,pca,rf,grid
+3,Ariel Sharon,19,18,0.0526315789473684,George W Bush,lfw,pca,rf,grid
+4,Arnold Schwarzenegger,11,11,0.0,George W Bush,lfw,pca,rf,grid
+5,Atal Bihari Vajpayee,6,5,0.1666666666666666,George W Bush,lfw,pca,rf,grid
+6,Bill Clinton,7,7,0.0,George W Bush,lfw,pca,rf,grid
+7,Colin Powell,59,23,0.6101694915254237,George W Bush,lfw,pca,rf,grid
+8,David Beckham,8,8,0.0,George W Bush,lfw,pca,rf,grid
+9,Donald Rumsfeld,30,20,0.3333333333333333,George W Bush,lfw,pca,rf,grid
+10,George Robertson,5,5,0.0,George W Bush,lfw,pca,rf,grid
+11,George W Bush,133,10,0.924812030075188,Colin Powell,lfw,pca,rf,grid
+12,Gerhard Schroeder,27,25,0.074074074074074,George W Bush,lfw,pca,rf,grid
+13,Gloria Macapagal Arroyo,11,4,0.6363636363636364,Megawati Sukarnoputri,lfw,pca,rf,grid
+14,Gray Davis,7,7,0.0,George W Bush,lfw,pca,rf,grid
+15,Guillermo Coria,8,5,0.375,George W Bush,lfw,pca,rf,grid
+16,Hamid Karzai,5,5,0.0,George W Bush,lfw,pca,rf,grid
+17,Hans Blix,10,9,0.0999999999999999,George W Bush,lfw,pca,rf,grid
+18,Hugo Chavez,18,18,0.0,George W Bush,lfw,pca,rf,grid
+19,Jack Straw,7,7,0.0,Colin Powell,lfw,pca,rf,grid
+20,Jacques Chirac,13,12,0.0769230769230768,George W Bush,lfw,pca,rf,grid
+21,Jean Chretien,14,10,0.2857142857142857,George W Bush,lfw,pca,rf,grid
+22,Jennifer Capriati,11,11,0.0,George W Bush,lfw,pca,rf,grid
+23,Jeremy Greenstock,6,5,0.1666666666666666,George W Bush,lfw,pca,rf,grid
+24,John Ashcroft,13,12,0.0769230769230768,George W Bush,lfw,pca,rf,grid
+25,John Negroponte,8,8,0.0,Colin Powell,lfw,pca,rf,grid
+26,Jose Maria Aznar,6,6,0.0,Tony Blair,lfw,pca,rf,grid
+27,Juan Carlos Ferrero,7,7,0.0,George W Bush,lfw,pca,rf,grid
+28,Junichiro Koizumi,15,12,0.1999999999999999,George W Bush,lfw,pca,rf,grid
+29,Kofi Annan,8,3,0.625,Colin Powell,lfw,pca,rf,grid
+30,Laura Bush,10,4,0.6,George W Bush,lfw,pca,rf,grid
+31,Lleyton Hewitt,10,7,0.3,George W Bush,lfw,pca,rf,grid
+32,Luiz Inacio Lula da Silva,12,9,0.25,George W Bush,lfw,pca,rf,grid
+33,Mahmoud Abbas,7,6,0.1428571428571429,Colin Powell,lfw,pca,rf,grid
+34,Megawati Sukarnoputri,8,2,0.75,George W Bush,lfw,pca,rf,grid
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,pca,rf,grid
+36,Recep Tayyip Erdogan,8,8,0.0,George W Bush,lfw,pca,rf,grid
+37,Ricardo Lagos,7,7,0.0,Colin Powell,lfw,pca,rf,grid
+38,Roh Moo-hyun,8,5,0.375,Junichiro Koizumi,lfw,pca,rf,grid
+39,Rudolph Giuliani,6,6,0.0,George W Bush,lfw,pca,rf,grid
+40,Saddam Hussein,6,2,0.6666666666666667,George W Bush,lfw,pca,rf,grid
+41,Serena Williams,13,5,0.6153846153846154,George W Bush,lfw,pca,rf,grid
+42,Silvio Berlusconi,8,8,0.0,Colin Powell,lfw,pca,rf,grid
+43,Tiger Woods,6,5,0.1666666666666666,George W Bush,lfw,pca,rf,grid
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,pca,rf,grid
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,pca,rf,grid
+46,Tony Blair,36,27,0.25,George W Bush,lfw,pca,rf,grid
+47,Vicente Fox,8,8,0.0,George W Bush,lfw,pca,rf,grid
+48,Vladimir Putin,12,11,0.0833333333333333,Colin Powell,lfw,pca,rf,grid
+49,Winona Ryder,6,6,0.0,George W Bush,lfw,pca,rf,grid
+0,Alejandro Toledo,10,8,0.1999999999999999,George W Bush,lfw,pca,rf,random
+1,Alvaro Uribe,9,9,0.0,George W Bush,lfw,pca,rf,random
+2,Andre Agassi,9,9,0.0,Colin Powell,lfw,pca,rf,random
+3,Ariel Sharon,19,18,0.0526315789473684,George W Bush,lfw,pca,rf,random
+4,Arnold Schwarzenegger,11,11,0.0,George W Bush,lfw,pca,rf,random
+5,Atal Bihari Vajpayee,6,5,0.1666666666666666,George W Bush,lfw,pca,rf,random
+6,Bill Clinton,7,7,0.0,George W Bush,lfw,pca,rf,random
+7,Colin Powell,59,20,0.6610169491525424,George W Bush,lfw,pca,rf,random
+8,David Beckham,8,8,0.0,George W Bush,lfw,pca,rf,random
+9,Donald Rumsfeld,30,23,0.2333333333333332,George W Bush,lfw,pca,rf,random
+10,George Robertson,5,5,0.0,George W Bush,lfw,pca,rf,random
+11,George W Bush,133,11,0.9172932330827068,Colin Powell,lfw,pca,rf,random
+12,Gerhard Schroeder,27,26,0.037037037037037,George W Bush,lfw,pca,rf,random
+13,Gloria Macapagal Arroyo,11,3,0.7272727272727273,Megawati Sukarnoputri,lfw,pca,rf,random
+14,Gray Davis,7,7,0.0,George W Bush,lfw,pca,rf,random
+15,Guillermo Coria,8,6,0.25,George W Bush,lfw,pca,rf,random
+16,Hamid Karzai,5,5,0.0,George W Bush,lfw,pca,rf,random
+17,Hans Blix,10,10,0.0,George W Bush,lfw,pca,rf,random
+18,Hugo Chavez,18,17,0.0555555555555555,George W Bush,lfw,pca,rf,random
+19,Jack Straw,7,7,0.0,Colin Powell,lfw,pca,rf,random
+20,Jacques Chirac,13,12,0.0769230769230768,George W Bush,lfw,pca,rf,random
+21,Jean Chretien,14,10,0.2857142857142857,George W Bush,lfw,pca,rf,random
+22,Jennifer Capriati,11,11,0.0,George W Bush,lfw,pca,rf,random
+23,Jeremy Greenstock,6,5,0.1666666666666666,George W Bush,lfw,pca,rf,random
+24,John Ashcroft,13,13,0.0,George W Bush,lfw,pca,rf,random
+25,John Negroponte,8,8,0.0,Colin Powell,lfw,pca,rf,random
+26,Jose Maria Aznar,6,6,0.0,George W Bush,lfw,pca,rf,random
+27,Juan Carlos Ferrero,7,7,0.0,George W Bush,lfw,pca,rf,random
+28,Junichiro Koizumi,15,10,0.3333333333333333,George W Bush,lfw,pca,rf,random
+29,Kofi Annan,8,4,0.5,Colin Powell,lfw,pca,rf,random
+30,Laura Bush,10,4,0.6,George W Bush,lfw,pca,rf,random
+31,Lleyton Hewitt,10,7,0.3,George W Bush,lfw,pca,rf,random
+32,Luiz Inacio Lula da Silva,12,9,0.25,George W Bush,lfw,pca,rf,random
+33,Mahmoud Abbas,7,7,0.0,Colin Powell,lfw,pca,rf,random
+34,Megawati Sukarnoputri,8,2,0.75,George W Bush,lfw,pca,rf,random
+35,Nestor Kirchner,9,9,0.0,George W Bush,lfw,pca,rf,random
+36,Recep Tayyip Erdogan,8,8,0.0,George W Bush,lfw,pca,rf,random
+37,Ricardo Lagos,7,7,0.0,Colin Powell,lfw,pca,rf,random
+38,Roh Moo-hyun,8,5,0.375,Junichiro Koizumi,lfw,pca,rf,random
+39,Rudolph Giuliani,6,6,0.0,George W Bush,lfw,pca,rf,random
+40,Saddam Hussein,6,1,0.8333333333333334,George W Bush,lfw,pca,rf,random
+41,Serena Williams,13,5,0.6153846153846154,George W Bush,lfw,pca,rf,random
+42,Silvio Berlusconi,8,8,0.0,Colin Powell,lfw,pca,rf,random
+43,Tiger Woods,6,5,0.1666666666666666,George W Bush,lfw,pca,rf,random
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,pca,rf,random
+45,Tom Ridge,8,8,0.0,George W Bush,lfw,pca,rf,random
+46,Tony Blair,36,23,0.3611111111111111,George W Bush,lfw,pca,rf,random
+47,Vicente Fox,8,8,0.0,George W Bush,lfw,pca,rf,random
+48,Vladimir Putin,12,12,0.0,Colin Powell,lfw,pca,rf,random
+49,Winona Ryder,6,6,0.0,George W Bush,lfw,pca,rf,random

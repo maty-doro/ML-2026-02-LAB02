@@ -1,0 +1,51 @@
+identidad,nombre,n_test,n_errores,recall,confundida_con,dataset,embedding,algoritmo,busqueda
+0,Alejandro Toledo,10,10,0.0,Laura Bush,lfw,lda,gb,random
+1,Alvaro Uribe,9,8,0.11111111111111116,Arnold Schwarzenegger,lfw,lda,gb,random
+2,Andre Agassi,9,9,0.0,George W Bush,lfw,lda,gb,random
+3,Ariel Sharon,19,19,0.0,Gray Davis,lfw,lda,gb,random
+4,Arnold Schwarzenegger,11,10,0.09090909090909094,Lleyton Hewitt,lfw,lda,gb,random
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,lda,gb,random
+6,Bill Clinton,7,7,0.0,Alvaro Uribe,lfw,lda,gb,random
+7,Colin Powell,59,54,0.0847457627118644,Junichiro Koizumi,lfw,lda,gb,random
+8,David Beckham,8,8,0.0,Alejandro Toledo,lfw,lda,gb,random
+9,Donald Rumsfeld,30,27,0.09999999999999998,Alejandro Toledo,lfw,lda,gb,random
+10,George Robertson,5,5,0.0,Saddam Hussein,lfw,lda,gb,random
+11,George W Bush,133,104,0.21804511278195493,Lleyton Hewitt,lfw,lda,gb,random
+12,Gerhard Schroeder,27,24,0.11111111111111116,George W Bush,lfw,lda,gb,random
+13,Gloria Macapagal Arroyo,11,11,0.0,Jose Maria Aznar,lfw,lda,gb,random
+14,Gray Davis,7,7,0.0,John Ashcroft,lfw,lda,gb,random
+15,Guillermo Coria,8,8,0.0,John Negroponte,lfw,lda,gb,random
+16,Hamid Karzai,5,5,0.0,Alvaro Uribe,lfw,lda,gb,random
+17,Hans Blix,10,10,0.0,Jose Maria Aznar,lfw,lda,gb,random
+18,Hugo Chavez,18,16,0.11111111111111116,Jose Maria Aznar,lfw,lda,gb,random
+19,Jack Straw,7,7,0.0,Jose Maria Aznar,lfw,lda,gb,random
+20,Jacques Chirac,13,13,0.0,Hamid Karzai,lfw,lda,gb,random
+21,Jean Chretien,14,14,0.0,Hamid Karzai,lfw,lda,gb,random
+22,Jennifer Capriati,11,11,0.0,Jose Maria Aznar,lfw,lda,gb,random
+23,Jeremy Greenstock,6,5,0.16666666666666663,Jack Straw,lfw,lda,gb,random
+24,John Ashcroft,13,11,0.15384615384615385,Junichiro Koizumi,lfw,lda,gb,random
+25,John Negroponte,8,8,0.0,Arnold Schwarzenegger,lfw,lda,gb,random
+26,Jose Maria Aznar,6,5,0.16666666666666663,David Beckham,lfw,lda,gb,random
+27,Juan Carlos Ferrero,7,7,0.0,Atal Bihari Vajpayee,lfw,lda,gb,random
+28,Junichiro Koizumi,15,11,0.2666666666666667,Hamid Karzai,lfw,lda,gb,random
+29,Kofi Annan,8,7,0.125,Tiger Woods,lfw,lda,gb,random
+30,Laura Bush,10,10,0.0,Atal Bihari Vajpayee,lfw,lda,gb,random
+31,Lleyton Hewitt,10,9,0.09999999999999998,Hamid Karzai,lfw,lda,gb,random
+32,Luiz Inacio Lula da Silva,12,11,0.08333333333333337,Rudolph Giuliani,lfw,lda,gb,random
+33,Mahmoud Abbas,7,7,0.0,George Robertson,lfw,lda,gb,random
+34,Megawati Sukarnoputri,8,7,0.125,Arnold Schwarzenegger,lfw,lda,gb,random
+35,Nestor Kirchner,9,8,0.11111111111111116,Alejandro Toledo,lfw,lda,gb,random
+36,Recep Tayyip Erdogan,8,8,0.0,George Robertson,lfw,lda,gb,random
+37,Ricardo Lagos,7,7,0.0,Rudolph Giuliani,lfw,lda,gb,random
+38,Roh Moo-hyun,8,7,0.125,Hamid Karzai,lfw,lda,gb,random
+39,Rudolph Giuliani,6,6,0.0,Alvaro Uribe,lfw,lda,gb,random
+40,Saddam Hussein,6,5,0.16666666666666663,Alejandro Toledo,lfw,lda,gb,random
+41,Serena Williams,13,11,0.15384615384615385,Nestor Kirchner,lfw,lda,gb,random
+42,Silvio Berlusconi,8,8,0.0,Donald Rumsfeld,lfw,lda,gb,random
+43,Tiger Woods,6,6,0.0,Nestor Kirchner,lfw,lda,gb,random
+44,Tom Daschle,6,6,0.0,Jose Maria Aznar,lfw,lda,gb,random
+45,Tom Ridge,8,8,0.0,Alvaro Uribe,lfw,lda,gb,random
+46,Tony Blair,36,33,0.08333333333333337,Jeremy Greenstock,lfw,lda,gb,random
+47,Vicente Fox,8,7,0.125,Jack Straw,lfw,lda,gb,random
+48,Vladimir Putin,12,12,0.0,Winona Ryder,lfw,lda,gb,random
+49,Winona Ryder,6,5,0.16666666666666663,Andre Agassi,lfw,lda,gb,random

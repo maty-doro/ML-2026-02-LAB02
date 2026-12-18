@@ -1,0 +1,23 @@
+{
+  "clave": "lfw_pca_gb_grid",
+  "firma": "4a654c86300d",
+  "dataset": "lfw",
+  "embedding": "pca",
+  "algoritmo": "gb",
+  "busqueda": "grid",
+  "n_candidatos": 12,
+  "n_ajustes_cv": 36,
+  "mejores_parametros": "learning_rate=0.1, max_depth=1, n_estimators=100",
+  "f1_cv": 0.13607944901932983,
+  "de_cv": 0.003046311071216201,
+  "accuracy_cv": 0.28138528138528135,
+  "f1_train_cv": 0.7471908118648939,
+  "f1_test": 0.16203528925124394,
+  "accuracy_test": 0.31988472622478387,
+  "tiempo_busqueda_s": 955.8537558759999,
+  "tiempo_refit_s": 38.792057514190674,
+  "tiempo_prediccion_s": 0.046436186999926576,
+  "n_train": 2079,
+  "n_test": 694,
+  "n_clases": 50
+}

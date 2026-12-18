@@ -1,0 +1,23 @@
+{
+  "clave": "lfw_pca_rf_grid",
+  "firma": "9682004335b7",
+  "dataset": "lfw",
+  "embedding": "pca",
+  "algoritmo": "rf",
+  "busqueda": "grid",
+  "n_candidatos": 12,
+  "n_ajustes_cv": 36,
+  "mejores_parametros": "max_depth=20, min_samples_leaf=1, n_estimators=100",
+  "f1_cv": 0.16152827940770567,
+  "de_cv": 0.02175029450498657,
+  "accuracy_cv": 0.32515632515632514,
+  "f1_train_cv": 1.0,
+  "f1_test": 0.20401251639728493,
+  "accuracy_test": 0.35446685878962536,
+  "tiempo_busqueda_s": 151.7963390509999,
+  "tiempo_refit_s": 10.03638768196106,
+  "tiempo_prediccion_s": 0.05272150900009365,
+  "n_train": 2079,
+  "n_test": 694,
+  "n_clases": 50
+}

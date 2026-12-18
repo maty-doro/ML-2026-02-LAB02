@@ -1,0 +1,51 @@
+identidad,nombre,n_test,n_errores,recall,confundida_con,dataset,embedding,algoritmo,busqueda
+0,Alejandro Toledo,10,7,0.30000000000000004,George W Bush,lfw,fisherfaces,gb,random
+1,Alvaro Uribe,9,5,0.4444444444444444,Gerhard Schroeder,lfw,fisherfaces,gb,random
+2,Andre Agassi,9,6,0.33333333333333337,Ariel Sharon,lfw,fisherfaces,gb,random
+3,Ariel Sharon,19,8,0.5789473684210527,George W Bush,lfw,fisherfaces,gb,random
+4,Arnold Schwarzenegger,11,9,0.18181818181818177,Gerhard Schroeder,lfw,fisherfaces,gb,random
+5,Atal Bihari Vajpayee,6,6,0.0,George W Bush,lfw,fisherfaces,gb,random
+6,Bill Clinton,7,7,0.0,Ariel Sharon,lfw,fisherfaces,gb,random
+7,Colin Powell,59,21,0.6440677966101696,George W Bush,lfw,fisherfaces,gb,random
+8,David Beckham,8,7,0.125,George W Bush,lfw,fisherfaces,gb,random
+9,Donald Rumsfeld,30,11,0.6333333333333333,George W Bush,lfw,fisherfaces,gb,random
+10,George Robertson,5,5,0.0,George W Bush,lfw,fisherfaces,gb,random
+11,George W Bush,133,17,0.8721804511278195,Tony Blair,lfw,fisherfaces,gb,random
+12,Gerhard Schroeder,27,10,0.6296296296296297,George W Bush,lfw,fisherfaces,gb,random
+13,Gloria Macapagal Arroyo,11,2,0.8181818181818181,Alejandro Toledo,lfw,fisherfaces,gb,random
+14,Gray Davis,7,7,0.0,George W Bush,lfw,fisherfaces,gb,random
+15,Guillermo Coria,8,6,0.25,Alejandro Toledo,lfw,fisherfaces,gb,random
+16,Hamid Karzai,5,4,0.19999999999999996,Gloria Macapagal Arroyo,lfw,fisherfaces,gb,random
+17,Hans Blix,10,3,0.7,Donald Rumsfeld,lfw,fisherfaces,gb,random
+18,Hugo Chavez,18,9,0.5,George W Bush,lfw,fisherfaces,gb,random
+19,Jack Straw,7,6,0.1428571428571429,John Ashcroft,lfw,fisherfaces,gb,random
+20,Jacques Chirac,13,7,0.46153846153846156,George W Bush,lfw,fisherfaces,gb,random
+21,Jean Chretien,14,7,0.5,Donald Rumsfeld,lfw,fisherfaces,gb,random
+22,Jennifer Capriati,11,8,0.2727272727272727,George W Bush,lfw,fisherfaces,gb,random
+23,Jeremy Greenstock,6,5,0.16666666666666663,Colin Powell,lfw,fisherfaces,gb,random
+24,John Ashcroft,13,9,0.3076923076923077,Colin Powell,lfw,fisherfaces,gb,random
+25,John Negroponte,8,8,0.0,Colin Powell,lfw,fisherfaces,gb,random
+26,Jose Maria Aznar,6,4,0.33333333333333337,Tony Blair,lfw,fisherfaces,gb,random
+27,Juan Carlos Ferrero,7,4,0.4285714285714286,George W Bush,lfw,fisherfaces,gb,random
+28,Junichiro Koizumi,15,7,0.5333333333333333,Gerhard Schroeder,lfw,fisherfaces,gb,random
+29,Kofi Annan,8,8,0.0,Colin Powell,lfw,fisherfaces,gb,random
+30,Laura Bush,10,4,0.6,George W Bush,lfw,fisherfaces,gb,random
+31,Lleyton Hewitt,10,6,0.4,George W Bush,lfw,fisherfaces,gb,random
+32,Luiz Inacio Lula da Silva,12,8,0.33333333333333337,George W Bush,lfw,fisherfaces,gb,random
+33,Mahmoud Abbas,7,7,0.0,Ariel Sharon,lfw,fisherfaces,gb,random
+34,Megawati Sukarnoputri,8,2,0.75,Andre Agassi,lfw,fisherfaces,gb,random
+35,Nestor Kirchner,9,8,0.11111111111111116,George W Bush,lfw,fisherfaces,gb,random
+36,Recep Tayyip Erdogan,8,5,0.375,Tony Blair,lfw,fisherfaces,gb,random
+37,Ricardo Lagos,7,6,0.1428571428571429,Colin Powell,lfw,fisherfaces,gb,random
+38,Roh Moo-hyun,8,3,0.625,Arnold Schwarzenegger,lfw,fisherfaces,gb,random
+39,Rudolph Giuliani,6,6,0.0,George W Bush,lfw,fisherfaces,gb,random
+40,Saddam Hussein,6,4,0.33333333333333337,George Robertson,lfw,fisherfaces,gb,random
+41,Serena Williams,13,9,0.3076923076923077,George W Bush,lfw,fisherfaces,gb,random
+42,Silvio Berlusconi,8,8,0.0,Colin Powell,lfw,fisherfaces,gb,random
+43,Tiger Woods,6,6,0.0,Roh Moo-hyun,lfw,fisherfaces,gb,random
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,fisherfaces,gb,random
+45,Tom Ridge,8,7,0.125,Gerhard Schroeder,lfw,fisherfaces,gb,random
+46,Tony Blair,36,12,0.6666666666666667,George W Bush,lfw,fisherfaces,gb,random
+47,Vicente Fox,8,7,0.125,Tony Blair,lfw,fisherfaces,gb,random
+48,Vladimir Putin,12,11,0.08333333333333337,George W Bush,lfw,fisherfaces,gb,random
+49,Winona Ryder,6,4,0.33333333333333337,Alejandro Toledo,lfw,fisherfaces,gb,random

@@ -1,0 +1,23 @@
+{
+  "clave": "olivetti_pca_ada_random",
+  "firma": "3e7578449f99",
+  "dataset": "olivetti",
+  "embedding": "pca",
+  "algoritmo": "ada",
+  "busqueda": "random",
+  "n_candidatos": 6,
+  "n_ajustes_cv": 18,
+  "mejores_parametros": "estimator__max_depth=2, learning_rate=1.0, n_estimators=100",
+  "f1_cv": 0.2801921919363204,
+  "de_cv": 0.08172242976706084,
+  "accuracy_cv": 0.2866666666666667,
+  "f1_train_cv": 0.6542885321568379,
+  "f1_test": 0.33752450980392157,
+  "accuracy_test": 0.34,
+  "tiempo_busqueda_s": 13.246095457000138,
+  "tiempo_refit_s": 0.7854318618774414,
+  "tiempo_prediccion_s": 0.03369356700000026,
+  "n_train": 300,
+  "n_test": 100,
+  "n_clases": 40
+}

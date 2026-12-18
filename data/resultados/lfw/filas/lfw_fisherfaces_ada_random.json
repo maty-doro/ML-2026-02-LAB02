@@ -1,0 +1,23 @@
+{
+  "clave": "lfw_fisherfaces_ada_random",
+  "firma": "c4f88c3eb512",
+  "dataset": "lfw",
+  "embedding": "fisherfaces",
+  "algoritmo": "ada",
+  "busqueda": "random",
+  "n_candidatos": 6,
+  "n_ajustes_cv": 18,
+  "mejores_parametros": "estimator__max_depth=2, learning_rate=1.0, n_estimators=100",
+  "f1_cv": 0.15071602513837334,
+  "de_cv": 0.00711282759100197,
+  "accuracy_cv": 0.3237133237133237,
+  "f1_train_cv": 0.2957896637168125,
+  "f1_test": 0.1776686732675147,
+  "accuracy_test": 0.32132564841498557,
+  "tiempo_busqueda_s": 86.95923631300047,
+  "tiempo_refit_s": 12.140959978103638,
+  "tiempo_prediccion_s": 0.07784543099933217,
+  "n_train": 2079,
+  "n_test": 694,
+  "n_clases": 50
+}

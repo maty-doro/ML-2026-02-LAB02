@@ -1,0 +1,17 @@
+{
+  "sistema_operativo": "Linux 6.6.159+",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "hilos_logicos": 2,
+  "ram_gb": 12.67,
+  "python": "3.13.18",
+  "versiones": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "streamlit": "1.68.0",
+    "psutil": "7.2.2"
+  }
+}

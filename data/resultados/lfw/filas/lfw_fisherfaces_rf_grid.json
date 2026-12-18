@@ -1,0 +1,23 @@
+{
+  "clave": "lfw_fisherfaces_rf_grid",
+  "firma": "ed5216dc1f1a",
+  "dataset": "lfw",
+  "embedding": "fisherfaces",
+  "algoritmo": "rf",
+  "busqueda": "grid",
+  "n_candidatos": 12,
+  "n_ajustes_cv": 36,
+  "mejores_parametros": "max_depth=20, min_samples_leaf=1, n_estimators=200",
+  "f1_cv": 0.43569952471365836,
+  "de_cv": 0.004121259886897393,
+  "accuracy_cv": 0.5627705627705628,
+  "f1_train_cv": 1.0,
+  "f1_test": 0.48595067871422626,
+  "accuracy_test": 0.600864553314121,
+  "tiempo_busqueda_s": 159.9274092349997,
+  "tiempo_refit_s": 11.449403047561646,
+  "tiempo_prediccion_s": 0.1608620279994284,
+  "n_train": 2079,
+  "n_test": 694,
+  "n_clases": 50
+}

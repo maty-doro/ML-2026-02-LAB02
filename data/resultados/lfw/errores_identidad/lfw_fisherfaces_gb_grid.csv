@@ -1,0 +1,51 @@
+identidad,nombre,n_test,n_errores,recall,confundida_con,dataset,embedding,algoritmo,busqueda
+0,Alejandro Toledo,10,6,0.4,George W Bush,lfw,fisherfaces,gb,grid
+1,Alvaro Uribe,9,3,0.6666666666666667,Arnold Schwarzenegger,lfw,fisherfaces,gb,grid
+2,Andre Agassi,9,7,0.2222222222222222,George W Bush,lfw,fisherfaces,gb,grid
+3,Ariel Sharon,19,10,0.4736842105263158,Donald Rumsfeld,lfw,fisherfaces,gb,grid
+4,Arnold Schwarzenegger,11,10,0.09090909090909094,Gerhard Schroeder,lfw,fisherfaces,gb,grid
+5,Atal Bihari Vajpayee,6,5,0.16666666666666663,George W Bush,lfw,fisherfaces,gb,grid
+6,Bill Clinton,7,6,0.1428571428571429,George W Bush,lfw,fisherfaces,gb,grid
+7,Colin Powell,59,19,0.6779661016949152,Tony Blair,lfw,fisherfaces,gb,grid
+8,David Beckham,8,8,0.0,George W Bush,lfw,fisherfaces,gb,grid
+9,Donald Rumsfeld,30,12,0.6,George W Bush,lfw,fisherfaces,gb,grid
+10,George Robertson,5,4,0.19999999999999996,George W Bush,lfw,fisherfaces,gb,grid
+11,George W Bush,133,16,0.8796992481203008,Donald Rumsfeld,lfw,fisherfaces,gb,grid
+12,Gerhard Schroeder,27,12,0.5555555555555556,Hugo Chavez,lfw,fisherfaces,gb,grid
+13,Gloria Macapagal Arroyo,11,1,0.9090909090909091,Gerhard Schroeder,lfw,fisherfaces,gb,grid
+14,Gray Davis,7,6,0.1428571428571429,John Ashcroft,lfw,fisherfaces,gb,grid
+15,Guillermo Coria,8,5,0.375,Donald Rumsfeld,lfw,fisherfaces,gb,grid
+16,Hamid Karzai,5,4,0.19999999999999996,Gloria Macapagal Arroyo,lfw,fisherfaces,gb,grid
+17,Hans Blix,10,4,0.6,Colin Powell,lfw,fisherfaces,gb,grid
+18,Hugo Chavez,18,7,0.6111111111111112,George W Bush,lfw,fisherfaces,gb,grid
+19,Jack Straw,7,5,0.2857142857142857,John Ashcroft,lfw,fisherfaces,gb,grid
+20,Jacques Chirac,13,7,0.46153846153846156,Tony Blair,lfw,fisherfaces,gb,grid
+21,Jean Chretien,14,7,0.5,Donald Rumsfeld,lfw,fisherfaces,gb,grid
+22,Jennifer Capriati,11,9,0.18181818181818177,George W Bush,lfw,fisherfaces,gb,grid
+23,Jeremy Greenstock,6,5,0.16666666666666663,Colin Powell,lfw,fisherfaces,gb,grid
+24,John Ashcroft,13,9,0.3076923076923077,Colin Powell,lfw,fisherfaces,gb,grid
+25,John Negroponte,8,6,0.25,Andre Agassi,lfw,fisherfaces,gb,grid
+26,Jose Maria Aznar,6,3,0.5,Tony Blair,lfw,fisherfaces,gb,grid
+27,Juan Carlos Ferrero,7,5,0.2857142857142857,George W Bush,lfw,fisherfaces,gb,grid
+28,Junichiro Koizumi,15,6,0.6,Colin Powell,lfw,fisherfaces,gb,grid
+29,Kofi Annan,8,4,0.5,Colin Powell,lfw,fisherfaces,gb,grid
+30,Laura Bush,10,5,0.5,Saddam Hussein,lfw,fisherfaces,gb,grid
+31,Lleyton Hewitt,10,7,0.30000000000000004,George W Bush,lfw,fisherfaces,gb,grid
+32,Luiz Inacio Lula da Silva,12,9,0.25,George W Bush,lfw,fisherfaces,gb,grid
+33,Mahmoud Abbas,7,6,0.1428571428571429,Ariel Sharon,lfw,fisherfaces,gb,grid
+34,Megawati Sukarnoputri,8,2,0.75,George W Bush,lfw,fisherfaces,gb,grid
+35,Nestor Kirchner,9,7,0.2222222222222222,Colin Powell,lfw,fisherfaces,gb,grid
+36,Recep Tayyip Erdogan,8,5,0.375,Gerhard Schroeder,lfw,fisherfaces,gb,grid
+37,Ricardo Lagos,7,4,0.4285714285714286,Jacques Chirac,lfw,fisherfaces,gb,grid
+38,Roh Moo-hyun,8,2,0.75,Colin Powell,lfw,fisherfaces,gb,grid
+39,Rudolph Giuliani,6,5,0.16666666666666663,George W Bush,lfw,fisherfaces,gb,grid
+40,Saddam Hussein,6,4,0.33333333333333337,George Robertson,lfw,fisherfaces,gb,grid
+41,Serena Williams,13,9,0.3076923076923077,George W Bush,lfw,fisherfaces,gb,grid
+42,Silvio Berlusconi,8,8,0.0,Colin Powell,lfw,fisherfaces,gb,grid
+43,Tiger Woods,6,6,0.0,Serena Williams,lfw,fisherfaces,gb,grid
+44,Tom Daschle,6,6,0.0,George W Bush,lfw,fisherfaces,gb,grid
+45,Tom Ridge,8,7,0.125,Gerhard Schroeder,lfw,fisherfaces,gb,grid
+46,Tony Blair,36,13,0.6388888888888888,George W Bush,lfw,fisherfaces,gb,grid
+47,Vicente Fox,8,6,0.25,Tony Blair,lfw,fisherfaces,gb,grid
+48,Vladimir Putin,12,10,0.16666666666666663,Colin Powell,lfw,fisherfaces,gb,grid
+49,Winona Ryder,6,4,0.33333333333333337,George W Bush,lfw,fisherfaces,gb,grid

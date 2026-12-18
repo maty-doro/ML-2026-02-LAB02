@@ -1,0 +1,41 @@
+identidad,nombre,n_test,n_errores,recall,confundida_con,dataset,embedding,algoritmo,busqueda
+0,Identidad 0,2,0,1.0,,olivetti,lda,gb,grid
+1,Identidad 1,3,0,1.0,,olivetti,lda,gb,grid
+2,Identidad 2,3,3,0.0,Identidad 39,olivetti,lda,gb,grid
+3,Identidad 3,3,2,0.33333333333333337,Identidad 14,olivetti,lda,gb,grid
+4,Identidad 4,2,0,1.0,,olivetti,lda,gb,grid
+5,Identidad 5,3,1,0.6666666666666667,Identidad 4,olivetti,lda,gb,grid
+6,Identidad 6,2,1,0.5,Identidad 31,olivetti,lda,gb,grid
+7,Identidad 7,3,2,0.33333333333333337,Identidad 37,olivetti,lda,gb,grid
+8,Identidad 8,2,0,1.0,,olivetti,lda,gb,grid
+9,Identidad 9,2,1,0.5,Identidad 39,olivetti,lda,gb,grid
+10,Identidad 10,3,2,0.33333333333333337,Identidad 14,olivetti,lda,gb,grid
+11,Identidad 11,3,1,0.6666666666666667,Identidad 8,olivetti,lda,gb,grid
+12,Identidad 12,2,0,1.0,,olivetti,lda,gb,grid
+13,Identidad 13,2,0,1.0,,olivetti,lda,gb,grid
+14,Identidad 14,3,0,1.0,,olivetti,lda,gb,grid
+15,Identidad 15,2,0,1.0,,olivetti,lda,gb,grid
+16,Identidad 16,2,0,1.0,,olivetti,lda,gb,grid
+17,Identidad 17,2,1,0.5,Identidad 2,olivetti,lda,gb,grid
+18,Identidad 18,3,1,0.6666666666666667,Identidad 38,olivetti,lda,gb,grid
+19,Identidad 19,2,1,0.5,Identidad 14,olivetti,lda,gb,grid
+20,Identidad 20,3,0,1.0,,olivetti,lda,gb,grid
+21,Identidad 21,3,1,0.6666666666666667,Identidad 20,olivetti,lda,gb,grid
+22,Identidad 22,3,1,0.6666666666666667,Identidad 14,olivetti,lda,gb,grid
+23,Identidad 23,3,1,0.6666666666666667,Identidad 20,olivetti,lda,gb,grid
+24,Identidad 24,2,0,1.0,,olivetti,lda,gb,grid
+25,Identidad 25,2,1,0.5,Identidad 3,olivetti,lda,gb,grid
+26,Identidad 26,2,0,1.0,,olivetti,lda,gb,grid
+27,Identidad 27,2,2,0.0,Identidad 28,olivetti,lda,gb,grid
+28,Identidad 28,3,1,0.6666666666666667,Identidad 0,olivetti,lda,gb,grid
+29,Identidad 29,3,1,0.6666666666666667,Identidad 23,olivetti,lda,gb,grid
+30,Identidad 30,3,1,0.6666666666666667,Identidad 39,olivetti,lda,gb,grid
+31,Identidad 31,2,1,0.5,Identidad 30,olivetti,lda,gb,grid
+32,Identidad 32,3,0,1.0,,olivetti,lda,gb,grid
+33,Identidad 33,2,0,1.0,,olivetti,lda,gb,grid
+34,Identidad 34,2,2,0.0,Identidad 12,olivetti,lda,gb,grid
+35,Identidad 35,3,1,0.6666666666666667,Identidad 20,olivetti,lda,gb,grid
+36,Identidad 36,3,1,0.6666666666666667,Identidad 37,olivetti,lda,gb,grid
+37,Identidad 37,2,0,1.0,,olivetti,lda,gb,grid
+38,Identidad 38,3,2,0.33333333333333337,Identidad 29,olivetti,lda,gb,grid
+39,Identidad 39,2,0,1.0,,olivetti,lda,gb,grid

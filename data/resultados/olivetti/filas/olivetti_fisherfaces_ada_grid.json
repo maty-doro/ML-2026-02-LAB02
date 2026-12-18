@@ -1,0 +1,23 @@
+{
+  "clave": "olivetti_fisherfaces_ada_grid",
+  "firma": "b22300cf29d5",
+  "dataset": "olivetti",
+  "embedding": "fisherfaces",
+  "algoritmo": "ada",
+  "busqueda": "grid",
+  "n_candidatos": 12,
+  "n_ajustes_cv": 36,
+  "mejores_parametros": "estimator__max_depth=2, learning_rate=1.0, n_estimators=100",
+  "f1_cv": 0.17526917630462405,
+  "de_cv": 0.04969195803073519,
+  "accuracy_cv": 0.17333333333333334,
+  "f1_train_cv": 0.4546985190520971,
+  "f1_test": 0.20056818181818184,
+  "accuracy_test": 0.19,
+  "tiempo_busqueda_s": 29.315336805000015,
+  "tiempo_refit_s": 1.363696813583374,
+  "tiempo_prediccion_s": 0.03595648800001072,
+  "n_train": 300,
+  "n_test": 100,
+  "n_clases": 40
+}

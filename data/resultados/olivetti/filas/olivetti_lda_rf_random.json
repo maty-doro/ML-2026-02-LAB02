@@ -1,0 +1,23 @@
+{
+  "clave": "olivetti_lda_rf_random",
+  "firma": "1a53a991fad4",
+  "dataset": "olivetti",
+  "embedding": "lda",
+  "algoritmo": "rf",
+  "busqueda": "random",
+  "n_candidatos": 6,
+  "n_ajustes_cv": 18,
+  "mejores_parametros": "max_depth=20, min_samples_leaf=1, n_estimators=200",
+  "f1_cv": 0.916686507936508,
+  "de_cv": 0.02319984966958528,
+  "accuracy_cv": 0.9166666666666666,
+  "f1_train_cv": 1.0,
+  "f1_test": 0.9523809523809523,
+  "accuracy_test": 0.95,
+  "tiempo_busqueda_s": 17.487479429999894,
+  "tiempo_refit_s": 1.1728711128234863,
+  "tiempo_prediccion_s": 0.0383634009999696,
+  "n_train": 300,
+  "n_test": 100,
+  "n_clases": 40
+}

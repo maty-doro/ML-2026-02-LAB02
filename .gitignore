@@ -20,12 +20,6 @@ __pycache__/
 .mypy_cache/
 
 # Salidas del pipeline (se regeneran)
-data/cache/*
-!data/cache/.gitkeep
-data/modelos/*
-!data/modelos/.gitkeep
-data/resultados/*
-!data/resultados/.gitkeep
 figuras/*
 !figuras/.gitkeep
 

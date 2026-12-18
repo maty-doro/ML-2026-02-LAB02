@@ -1,0 +1,23 @@
+{
+  "clave": "olivetti_lda_gb_grid",
+  "firma": "8dd4fc790088",
+  "dataset": "olivetti",
+  "embedding": "lda",
+  "algoritmo": "gb",
+  "busqueda": "grid",
+  "n_candidatos": 12,
+  "n_ajustes_cv": 36,
+  "mejores_parametros": "learning_rate=0.1, max_depth=1, n_estimators=100",
+  "f1_cv": 0.5835594035594035,
+  "de_cv": 0.0594513706889254,
+  "accuracy_cv": 0.5966666666666667,
+  "f1_train_cv": 1.0,
+  "f1_test": 0.6655411255411254,
+  "accuracy_test": 0.68,
+  "tiempo_busqueda_s": 150.8473373710001,
+  "tiempo_refit_s": 7.754823684692383,
+  "tiempo_prediccion_s": 0.011323465000032229,
+  "n_train": 300,
+  "n_test": 100,
+  "n_clases": 40
+}

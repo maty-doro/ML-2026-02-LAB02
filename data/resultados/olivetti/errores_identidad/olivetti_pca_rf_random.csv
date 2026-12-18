@@ -1,0 +1,41 @@
+identidad,nombre,n_test,n_errores,recall,confundida_con,dataset,embedding,algoritmo,busqueda
+0,Identidad 0,2,0,1.0,,olivetti,pca,rf,random
+1,Identidad 1,3,0,1.0,,olivetti,pca,rf,random
+2,Identidad 2,3,1,0.6666666666666667,Identidad 36,olivetti,pca,rf,random
+3,Identidad 3,3,0,1.0,,olivetti,pca,rf,random
+4,Identidad 4,2,0,1.0,,olivetti,pca,rf,random
+5,Identidad 5,3,0,1.0,,olivetti,pca,rf,random
+6,Identidad 6,2,0,1.0,,olivetti,pca,rf,random
+7,Identidad 7,3,0,1.0,,olivetti,pca,rf,random
+8,Identidad 8,2,0,1.0,,olivetti,pca,rf,random
+9,Identidad 9,2,1,0.5,Identidad 39,olivetti,pca,rf,random
+10,Identidad 10,3,0,1.0,,olivetti,pca,rf,random
+11,Identidad 11,3,0,1.0,,olivetti,pca,rf,random
+12,Identidad 12,2,0,1.0,,olivetti,pca,rf,random
+13,Identidad 13,2,0,1.0,,olivetti,pca,rf,random
+14,Identidad 14,3,0,1.0,,olivetti,pca,rf,random
+15,Identidad 15,2,0,1.0,,olivetti,pca,rf,random
+16,Identidad 16,2,0,1.0,,olivetti,pca,rf,random
+17,Identidad 17,2,0,1.0,,olivetti,pca,rf,random
+18,Identidad 18,3,0,1.0,,olivetti,pca,rf,random
+19,Identidad 19,2,0,1.0,,olivetti,pca,rf,random
+20,Identidad 20,3,0,1.0,,olivetti,pca,rf,random
+21,Identidad 21,3,0,1.0,,olivetti,pca,rf,random
+22,Identidad 22,3,1,0.6666666666666667,Identidad 17,olivetti,pca,rf,random
+23,Identidad 23,3,1,0.6666666666666667,Identidad 28,olivetti,pca,rf,random
+24,Identidad 24,2,0,1.0,,olivetti,pca,rf,random
+25,Identidad 25,2,1,0.5,Identidad 22,olivetti,pca,rf,random
+26,Identidad 26,2,0,1.0,,olivetti,pca,rf,random
+27,Identidad 27,2,0,1.0,,olivetti,pca,rf,random
+28,Identidad 28,3,1,0.6666666666666667,Identidad 38,olivetti,pca,rf,random
+29,Identidad 29,3,0,1.0,,olivetti,pca,rf,random
+30,Identidad 30,3,0,1.0,,olivetti,pca,rf,random
+31,Identidad 31,2,0,1.0,,olivetti,pca,rf,random
+32,Identidad 32,3,0,1.0,,olivetti,pca,rf,random
+33,Identidad 33,2,0,1.0,,olivetti,pca,rf,random
+34,Identidad 34,2,1,0.5,Identidad 24,olivetti,pca,rf,random
+35,Identidad 35,3,0,1.0,,olivetti,pca,rf,random
+36,Identidad 36,3,0,1.0,,olivetti,pca,rf,random
+37,Identidad 37,2,0,1.0,,olivetti,pca,rf,random
+38,Identidad 38,3,0,1.0,,olivetti,pca,rf,random
+39,Identidad 39,2,0,1.0,,olivetti,pca,rf,random

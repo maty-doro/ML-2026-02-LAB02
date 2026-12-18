@@ -1,0 +1,23 @@
+{
+  "clave": "olivetti_fisherfaces_gb_grid",
+  "firma": "628ebc10a146",
+  "dataset": "olivetti",
+  "embedding": "fisherfaces",
+  "algoritmo": "gb",
+  "busqueda": "grid",
+  "n_candidatos": 12,
+  "n_ajustes_cv": 36,
+  "mejores_parametros": "learning_rate=0.1, max_depth=1, n_estimators=100",
+  "f1_cv": 0.5017809042809042,
+  "de_cv": 0.03648682027663666,
+  "accuracy_cv": 0.5233333333333333,
+  "f1_train_cv": 1.0,
+  "f1_test": 0.615,
+  "accuracy_test": 0.66,
+  "tiempo_busqueda_s": 149.90295869700003,
+  "tiempo_refit_s": 6.89776349067688,
+  "tiempo_prediccion_s": 0.02086805999988428,
+  "n_train": 300,
+  "n_test": 100,
+  "n_clases": 40
+}
